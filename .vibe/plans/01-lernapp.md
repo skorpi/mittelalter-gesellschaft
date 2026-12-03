@@ -464,10 +464,11 @@ page, which a link. -->
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite 3 Grundherrschaft (Kapitel land-und-herrschaft): Schaubild fronhofsverband.svg (Erklär- und Aufgabenfassung), Begriffe Grundherrschaft, Hörigkeit, familia als definition, vier Aufgaben (M2, M1, M5, M6) mit wechselnden Antwortpositionen, Merke, Zeile 'Seite 3 von 14'. Zeigt: wie jede Seite aussieht.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Seiten 1-2: Sammel-Wiederholung Epochen (recap, zwei Aufgaben) und Ständelehre mit staende.svg und geprüfter Adalbero-Quelle (Latein + eigene Übersetzung, Zeilennummern). Zeigt: Einstieg in die App.
+      Creator: ja
+- [x] Seiten 1-2: Sammel-Wiederholung Epochen (recap, zwei Aufgaben) und Ständelehre mit staende.svg und geprüfter Adalbero-Quelle (Latein + eigene Übersetzung, Zeilennummern). Zeigt: Einstieg in die App.
 - [ ] Seiten 4-5: Lehnswesen mit lehnswesen.svg und Königsherrschaft ohne Staat; Selbsteinschätzung Kapitel 1. Zeigt: Kapitel 1 komplett.
 - [ ] Datendatei src/data/ereignisse.yaml mit allen geprüften Jahreszahlen; Seiten 6-7: Kirche und Weltdeutung, Klöster und Orden. Zeigt: Zeitdaten an einer Stelle.
 - [ ] Seiten 8-10: Investiturstreit (Streitfrage; Stationen mit Zeitleiste und neu gezogener Ordnen-Aufgabe; Quelleninterpretation Dictatus Papae mit quelle-vier-schritte.svg); Selbsteinschätzung Kapitel 2. Zeigt: Kapitel 2 komplett.
