@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Königsherrschaft ohne Staat
+description: "Wie ein König ohne Hauptstadt und Behörden herrschte: personal, konsensual, rituell, reisend – und wie Salbung und Krönung ihn erhoben."
+competencies: [koenigserhebung]
+scope: |
+  Im Hochmittelalter herrschte der König ohne Staat im heutigen Sinn: ohne Hauptstadt, Behörden und Beamte. Seine
+  Herrschaft hatte vier Merkmale. Sie war personal: Sie beruhte auf persönlichen Bindungen wie Treue und dem
+  Lehnswesen. Sie war konsensual: Vor wichtigen Entscheidungen beriet sich der König mit den Großen des Reiches, etwa
+  auf Hoftagen, und suchte ihre Zustimmung. Sie war rituell: Herrschaft zeigte sich in öffentlichen Ritualen, etwa bei
+  Krönungen, Belehnungen oder Unterwerfungen. Und sie war reisend: Das Reich hatte keine Hauptstadt; der König zog mit
+  seinem Hof von Pfalz zu Pfalz, später auch zu Reichsabteien und Bischofssitzen. So zeigte er sich den Großen und
+  kontrollierte sie, und der Hof zog dorthin, wo es Vorräte gab, weil man ihn bei schlechten Wegen nicht dauerhaft an
+  einem Ort versorgen konnte. Die Königserhebung war ein Ritual: Die Großen wählten den König (das Reich war eine
+  Wahlmonarchie), dann wurde er gesalbt und erhielt danach die Herrschaftszeichen wie die Krone. Die Salbung machte
+  deutlich, dass er seine Herrschaft der Gnade Gottes verdankte. Gekrönt wurde meist in Aachen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite lernst du, wie ein König im Mittelalter herrschte, ganz ohne Behörden. Du nutzt dafür, was
+          du über das Lehnswesen weißt.
+      - type: single-choice
+        id: koenigsherrschaft-einstieg-1
+        text: Wo hatte das Heilige Römische Reich im 11. Jahrhundert seine Hauptstadt?
+        options:
+          - text: in Rom, wo auch der Papst seinen Sitz hatte
+            correct: false
+            info: Rom war der Sitz des Papstes. Die Könige zogen nur zur Kaiserkrönung dorthin.
+          - text: in Aachen, wo die Könige gekrönt wurden
+            correct: false
+            info: In Aachen wurden die Könige meist gekrönt. Regiert wurde aber nicht von dort aus.
+          - text: in Worms, wo viele Hoftage stattfanden
+            correct: false
+            info: Worms war ein wichtiger Ort für Hoftage, aber keine Hauptstadt.
+          - text: nirgends, denn der König zog von Ort zu Ort
+            correct: true
+            info: Das Reich hatte keine Hauptstadt. Der König regierte von wechselnden Orten aus.
+        explanation: Das Reich wurde von wechselnden Orten aus regiert; eine Hauptstadt gab es nicht.
+  - type: section
+    id: erklaerung
+    title: Herrschen ohne Hauptstadt
+    blocks:
+      - type: text
+        text: Der König hatte keine Hauptstadt, keine Behörden und keine Beamten. Seine Herrschaft hatte vier Merkmale.
+      - type: table
+        caption: Vier Merkmale der Königsherrschaft
+        header: [Merkmal, Was es heißt]
+        rows:
+          - [personal, "Herrschaft beruht auf persönlichen Bindungen wie Treue und Lehen."]
+          - [konsensual, "Der König berät sich mit den Großen und sucht ihre Zustimmung."]
+          - [rituell, "Herrschaft zeigt sich in öffentlichen Ritualen."]
+          - [reisend, "Der König zieht mit seinem Hof von Pfalz zu Pfalz."]
+      - type: definition
+        term: Reisekönigtum
+        explanation: Herrschaft ohne Hauptstadt; der König zieht mit seinem Hof von Ort zu Ort, etwa zu Pfalzen, Klöstern und Bischofssitzen.
+      - type: text
+        text: |
+          Wichtig war auch, wie jemand König wurde. Die Großen des Reiches **wählten** ihn. Dann wurde er **gesalbt**:
+          Das zeigte, dass er seine Herrschaft Gott verdankte. Erst danach erhielt er Krone und andere
+          Herrschaftszeichen. Gekrönt wurde meist in Aachen.
+      - type: definition
+        term: Königsherrschaft
+        explanation: Herrschaft des Königs im Mittelalter, ohne Staat im heutigen Sinn – personal, konsensual, rituell und reisend.
+  - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Der König herrschte ohne Hauptstadt und ohne Behörden.
+              - Seine Herrschaft war personal, konsensual, rituell und reisend.
+              - Die Salbung zeigte, dass der König seine Herrschaft von Gott hatte.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: koenigsherrschaft-merkmale-1
+        text: Welches Merkmal der Königsherrschaft zeigt welche Szene?
+        pairs:
+          - { left: "Ein Graf schwört dem König einen Treueid.", right: personal }
+          - { left: "Der König fragt die Fürsten, bevor er entscheidet.", right: konsensual }
+          - { left: "Ein Herzog unterwirft sich öffentlich vor dem König.", right: rituell }
+          - { left: "Der Hof feiert Ostern in einer Pfalz, Pfingsten in einem Kloster.", right: reisend }
+        explanation: Treue bindet Personen, Beratung schafft Zustimmung, Rituale machen Herrschaft sichtbar, und der Hof wechselt den Ort.
+      - type: single-choice
+        id: koenigsherrschaft-salbung-1
+        text: Was zeigte die Salbung bei der Königserhebung?
+        options:
+          - text: dass die Fürsten den König einstimmig gewählt hatten
+            correct: false
+            info: Die Wahl kam vor der Salbung und war ein eigener Schritt.
+          - text: dass der König seine Herrschaft von Gott erhalten hatte
+            correct: true
+            info: Durch die Salbung galt der König als von Gott eingesetzt.
+          - text: dass der König nun Herr über die Bischöfe des Reiches war
+            correct: false
+            info: Die Salbung machte ihn nicht zum Herrn der Bischöfe. Wer Bischöfe einsetzt, war später heftig umstritten.
+          - text: dass der König die Krone von seinem Vater geerbt hatte
+            correct: false
+            info: Das Reich war eine Wahlmonarchie. Die Salbung bestätigte kein Erbrecht.
+        explanation: Die Salbung machte den König zu einem Herrscher von Gottes Gnaden.
+      - type: ordering
+        id: koenigsherrschaft-erhebung-1
+        text: Bring die Schritte einer Königserhebung in die richtige Reihenfolge.
+        items:
+          - Die Großen des Reiches wählen den König.
+          - Der König wird gesalbt.
+          - Der König erhält Krone und Herrschaftszeichen.
+        explanation: Erst die Wahl, dann die Salbung; die Herrschaftszeichen bekam der König erst nach der Salbung.
+      - type: multiple-choice
+        id: koenigsherrschaft-reisen-1
+        text: Warum zog der König mit seinem Hof von Ort zu Ort? Wähle alle Gründe, die stimmen.
+        options:
+          - text: Er wollte sich den Großen zeigen und sie im Blick behalten.
+            correct: true
+            info: Herrschaft beruhte auf persönlichen Beziehungen; dafür musste der König vor Ort sein.
+          - text: Der Papst schrieb ihm vor, jedes Bistum jährlich zu besuchen.
+            correct: false
+            info: Eine solche Vorschrift gab es nicht.
+          - text: Ein großer Hof ließ sich nicht dauerhaft an einem Ort versorgen.
+            correct: true
+            info: Bei schlechten Wegen zog der Hof zu den Vorräten, nicht umgekehrt.
+          - text: In den Städten gab es Ämter, in denen er Steuern prüfte.
+            correct: false
+            info: Ämter für Steuern gab es im Reich des 11. Jahrhunderts nicht.
+        explanation: Das Reisen diente der persönlichen Herrschaft und der Versorgung des Hofes.
+  - type: section
+    id: weiter
+    title: Rückblick und Ausblick
+    blocks:
+      - type: text
+        text: |
+          Damit hast du Kapitel 1 geschafft: Du kannst die Ständelehre, die Grundherrschaft, das Lehnswesen und die
+          Königsherrschaft erklären. Im nächsten Kapitel geht es um die Kirche – und um einen Streit darüber, wer
+          Bischöfe einsetzen darf.
+      - type: text
+        text: Seite 5 von 14

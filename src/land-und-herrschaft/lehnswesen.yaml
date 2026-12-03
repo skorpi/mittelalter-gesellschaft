@@ -1,0 +1,156 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Lehnswesen
+description: "Das Lehnswesen: Vasallität und Lehen, Investitur, Rat und Hilfe gegen Schutz und Schirm."
+competencies: [lehnswesen]
+scope: |
+  Das Lehnswesen hat zwei Seiten. Die personale Seite ist die Vasallität: Lehnsherr und Vasall gehen ein
+  wechselseitiges Treueverhältnis ein, mit dem Handgang (der Vasall legt seine gefalteten Hände in die des Herrn) und
+  einem Treueid. Der Vasall schuldet Rat und Hilfe, vor allem Kriegsdienst; der Herr schuldet Schutz und Schirm und
+  Unterhalt. Die dingliche Seite ist das Lehen (lateinisch beneficium oder feudum): Der Herr überlässt dem Vasallen
+  Land, später auch Ämter und Rechte, zur Nutzung. Das Eigentum bleibt beim Herrn. Die Einweisung in das Lehen heißt
+  Investitur; sie geschah mit einer symbolischen Übergabe, etwa einer Fahne oder eines Zepters. Ein Lehnsverhältnis
+  konnten nur Freie eingehen; es war ein gegenseitiger Vertrag. Es endete mit dem Tod eines der beiden oder wenn einer
+  den Vertrag brach. Erst 1037 erklärte Kaiser Konrad II. die Lehen für erblich. Ein Vasall konnte Teile seines Lehens
+  an Aftervasallen weitergeben. Das Lehnswesen ist ein Verhältnis zwischen Freien; die Grundherrschaft (vorige Seite)
+  dagegen eines zwischen Herr und abhängigen Bauern. Mit Lehen bezahlte der König Krieger mit teurer Ausrüstung und
+  band die Großen des Reiches an sich.
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite lernst du, wie ein Herr Freie durch Land an sich band. Auf der vorigen Seite gab der
+          Grundherr Land an abhängige Bauern – hier geht es um ein Verhältnis zwischen Freien.
+      - type: single-choice
+        id: lehnswesen-einstieg-1
+        text: Ein König braucht gepanzerte Reiter, hat aber kaum Geld. Womit kann er sie an sich binden?
+        options:
+          - text: mit einem festen Lohn aus den Steuern des Reiches
+            correct: false
+            info: Ein festes Steuersystem gab es noch nicht. Ohne Geldwirtschaft konnte der König kein stehendes Heer bezahlen.
+          - text: mit Land, das sie nutzen dürfen, solange sie treu dienen
+            correct: true
+            info: Genau das ist ein Lehen. Vom Ertrag konnten die Reiter Pferd und Rüstung bezahlen.
+          - text: mit einem Anteil an der Beute aus jedem Krieg
+            correct: false
+            info: Beute gab es manchmal, aber sie war unsicher. Eine dauerhafte Bindung schuf sie nicht.
+          - text: mit Waffen aus den Werkstätten des Königs
+            correct: false
+            info: Waffen allein ernähren keinen Krieger und seine Familie.
+        explanation: Weil Geld knapp war, bezahlte der König mit Land auf Zeit.
+  - type: section
+    id: erklaerung
+    title: Zwei Seiten eines Vertrags
+    blocks:
+      - type: text
+        text: |
+          Das Lehnswesen hat eine **personale** und eine **dingliche** Seite. Beide zeigt das Schaubild.
+      - type: figure
+        image: images/lehnswesen.svg
+        alt: "Schaubild: links die personale Seite, Vasallität, rechts die dingliche Seite, Lehen. Oben der Lehnsherr, in der Mitte der Vasall, unten der Aftervasall. Vom Lehnsherrn zum Vasallen gehen Schutz und Schirm sowie das Lehen aus Land, Ämtern und Rechten, mit der Investitur. Vom Vasallen zum Lehnsherrn gehen Rat und Hilfe. Unter dem Vasallen stehen links Handgang und Treueid, rechts: bleibt Eigentum des Herrn. Ein Pfeil führt vom Vasallen zum Aftervasallen."
+        caption: Links steht, was die beiden einander schulden; rechts, was dabei übergeben wird.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: definition
+        term: Lehnswesen
+        explanation: Ordnung, in der ein Herr einem Freien Land oder Rechte zur Nutzung gibt und dieser ihm dafür Treue und Dienste schuldet.
+      - type: definition
+        term: Investitur
+        explanation: Einweisung in ein Lehen oder Amt durch eine symbolische Übergabe, zum Beispiel einer Fahne oder eines Zepters.
+      - type: text
+        text: |
+          Der Vertrag begann mit dem **Handgang**: Der Vasall legte seine gefalteten Hände in die Hände des Herrn.
+          Dann schwor er einen Treueid. Nur Freie konnten so einen Vertrag schließen. Er endete mit dem Tod eines der
+          beiden; erst 1037 wurden die Lehen erblich. Ein Vasall konnte Teile seines Lehens an **Aftervasallen**
+          weitergeben.
+  - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Der Vasall schuldet dem Lehnsherrn Rat und Hilfe.
+              - Der Lehnsherr schuldet dem Vasallen Schutz und Schirm.
+              - Das Lehen bleibt Eigentum des Herrn; der Vasall darf es nur nutzen.
+              - Das Lehnswesen ist ein Vertrag zwischen Freien.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: lehnswesen-schaubild-1
+        text: Beschrifte das Schaubild. Welcher Begriff gehört zu welcher Nummer?
+        material:
+          - type: labelled-figure
+            image: images/lehnswesen-leer.svg
+            alt: "Das Schaubild des Lehnswesens ohne Beschriftung. 1 der Kasten oben, 2 der Kasten in der Mitte, 3 der Kasten unten, 4 der Pfeil rechts von oben nach unten, 5 der Pfeil links von oben nach unten, 6 der Pfeil links von unten nach oben."
+            source: eigene Zeichnung
+            licence: CC-BY-4.0
+            legend: false
+            labels:
+              - { marker: "1", x: 50, y: 16, text: Lehnsherr }
+              - { marker: "2", x: 50, y: 58, text: Vasall }
+              - { marker: "3", x: 50, y: 84, text: Aftervasall }
+              - { marker: "4", x: 61, y: 36, text: Lehen }
+              - { marker: "5", x: 41, y: 30, text: Schutz und Schirm }
+              - { marker: "6", x: 31, y: 46, text: Rat und Hilfe }
+        pairsFrom: material
+        distractors: [Frondienste, Hufenland]
+        explanation: Der Herr gibt Lehen sowie Schutz und Schirm; der Vasall gibt Rat und Hilfe und kann Teile weitergeben.
+      - type: matching
+        id: lehnswesen-begriffe-1
+        text: Was bedeutet welcher Begriff?
+        pairs:
+          - { left: Vasallität, right: "die persönliche Treuebindung zwischen Herr und Vasall" }
+          - { left: Lehen, right: "Land oder Rechte, die der Vasall nutzen darf" }
+          - { left: Investitur, right: "die Einweisung in das Lehen mit einem Symbol" }
+          - { left: Handgang, right: "die gefalteten Hände des Vasallen in denen des Herrn" }
+        distractors: ["die unbezahlte Arbeit eines Bauern auf dem Salland"]
+        explanation: Vasallität ist die personale, das Lehen die dingliche Seite; Handgang und Investitur sind die Rituale dazu.
+      - type: single-choice
+        id: lehnswesen-fall-1
+        text: Um das Jahr 1000 stirbt ein Vasall. Was geschieht mit seinem Lehen?
+        options:
+          - text: Es geht an den König, auch wenn ein anderer Herr es vergab.
+            correct: false
+            info: Das Lehen fiel an den Herrn, der es vergeben hatte, nicht automatisch an den König.
+          - text: Sein ältester Sohn erbt es, ohne den Herrn zu fragen.
+            correct: false
+            info: Ein Recht auf das Erbe gab es erst ab 1037. Um 1000 entschied der Herr.
+          - text: Es fällt an den Herrn zurück, weil der Vertrag mit dem Tod endet.
+            correct: true
+            info: Das Lehnsverhältnis war persönlich. Mit dem Tod eines der beiden endete es.
+          - text: Es wird Eigentum der Familie, weil sie es lange genutzt hat.
+            correct: false
+            info: Lange Nutzung machte ein Lehen nicht zum Eigentum. Es gehörte dem Herrn.
+        explanation: Vor 1037 endete das Lehnsverhältnis mit dem Tod; das Lehen fiel zurück.
+      - type: single-choice
+        id: lehnswesen-unterschied-1
+        text: Was unterscheidet das Lehnswesen von der Grundherrschaft?
+        options:
+          - text: Im Lehnswesen schließen Freie einen gegenseitigen Vertrag.
+            correct: true
+            info: Lehnsherr und Vasall waren beide frei und einander verpflichtet. Hörige Bauern konnten das nicht.
+          - text: Im Lehnswesen gibt es kein Land, nur Ämter und Geld.
+            correct: false
+            info: Ursprünglich war das Lehen meist Land; Ämter und Rechte kamen später dazu.
+          - text: Im Lehnswesen arbeiten die Vasallen selbst auf den Feldern.
+            correct: false
+            info: Vasallen waren Krieger und Herren. Die Feldarbeit taten abhängige Bauern.
+          - text: Im Lehnswesen schulden nur die Vasallen etwas, der Herr nicht.
+            correct: false
+            info: Auch der Herr war verpflichtet, nämlich zu Schutz und Schirm.
+        explanation: "Der Unterschied liegt im Stand der Beteiligten: Freie im Lehnswesen, Abhängige in der Grundherrschaft."
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: Als Nächstes geht es um die Frage, wie ein König mit diesen Bindungen ein großes Reich regierte – ganz ohne Hauptstadt.
+      - type: text
+        text: Seite 4 von 14

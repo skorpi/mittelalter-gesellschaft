@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Land und Herrschaft
 summary: Wer betet, kämpft und arbeitet, wer das Land besitzt und wer wem Treue schuldet.
-pages: [wiederholung, staende, grundherrschaft]
+pages: [wiederholung, staende, grundherrschaft, lehnswesen, koenigsherrschaft]

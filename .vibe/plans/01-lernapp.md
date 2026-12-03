@@ -469,7 +469,7 @@ page, which a link. -->
       change: change the pattern first.
       Creator: ja
 - [x] Seiten 1-2: Sammel-Wiederholung Epochen (recap, zwei Aufgaben) und Ständelehre mit staende.svg und geprüfter Adalbero-Quelle (Latein + eigene Übersetzung, Zeilennummern). Zeigt: Einstieg in die App.
-- [ ] Seiten 4-5: Lehnswesen mit lehnswesen.svg und Königsherrschaft ohne Staat; Selbsteinschätzung Kapitel 1. Zeigt: Kapitel 1 komplett.
+- [x] Seiten 4-5: Lehnswesen mit lehnswesen.svg und Königsherrschaft ohne Staat; Selbsteinschätzung Kapitel 1. Zeigt: Kapitel 1 komplett.
 - [ ] Datendatei src/data/ereignisse.yaml mit allen geprüften Jahreszahlen; Seiten 6-7: Kirche und Weltdeutung, Klöster und Orden. Zeigt: Zeitdaten an einer Stelle.
 - [ ] Seiten 8-10: Investiturstreit (Streitfrage; Stationen mit Zeitleiste und neu gezogener Ordnen-Aufgabe; Quelleninterpretation Dictatus Papae mit quelle-vier-schritte.svg); Selbsteinschätzung Kapitel 2. Zeigt: Kapitel 2 komplett.
 - [ ] Seiten 11-14: Stadtgründung, Stadtluft macht frei, soziale Schichtung mit stadtschichtung.svg, Selbstverwaltung; Selbsteinschätzung Kapitel 3 und der ganzen App. Zeigt: Kapitel 3 komplett.
