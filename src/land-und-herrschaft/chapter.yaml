@@ -2,3 +2,15 @@
 title: Land und Herrschaft
 summary: Wer betet, kämpft und arbeitet, wer das Land besitzt und wer wem Treue schuldet.
 pages: [wiederholung, staende, grundherrschaft, lehnswesen, koenigsherrschaft]
+selfAssessment:
+  pages:
+    - exercises:
+        - /land-und-herrschaft/staende/#staende-begriffe-1
+        - /land-und-herrschaft/staende/#staende-rang-1
+        - /land-und-herrschaft/grundherrschaft/#grundherrschaft-schaubild-1
+        - /land-und-herrschaft/grundherrschaft/#grundherrschaft-fall-1
+    - exercises:
+        - /land-und-herrschaft/lehnswesen/#lehnswesen-schaubild-1
+        - /land-und-herrschaft/lehnswesen/#lehnswesen-fall-1
+        - /land-und-herrschaft/koenigsherrschaft/#koenigsherrschaft-merkmale-1
+        - /land-und-herrschaft/koenigsherrschaft/#koenigsherrschaft-erhebung-1

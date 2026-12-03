@@ -2,3 +2,18 @@
 title: Kirche und Weltdeutung
 summary: Wie die Kirche die Welt erklärte, was Klöster leisteten und warum Papst und König um die Bischöfe stritten.
 pages: [weltdeutung, kloster, investiturstreit, stationen, quelle]
+selfAssessment:
+  pages:
+    - exercises:
+        - /kirche/weltdeutung/#weltdeutung-begriffe-1
+        - /kirche/weltdeutung/#weltdeutung-fall-1
+        - /kirche/kloster/#kloster-orden-1
+        - /kirche/kloster/#kloster-jahre-1
+    - exercises:
+        - /kirche/investiturstreit/#investiturstreit-begriffe-1
+        - /kirche/investiturstreit/#investiturstreit-warum-1
+        - /kirche/stationen/#stationen-neu-1
+        - /kirche/stationen/#stationen-neu-1
+    - exercises:
+        - /kirche/quelle/#quelle-schritte-1
+        - /kirche/quelle/#quelle-leitfragen-1

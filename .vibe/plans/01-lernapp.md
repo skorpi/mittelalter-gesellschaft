@@ -472,7 +472,7 @@ page, which a link. -->
 - [x] Seiten 4-5: Lehnswesen mit lehnswesen.svg und Königsherrschaft ohne Staat; Selbsteinschätzung Kapitel 1. Zeigt: Kapitel 1 komplett.
 - [x] Datendatei src/data/ereignisse.yaml mit allen geprüften Jahreszahlen; Seiten 6-7: Kirche und Weltdeutung, Klöster und Orden. Zeigt: Zeitdaten an einer Stelle.
 - [x] Seiten 8-10: Investiturstreit (Streitfrage; Stationen mit Zeitleiste und neu gezogener Ordnen-Aufgabe; Quelleninterpretation Dictatus Papae mit quelle-vier-schritte.svg); Selbsteinschätzung Kapitel 2. Zeigt: Kapitel 2 komplett.
-- [ ] Seiten 11-14: Stadtgründung, Stadtluft macht frei, soziale Schichtung mit stadtschichtung.svg, Selbstverwaltung; Selbsteinschätzung Kapitel 3 und der ganzen App. Zeigt: Kapitel 3 komplett.
+- [x] Seiten 11-14: Stadtgründung, Stadtluft macht frei, soziale Schichtung mit stadtschichtung.svg, Selbstverwaltung; Selbsteinschätzung Kapitel 3 und der ganzen App. Zeigt: Kapitel 3 komplett.
 - [ ] Durchsicht aller Seiten nach den Regeln der Creatorin: Antwortpositionen zählen, keine Lösung in Fragen, ein Gedanke pro Merksatz, Zeilen 'Seite n von 14' stimmen; Vorschläge an lernapps/apps (Kompetenz Königsherrschaft ohne Staat) und lernapps/app-templates (sichtbarer Seitenzähler) als Text für die Creatorin.
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

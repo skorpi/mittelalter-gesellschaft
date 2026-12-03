@@ -1,0 +1,136 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Stadtluft macht frei
+description: "„Stadtluft macht frei nach Jahr und Tag“: warum Hörige in die Städte zogen und wann sie dort frei wurden."
+competencies: [stadtluft-macht-frei]
+scope: |
+  Die Stadt hob sich durch ihre rechtliche Selbstständigkeit vom Umland ab. Kennzeichen des neuen bürgerlichen Rechts
+  waren grundsätzlich gleiches Recht, Arbeitsfreiheit und das Verbot von Fehden. Das zog Menschen vom Land an, auch
+  Hörige, die ihrer Abhängigkeit entkommen wollten; die wachsenden Städte brauchten Zuwanderer. Daraus entstand der
+  Rechtsgrundsatz „Stadtluft macht frei nach Jahr und Tag“: Ein Unfreier, der ein Jahr und einen Tag in einer Stadt
+  gelebt hatte, ohne dass sein Herr ihn zurückforderte, konnte nicht mehr zurückgeholt werden. Konnte der Herr vorher
+  mit Zeugen beweisen, dass der Mann ihm gehörte, musste er zurück. Es gab auch abweichende Regeln. 1231/32 hob das
+  Statutum in favorem principum die Regel zugunsten der Fürsten auf; der Streit zwischen Städten und Grundherren um
+  die Freiheit Zugewanderter ging weiter.
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite lernst du, warum die Stadt für viele Menschen vom Land anziehend war. Du baust auf der
+          Grundherrschaft auf: Hörige waren an Boden und Herrn gebunden.
+      - type: single-choice
+        id: stadtluft-einstieg-1
+        text: Ein Höriger flieht in eine Stadt. Ab wann kann sein Herr ihn nicht mehr zurückholen?
+        options:
+          - text: sofort, wenn er durch das Stadttor geht
+            correct: false
+            info: Das Betreten der Stadt allein machte niemanden frei.
+          - text: sobald er in eine Zunft aufgenommen ist
+            correct: false
+            info: Eine Zunft nahm nicht jeden auf; die Freiheit hing an der Zeit in der Stadt.
+          - text: nach einem Jahr und einem Tag in der Stadt
+            correct: true
+            info: Das ist der Grundsatz „Stadtluft macht frei nach Jahr und Tag“.
+          - text: wenn er dem Stadtherrn eine Gebühr zahlt
+            correct: false
+            info: Die Freiheit kaufte man nicht; entscheidend war die Frist.
+        explanation: Nach einem Jahr und einem Tag konnte der Herr ihn nicht mehr zurückfordern.
+  - type: section
+    id: erklaerung
+    title: Warum die Stadt lockte
+    blocks:
+      - type: text
+        text: |
+          In der Stadt galt ein eigenes Recht. Es versprach grundsätzlich **gleiches Recht**, **Arbeitsfreiheit** und
+          ein **Verbot von Fehden**. Die wachsenden Städte brauchten Zuwanderer, und viele Hörige wollten ihrer
+          Abhängigkeit entkommen.
+      - type: note
+        title: Der Rechtsgrundsatz
+        blocks:
+          - type: text
+            text: |
+              „Stadtluft macht frei nach Jahr und Tag“: Wer ein Jahr und einen Tag in der Stadt lebte, ohne dass sein
+              Herr ihn zurückforderte, blieb frei. Bewies der Herr vorher mit Zeugen, dass der Mann ihm gehörte,
+              musste er zurück.
+      - type: text
+        text: |
+          Den Fürsten gefiel das nicht. 1231/32 hob ein Gesetz zugunsten der Fürsten die Regel auf. Der Streit um die
+          Freiheit der Zuwanderer ging aber weiter.
+  - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Nach einem Jahr und einem Tag in der Stadt konnte ein Höriger nicht mehr zurückgeholt werden.
+              - Die Stadt lockte mit gleichem Recht, Arbeitsfreiheit und Schutz vor Fehden.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: stadtluft-ablauf-1
+        text: Bring den Weg eines Hörigen in die Freiheit in die richtige Reihenfolge.
+        items:
+          - Ein Höriger verlässt heimlich den Hof seines Herrn.
+          - Er lässt sich in einer Stadt nieder.
+          - Ein Jahr und ein Tag vergehen, ohne dass der Herr ihn zurückfordert.
+          - Der Herr kann ihn nicht mehr zurückholen.
+        explanation: Erst die Flucht, dann das Leben in der Stadt, dann die Frist – danach ist er frei.
+      - type: matching
+        id: stadtluft-begriffe-1
+        text: Was bedeutet welcher Begriff?
+        pairs:
+          - { left: Arbeitsfreiheit, right: "Man darf selbst wählen, für wen man arbeitet." }
+          - { left: Fehdeverbot, right: "Streit darf nicht mit Gewalt ausgetragen werden." }
+          - { left: gleiches Recht, right: "Für alle in der Stadt gelten dieselben Regeln." }
+          - { left: Jahr und Tag, right: "die Frist, nach der ein Zuwanderer frei bleibt" }
+        distractors: ["die Pflicht, dem Herrn Abgaben zu liefern"]
+        explanation: Diese Freiheiten unterschieden das Leben in der Stadt vom Leben als Höriger.
+      - type: single-choice
+        id: stadtluft-fall-1
+        text: Eine Magd lebt seit acht Monaten in der Stadt. Ihr Herr kommt mit Zeugen und beweist, dass sie ihm gehört. Was geschieht?
+        options:
+          - text: Sie muss mit ihrem Herrn zurück.
+            correct: true
+            info: Die Frist von einem Jahr und einem Tag war noch nicht vorbei, und der Herr hatte Zeugen.
+          - text: Sie bleibt frei, weil sie in der Stadt ist.
+            correct: false
+            info: Die Stadt allein machte sie nicht frei; die Frist war noch nicht um.
+          - text: Sie wird frei, wenn der Rat zustimmt.
+            correct: false
+            info: Über die Rückforderung entschied die Frist, nicht eine Abstimmung im Rat.
+          - text: Sie darf wählen, wo sie leben will.
+            correct: false
+            info: Eine freie Wahl hatte eine Hörige vor Ablauf der Frist nicht.
+        explanation: Vor Ablauf der Frist konnte der Herr seine Hörige zurückfordern.
+      - type: single-choice
+        id: stadtluft-fall-2
+        text: Ein Knecht lebt seit zwei Jahren in der Stadt. Niemand hat ihn zurückgefordert. Nun taucht sein früherer Herr auf. Was gilt nach dem Grundsatz?
+        options:
+          - text: Der Herr darf ihn mitnehmen, wenn er Zeugen hat.
+            correct: false
+            info: Zeugen halfen nur innerhalb der Frist. Nach einem Jahr und einem Tag war es zu spät.
+          - text: Der Knecht muss sich freikaufen, um zu bleiben.
+            correct: false
+            info: Ein Freikauf war nicht nötig; die Frist war schon abgelaufen.
+          - text: Der Stadtherr entscheidet, wem der Knecht gehört.
+            correct: false
+            info: Nach dem Grundsatz war die Sache mit dem Ablauf der Frist entschieden.
+          - text: Der Knecht bleibt frei, weil die Frist vorbei ist.
+            correct: true
+            info: Nach einem Jahr und einem Tag konnte der Herr ihn nicht mehr zurückfordern.
+        explanation: Die Frist ist abgelaufen, also bleibt der Knecht frei.
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: Als Nächstes siehst du, dass in der Stadt trotzdem nicht alle gleich waren.
+      - type: text
+        text: Seite 12 von 14

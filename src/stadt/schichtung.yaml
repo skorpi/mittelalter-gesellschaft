@@ -1,0 +1,150 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Soziale Schichtung der Stadt
+description: "Wer in der mittelalterlichen Stadt oben und unten stand: Patrizier, Zünfte, Unterschicht, nebenständische Gruppen und das Bürgerrecht."
+competencies: [stadtgesellschaft]
+scope: |
+  Die Bevölkerung einer mittelalterlichen Stadt war keineswegs gleich, sondern deutlich gestuft – nach Vermögen, nach
+  Ehre und nach Recht. An der Spitze standen die Patrizier: reiche Fernhandelskaufleute und Grundbesitzer, die allein
+  als ratsfähig galten. Die Mittelschicht bildeten die selbstständigen Handwerker, die in Zünften zusammengeschlossen
+  waren; sie hatten ein gewisses Vermögen und das volle Bürgerrecht. Zur Unterschicht gehörten Gesellen,
+  Tagelöhner, Dienstboten, Mägde, Bettler und Menschen in „unehrlichen“ Berufen wie Henker oder Totengräber; sie
+  hatten meist kein Bürgerrecht. Daneben gab es nebenständische Gruppen mit eigenem Recht oder eigenem Gericht, vor
+  allem Geistliche und Juden. Vollbürger hatten Rechte wie die politische Mitwirkung und Pflichten wie Steuern, Wach-
+  und Wehrdienst. Kleiderordnungen machten die Grenzen sichtbar. Wer die Ärmsten waren, ist schwer zu sagen, weil sie
+  keine Steuern zahlten und in den Steuerlisten fehlen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite lernst du, wer in der Stadt oben und wer unten stand. Du weißt schon: Die Stadt lockte mit
+          gleichem Recht. Gleich waren die Menschen dort trotzdem nicht.
+      - type: single-choice
+        id: schichtung-einstieg-1
+        text: Waren im 14. Jahrhundert alle Menschen, die in einer Stadt lebten, Bürger mit gleichen Rechten?
+        options:
+          - text: Ja, denn die Stadtluft machte alle gleich.
+            correct: false
+            info: Die Stadtluft machte Zuwanderer frei, aber nicht gleich.
+          - text: Ja, denn jeder durfte den Rat mitwählen.
+            correct: false
+            info: Mitbestimmen durften nur Bürger, und auch von ihnen nicht alle gleich.
+          - text: Nein, nur Geistliche hatten Rechte in der Stadt.
+            correct: false
+            info: Geistliche lebten nach eigenem Recht, aber Bürger hatten ebenfalls Rechte.
+          - text: Nein, viele hatten kein oder nur ein minderes Recht.
+            correct: true
+            info: Gesellen, Mägde und Tagelöhner waren meist keine Bürger.
+        explanation: Die Stadtbevölkerung war nach Vermögen, Ehre und Recht gestuft.
+  - type: section
+    id: erklaerung
+    title: Oben und unten in der Stadt
+    blocks:
+      - type: text
+        text: Drei Dinge entschieden über den Platz eines Menschen in der Stadt – **Vermögen**, **Ehre** und **Recht**.
+      - type: definition
+        term: Patrizier
+        explanation: Die reichen Kaufleute und Grundbesitzer an der Spitze einer Stadt; nur sie galten zunächst als ratsfähig.
+      - type: figure
+        image: images/stadtschichtung.svg
+        alt: "Schaubild: Stufen von oben nach unten. Oben die Patrizier, Oberschicht, mit Bürgerrecht. Darunter die Zunfthandwerker, Mittelschicht, mit Bürgerrecht. Darunter die Unterschicht – Gesellen, Mägde, Tagelöhner, unehrliche Berufe – meist ohne Bürgerrecht. Getrennt darunter, gestrichelt, die nebenständischen Gruppen – Geistliche, Juden – mit eigenem Recht."
+        caption: Lies die Stufen von oben nach unten und schau rechts auf das Bürgerrecht.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: definition
+        term: Zünfte
+        explanation: Zusammenschlüsse der selbstständigen Handwerker eines Gewerbes in einer Stadt.
+      - type: definition
+        term: Bürgerrecht
+        explanation: Das volle Recht in einer Stadt, mit Mitwirkung in der Stadt und mit Pflichten wie Steuern, Wach- und Wehrdienst.
+      - type: text
+        text: |
+          Wer „unehrlich“ galt – etwa der Henker oder der Totengräber –, stand ganz unten, auch mit Geld. Geistliche
+          und Juden lebten nach eigenem Recht; man nennt sie nebenständische Gruppen.
+  - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Vermögen, Ehre und Recht bestimmten den Platz in der Stadt.
+              - Patrizier und Zunfthandwerker hatten das Bürgerrecht.
+              - Die Unterschicht hatte meist kein Bürgerrecht.
+              - Geistliche und Juden lebten nach eigenem Recht.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: schichtung-schaubild-1
+        text: Beschrifte das Schaubild. Welche Gruppe gehört zu welcher Nummer?
+        material:
+          - type: labelled-figure
+            image: images/stadtschichtung-leer.svg
+            alt: "Das Schaubild der Stadtgesellschaft ohne Beschriftung: vier Stufen. 1 der kleine Kasten oben, 2 der mittlere Kasten, 3 der breite Kasten, 4 der gestrichelte Kasten unten."
+            source: eigene Zeichnung
+            licence: CC-BY-4.0
+            legend: false
+            labels:
+              - { marker: "1", x: 43, y: 16, text: Patrizier }
+              - { marker: "2", x: 43, y: 33, text: Zunfthandwerker }
+              - { marker: "3", x: 40, y: 52, text: Unterschicht }
+              - { marker: "4", x: 43, y: 78, text: nebenständische Gruppen }
+        pairsFrom: material
+        distractors: [Hufenbauern, Vasallen]
+        explanation: Oben die Patrizier, dann die Zunfthandwerker und die Unterschicht; getrennt davon die Gruppen mit eigenem Recht.
+      - type: ordering
+        id: schichtung-rang-1
+        text: Ordne diese Stadtbewohner nach ihrem Rang, den höchsten zuerst.
+        items:
+          - ein Fernhandelskaufmann aus altem Geschlecht
+          - ein Schuhmachermeister in der Zunft
+          - ein Geselle ohne eigene Werkstatt
+        explanation: Der Kaufmann gehört zu den Patriziern, der Meister zur Mittelschicht, der Geselle zur Unterschicht.
+      - type: single-choice
+        id: schichtung-ehre-1
+        text: Ein Henker verdient gut. Warum steht er trotzdem ganz unten?
+        options:
+          - text: Er zahlt keine Steuern an die Stadt.
+            correct: false
+            info: Um Steuern ging es hier nicht, sondern um sein Ansehen.
+          - text: Sein Beruf gilt als unehrlich.
+            correct: true
+            info: Neben dem Vermögen bestimmte die Ehre den Platz; „unehrliche“ Berufe standen ganz unten.
+          - text: Er gehört zur Gruppe der Juden.
+            correct: false
+            info: Ein Henker war kein Jude; Juden bildeten eine eigene Gruppe mit eigenem Recht.
+          - text: Er wohnt außerhalb der Stadtmauer.
+            correct: false
+            info: Der Wohnort war nicht der Grund; entscheidend war, dass sein Beruf als unehrlich galt.
+        explanation: Ehre zählte neben Geld – und der Beruf des Henkers galt als unehrlich.
+      - type: single-choice
+        id: schichtung-fall-1
+        text: Ein jüdischer Kaufmann lebt um 1400 in einer Reichsstadt. Wie ist seine Stellung am besten beschrieben?
+        options:
+          - text: Er ist Patrizier und sitzt im Rat.
+            correct: false
+            info: Juden gehörten nicht zu den ratsfähigen Patriziern.
+          - text: Er gehört zur Zunft der Kaufleute.
+            correct: false
+            info: Zünfte waren Zusammenschlüsse von Handwerkern, nicht von Kaufleuten.
+          - text: Er lebt nach eigenem Recht, als nebenständische Gruppe.
+            correct: true
+            info: Juden lebten in der Stadt, unterstanden aber eigenem Recht.
+          - text: Er ist Höriger des Stadtherrn.
+            correct: false
+            info: Hörigkeit gehört zur Grundherrschaft auf dem Land.
+        explanation: Juden bildeten mit den Geistlichen die nebenständischen Gruppen.
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: Als Letztes geht es darum, wie die Bürger ihre Stadt selbst regierten.
+      - type: text
+        text: Seite 13 von 14
