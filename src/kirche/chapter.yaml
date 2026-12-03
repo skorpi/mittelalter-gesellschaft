@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Kirche und Weltdeutung
+summary: Wie die Kirche die Welt erklärte, was Klöster leisteten und warum Papst und König um die Bischöfe stritten.
+pages: [weltdeutung, kloster]

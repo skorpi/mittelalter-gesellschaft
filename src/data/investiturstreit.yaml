@@ -1,0 +1,42 @@
+# Ereignisse des Investiturstreits, geprüft an Wikipedia „Investiturstreit“ (aufgerufen 2026-12-03).
+# date als Text "JJJJ" oder "JJJJ-MM": so sortiert die Ordnen-Aufgabe richtig.
+- date: "1075"
+  label: Frühjahr 1075
+  title: Gregor VII. hält im Dictatus Papae die Rechte des Papstes fest
+  text: Darunter das Recht, Bischöfe abzusetzen und sogar Kaiser.
+- date: "1076-01"
+  label: Januar 1076
+  title: Heinrich IV. und viele Bischöfe sagen sich in Worms von Gregor los
+  text: Auf einem Hoftag erklären sie, Gregor sei nicht rechtmäßig Papst.
+- date: "1076-02"
+  label: Februar 1076
+  title: Gregor VII. setzt Heinrich ab und belegt ihn mit dem Kirchenbann
+  text: Die Untertanen sind damit von ihrem Treueid gelöst.
+- date: "1076-10"
+  label: Oktober 1076
+  title: Die Fürsten drohen in Tribur mit der Wahl eines neuen Königs
+  text: Heinrich soll sich bis Februar 1077 vom Bann lösen.
+- date: "1077-01"
+  label: Januar 1077
+  title: Heinrich IV. erreicht in Canossa die Lösung vom Bann
+  text: Nach drei Tagen im Büßergewand nimmt Gregor den Bann zurück.
+- date: "1077-03"
+  label: März 1077
+  title: Fürsten wählen Rudolf von Rheinfelden zum Gegenkönig
+  text: Trotz Canossa geht der Streit im Reich weiter.
+- date: "1080-06"
+  label: Juni 1080
+  title: Heinrich lässt Gregor absetzen und einen Gegenpapst wählen
+  text: Gregor hatte Heinrich 1080 erneut gebannt; in Brixen wird Clemens III. erhoben.
+- date: "1084"
+  label: Ostern 1084
+  title: Der Gegenpapst krönt Heinrich IV. in Rom zum Kaiser
+  text: Heinrich hat militärisch die Oberhand.
+- date: "1085-05"
+  label: Mai 1085
+  title: Gregor VII. stirbt im Exil in Salerno
+  text: Er war aus Rom geflohen und lebte zuletzt im Schutz der Normannen.
+- date: "1122-09"
+  label: September 1122
+  title: Kaiser und Papst einigen sich im Wormser Konkordat
+  text: Heinrich V. verzichtet auf die Investitur mit Ring und Stab; der Papst lässt ihm die Belehnung mit dem Zepter.
