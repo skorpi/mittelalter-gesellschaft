@@ -28,17 +28,17 @@ blocks:
         options:
           - text: dem Bauern selbst als freiem Eigentümer
             correct: false
-            info: Freie Bauern mit eigenem Land gab es, aber sie wurden im Hochmittelalter immer weniger. Die meisten Bauern arbeiteten auf fremdem Land.
+            info: Freie Bauern mit eigenem Land wurden im Hochmittelalter immer weniger.
           - text: dem König als Besitzer allen Landes
             correct: false
-            info: Der König besaß viel Land, aber nicht alles. Den meisten Boden hatten Adlige, Klöster und Bischöfe.
+            info: Der König besaß viel Land, aber nicht alles.
           - text: einem adligen oder geistlichen Herrn
             correct: true
             info: Adlige, Klöster und Bischöfe besaßen den meisten Boden. Die Bauern bewirtschafteten ihn für sie.
           - text: der Dorfgemeinschaft als gemeinsamer Besitz
             correct: false
-            info: Wiesen und Wald nutzte ein Dorf oft gemeinsam. Die Äcker gehörten aber einem Herrn.
-        explanation: Die meisten Bauern waren von einem Herrn abhängig, dem das Land gehörte. Diese Ordnung heißt Grundherrschaft.
+            info: Wald und Weide nutzte ein Dorf oft gemeinsam, die Äcker nicht.
+        explanation: Das Land gehörte meist einem Herrn, von dem die Bauern abhängig waren.
   - type: section
     id: erklaerung
     title: So war ein Fronhof organisiert
@@ -106,8 +106,8 @@ blocks:
               - { marker: "5", x: 72, y: 80, text: Hufenbauern }
               - { marker: "6", x: 50, y: 58, text: Frondienste }
         pairsFrom: material
-        distractors: [Vasall, Lehen]
-        explanation: Der Grundherr verfügt über Salland und Hufenland. Hofhörige bewirtschaften das Salland, Hufenbauern ihr Hufenland. Mit den Frondiensten arbeiten die Hufenbauern zusätzlich auf dem Salland.
+        distractors: [Meier, Abgaben]
+        explanation: Hofhörige bewirtschaften das Salland, Hufenbauern ihre Hufen und mit Frondiensten zusätzlich das Salland; Meier und Abgaben haben keine Nummer.
       - type: matching
         id: grundherrschaft-begriffe-1
         text: Was bedeutet welcher Begriff?
@@ -117,8 +117,8 @@ blocks:
           - { left: Frondienst, right: "unbezahlte Arbeit auf dem Land des Herrn" }
           - { left: Zehnt, right: "Abgabe eines Zehntels des Ertrags" }
           - { left: familia, right: "alle Abhängigen eines Grundherrn zusammen" }
-        distractors: ["Land, das ein Vasall von seinem Herrn geliehen bekommt"]
-        explanation: Salland und Hufenland sind die zwei Teile des Fronhofsverbands. Frondienst und Zehnt sind Leistungen der Bauern. Land, das ein Vasall geliehen bekommt, ist ein Lehen – das gehört zum Lehnswesen, nicht zur Grundherrschaft.
+        distractors: ["Verwalter, der den Fronhof für den Herrn führt"]
+        explanation: Salland und Hufenland sind die Teile des Fronhofsverbands, Frondienst und Zehnt Leistungen der Bauern; der Verwalter ist der Meier.
       - type: single-choice
         id: grundherrschaft-warum-1
         text: Warum gab ein Grundherr einen Teil seines Landes als Hufen an Bauern aus?
@@ -135,7 +135,7 @@ blocks:
           - text: Der König schrieb vor, dass jeder Bauer einen eigenen Hof besaß.
             correct: false
             info: Eine allgemeine Vorschrift gab es nicht. Abgaben und Dienste unterschieden sich von Herrschaft zu Herrschaft.
-        explanation: Die Ausgabe von Hufen lohnte sich für den Herrn doppelt. Die Bauern sorgten für sich selbst und brachten ihm zugleich Abgaben und Frondienste.
+        explanation: "Hufen lohnten sich für den Herrn doppelt: Die Bauern versorgten sich selbst und dienten ihm."
         links:
           - title: Grundherrschaft (Wikipedia)
             url: "https://de.wikipedia.org/wiki/Grundherrschaft"
@@ -145,17 +145,17 @@ blocks:
         options:
           - text: Der Sohn muss die Hufe vom Grundherrn neu kaufen.
             correct: false
-            info: Eine Hufe wurde nicht verkauft. Sie blieb im Besitz des Herrn, und die Familie bewirtschaftete sie weiter.
+            info: Die Hufe blieb Besitz des Herrn; die Familie bewirtschaftete sie weiter.
           - text: Die Hufe fällt an die Kirche, weil der Bauer hörig war.
             correct: false
-            info: Hörigkeit band den Bauern an seinen Herrn, nicht an die Kirche. Ein Kloster konnte zwar selbst Grundherr sein, erbte aber nicht automatisch.
+            info: Hörigkeit band den Bauern an seinen Herrn, nicht an die Kirche.
           - text: Der Sohn wird frei, weil die Bindung mit dem Tod endet.
             correct: false
-            info: Das gilt für ein Lehen im Lehnswesen, nicht für die Hörigkeit. Die Kinder höriger Bauern waren ebenfalls hörig.
+            info: Die Hörigkeit endete nicht mit dem Tod. Die Kinder höriger Bauern wurden in dieselbe Abhängigkeit hineingeboren.
           - text: Der Herr verlangt eine Abgabe, oft das beste Stück Vieh.
             correct: true
             info: Beim Tod eines Hörigen forderte der Herr eine besondere Abgabe. Oft war es das beste Stück Vieh.
-        explanation: Die Familie darf den Hof weiterführen, bleibt aber hörig. Für den Erbfall verlangte der Herr eine eigene Abgabe, oft das beste Stück Vieh.
+        explanation: Die Familie bleibt hörig und darf weitermachen, zahlt aber für den Erbfall eine Abgabe.
   - type: section
     id: weiter
     title: Wie es weitergeht
