@@ -127,16 +127,16 @@ blocks:
         id: schichtung-fall-1
         text: Ein jüdischer Kaufmann lebt um 1400 in einer Reichsstadt. Wie ist seine Stellung am besten beschrieben?
         options:
-          - text: Er ist Patrizier und sitzt im Rat.
+          - text: Er ist Patrizier und sitzt im Rat der Stadt.
             correct: false
             info: Juden gehörten nicht zu den ratsfähigen Patriziern.
-          - text: Er gehört zur Zunft der Kaufleute.
+          - text: Er gehört zur Zunft der Kaufleute der Stadt.
             correct: false
             info: Zünfte waren Zusammenschlüsse von Handwerkern, nicht von Kaufleuten.
-          - text: Er lebt nach eigenem Recht, als nebenständische Gruppe.
+          - text: Er gehört einer Gruppe mit eigenem Recht an.
             correct: true
             info: Juden lebten in der Stadt, unterstanden aber eigenem Recht.
-          - text: Er ist Höriger des Stadtherrn.
+          - text: Er ist ein Höriger des Stadtherrn geworden.
             correct: false
             info: Hörigkeit gehört zur Grundherrschaft auf dem Land.
         explanation: Juden bildeten mit den Geistlichen die nebenständischen Gruppen.

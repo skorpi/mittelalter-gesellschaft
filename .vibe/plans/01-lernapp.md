@@ -179,6 +179,24 @@ Texteingabe.
 - Sprache: nur Deutsch, Fachbegriffe genau wie auf der Lernliste.
 - Die App prüft keine ausformulierten Antworten; das sagt sie den Lernenden auf der Quellen-Seite.
 
+### Vorschläge an lernapps.net (Text zum Einreichen)
+
+- An `lernapps/apps` (Lernkarte Geschichte, Strang `mittelalter`): neue Kompetenz „Königsherrschaft ohne Staat“ –
+  „Ich kann erklären, wie ein König im Hochmittelalter ohne Hauptstadt und Behörden herrschte: personal, konsensual,
+  rituell und reisend.“ Voraussetzungen: `lehnswesen`, `koenigserhebung`. Grund: In der Oberstufe (z. B.
+  Rheinland-Pfalz, Jahrgangsstufe 11) ist das ein eigener Inhalt; die Karte hat nur die Königserhebung.
+- An `lernapps/app-templates` (Explainer): sichtbarer Seitenzähler „Seite n von N“ unter jeder Inhaltsseite, gezählt
+  über die ganze App. Grund: Lernende wollen sehen, wie viel sie insgesamt geschafft haben; der Fortschrittsbalken
+  oben nennt die Zahl nur Screenreadern. Diese App schreibt die Zeile bis dahin von Hand als Text.
+
+### Durchsicht nach den Regeln der Creatorin (Code)
+
+- Antwortpositionen bei `single-choice` über alle Seiten: Stelle 1 neunmal, 2 neunmal, 3 zehnmal, 4 achtmal; auf
+  keiner Seite zweimal hintereinander dieselbe Stelle. `multiple-choice` wechselnd (1+3, 2+4, 1+4).
+- Keine Jahreszahl in zeitlichen Ordnen-Aufgaben; eine Option, die durch ihre Länge auffiel (Seite 13), angeglichen.
+- Merksätze: je ein Gedanke; zwei Sätze geteilt, einer gekürzt, Merke-Kasten auf Seite 10 ergänzt.
+- Zeilen „Seite n von 14“ stimmen auf allen 14 Seiten.
+
 ### Quellen (geöffnet)
 
 - Lernkarte: https://lernapps.net/apps/map/geschichte.json – verified (Stränge, ids, „Ich kann“-Sätze, `requires`).
@@ -473,7 +491,7 @@ page, which a link. -->
 - [x] Datendatei src/data/ereignisse.yaml mit allen geprüften Jahreszahlen; Seiten 6-7: Kirche und Weltdeutung, Klöster und Orden. Zeigt: Zeitdaten an einer Stelle.
 - [x] Seiten 8-10: Investiturstreit (Streitfrage; Stationen mit Zeitleiste und neu gezogener Ordnen-Aufgabe; Quelleninterpretation Dictatus Papae mit quelle-vier-schritte.svg); Selbsteinschätzung Kapitel 2. Zeigt: Kapitel 2 komplett.
 - [x] Seiten 11-14: Stadtgründung, Stadtluft macht frei, soziale Schichtung mit stadtschichtung.svg, Selbstverwaltung; Selbsteinschätzung Kapitel 3 und der ganzen App. Zeigt: Kapitel 3 komplett.
-- [ ] Durchsicht aller Seiten nach den Regeln der Creatorin: Antwortpositionen zählen, keine Lösung in Fragen, ein Gedanke pro Merksatz, Zeilen 'Seite n von 14' stimmen; Vorschläge an lernapps/apps (Kompetenz Königsherrschaft ohne Staat) und lernapps/app-templates (sichtbarer Seitenzähler) als Text für die Creatorin.
+- [x] Durchsicht aller Seiten nach den Regeln der Creatorin: Antwortpositionen zählen, keine Lösung in Fragen, ein Gedanke pro Merksatz, Zeilen 'Seite n von 14' stimmen; Vorschläge an lernapps/apps (Kompetenz Königsherrschaft ohne Staat) und lernapps/app-templates (sichtbarer Seitenzähler) als Text für die Creatorin.
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

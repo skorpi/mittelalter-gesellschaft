@@ -76,7 +76,7 @@ blocks:
             text: |
               - Der Vasall schuldet dem Lehnsherrn Rat und Hilfe.
               - Der Lehnsherr schuldet dem Vasallen Schutz und Schirm.
-              - Das Lehen bleibt Eigentum des Herrn; der Vasall darf es nur nutzen.
+              - Das Lehen bleibt Eigentum des Herrn.
               - Das Lehnswesen ist ein Vertrag zwischen Freien.
   - type: section
     id: uebung

@@ -82,6 +82,18 @@ blocks:
           - ["4", "Dass es ihm erlaubt ist, Kaiser abzusetzen."]
           - ["5", "Dass er Untertanen von der Treue gegenüber Ungerechten lösen kann."]
   - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Eine Quelleninterpretation hat vier Schritte in fester Reihenfolge.
+              - Jede Aussage über den Inhalt braucht eine Zeilenangabe.
+              - Das Sachurteil trennt den Anspruch einer Quelle von der Wirklichkeit.
+  - type: section
     id: uebung
     title: Übung
     blocks:
