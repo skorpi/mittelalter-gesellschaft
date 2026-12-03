@@ -26,7 +26,7 @@ blocks:
         options:
           - text: das Land der Bauern verwalten und verteilen
             correct: false
-            info: Land verwalteten die Grundherren; das bestimmte nicht den Stand der Geistlichen.
+            info: Land verwalteten die Herren des Landes; das bestimmte nicht den Stand der Geistlichen.
           - text: für alle beten und so ihr Seelenheil sichern
             correct: true
             info: Das Gebet galt als Dienst an der ganzen Gesellschaft. Darum standen die Geistlichen an der Spitze.

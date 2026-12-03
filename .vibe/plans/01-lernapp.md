@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -202,6 +202,14 @@ Texteingabe.
 - Keine Jahreszahl in zeitlichen Ordnen-Aufgaben; eine Option, die durch ihre Länge auffiel (Seite 13), angeglichen.
 - Merksätze: je ein Gedanke; zwei Sätze geteilt, einer gekürzt, Merke-Kasten auf Seite 10 ergänzt.
 - Zeilen „Seite n von 14“ stimmen auf allen 14 Seiten.
+
+### Ganze App als Lernende geprüft (Code)
+
+- Selbst durchgespielt (kein Unteragent): Reihenfolge der Seiten, Übergänge „Wie es weitergeht“, Fachbegriffe vor
+  ihrer Definition, gleiche Jahreszahlen auf allen Seiten, Zähler „Seite n von 14“.
+- Behoben: „Grundherren“ stand auf Seite 2 vor der Erklärung der Grundherrschaft (Seite 3) – umformuliert. Der
+  Hinweis auf das Lehnswesen am Ende von Seite 3 bleibt als Ausblick.
+- Auf Seite 3 (Musterseite) früher behoben: Begriffe der nächsten Seite („Vasall“, „Lehen“) als falsche Antworten.
 
 ### Quellen (geöffnet)
 
@@ -501,9 +509,9 @@ page, which a link. -->
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit
