@@ -462,7 +462,7 @@ page, which a link. -->
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite 3 Grundherrschaft (Kapitel land-und-herrschaft): Schaubild fronhofsverband.svg (Erklär- und Aufgabenfassung), Begriffe Grundherrschaft, Hörigkeit, familia als definition, vier Aufgaben (M2, M1, M5, M6) mit wechselnden Antwortpositionen, Merke, Zeile 'Seite 3 von 14'. Zeigt: wie jede Seite aussieht.
+- [x] Musterseite 3 Grundherrschaft (Kapitel land-und-herrschaft): Schaubild fronhofsverband.svg (Erklär- und Aufgabenfassung), Begriffe Grundherrschaft, Hörigkeit, familia als definition, vier Aufgaben (M2, M1, M5, M6) mit wechselnden Antwortpositionen, Merke, Zeile 'Seite 3 von 14'. Zeigt: wie jede Seite aussieht.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
