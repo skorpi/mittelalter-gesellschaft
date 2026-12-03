@@ -5,59 +5,150 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Gesellschaft im Mittelalter“ für Geschichte, Oberstufe. Strang `geschichte/mittelalter` der Lernkarte.
+Nur Deutsch. 14 Seiten in 3 Kapiteln.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+- Gymnasium, Rheinland-Pfalz, Jahrgangsstufe 11, erstes Halbjahr, Geschichte Grundkurs.
+- Orientierung: eine Lernliste zur Kursarbeit (Stunden 01–08) mit Themen und Fachbegriffen. Sie bleibt lokal und
+  kommt nicht ins Repo. Kein Lehrplan geprüft: Die App hat einen Strang, die Lernkarte gibt die Reihenfolge.
+- Die Lernkarte endet bei Klasse 9–10. Die App übt Kompetenzen des Bands 7-8 auf Oberstufen-Niveau: mit Fachbegriffen,
+  Quellenarbeit und genauen Jahreszahlen.
+- Nicht geübt: begründet urteilen (Anforderungsbereich 3) und freie Texteingaben – Entscheidung der Creatorin.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel `land-und-herrschaft`:
+
+1. `land-und-herrschaft/wiederholung` – Sammel-Wiederholung (`recap`), keine eigene Kompetenz:
+   `geschichte/epochen` („Ich kann die Epochen Urgeschichte, Antike, Mittelalter und Neuzeit in die richtige
+   Reihenfolge bringen und ungefähr datieren.“), dazu `geschichte/karl-der-grosse`, `geschichte/kaiserkroenung-800`,
+   `geschichte/heiliges-roemisches-reich`. Vertieft: die vier Kriterien einer Epochengrenze.
+2. `land-und-herrschaft/staende` – `staendegesellschaft`: „Ich kann die mittelalterliche Ständegesellschaft mit
+   Geistlichen, Adligen und Bauern beschreiben.“
+3. `land-und-herrschaft/grundherrschaft` – `grundherrschaft`: „Ich kann erklären, wie Bauern in der Grundherrschaft
+   lebten und arbeiteten, zum Beispiel mit Abgaben, Frondiensten und Dreifelderwirtschaft.“
+4. `land-und-herrschaft/lehnswesen` – `lehnswesen`: „Ich kann das Lehnswesen erklären: wer wem Land gab und wer dafür
+   Treue und Dienste schuldete.“
+5. `land-und-herrschaft/koenigsherrschaft` – `koenigserhebung`: „Ich kann an einer Königserhebung erklären, wie
+   Rituale und Symbole wie Salbung und Krone die Herrschaft eines Königs rechtfertigten.“ Die Seite behandelt
+   Königsherrschaft ohne Staat (personal, konsensual, rituell, reisend); die Karte hat dafür keine eigene Kompetenz.
+
+Kapitel `kirche`:
+
+6. `kirche/weltdeutung` – `glaube-im-mittelalter`: „Ich kann erklären, welche Rolle der christliche Glaube und die
+   Kirche im Leben der Menschen im Mittelalter spielten.“ Link auf `christen-im-roemischen-reich`.
+7. `kirche/kloster` – `kloster`: „Ich kann das Leben in einem Kloster beschreiben und erklären, warum Klöster für
+   Glauben, Bildung und Wirtschaft wichtig waren.“
+8. `kirche/investiturstreit` – `investiturstreit`: „Ich kann erklären, worum Kaiser und Papst im Investiturstreit
+   stritten und warum Heinrich IV. nach Canossa ging.“ Drei Seiten: `investiturstreit` (Streitfrage),
+   `stationen` (1075–1122), `quelle` (Quelleninterpretation am Dictatus Papae).
+
+Kapitel `stadt`:
+
+9. `stadt/gruendung` – `stadtgruendung`: „Ich kann erklären, warum im Mittelalter Städte gegründet wurden und was eine
+   Stadt von einem Dorf unterschied, zum Beispiel Markt, Mauer und Stadtrecht.“
+10. `stadt/stadtluft` – `stadtluft-macht-frei`: „Ich kann erklären, warum das Leben in der Stadt für viele Menschen
+    anziehend war („Stadtluft macht frei“).“
+11. `stadt/schichtung` – `stadtgesellschaft`: „Ich kann die Gesellschaft einer mittelalterlichen Stadt beschreiben:
+    Patrizier, Handwerker in Zünften, Unterschichten und Minderheiten.“
+12. `stadt/selbstverwaltung` – `selbstverwaltung-der-stadt`: „Ich kann erklären, wie sich die Bürger einer Stadt mit
+    einem Rat selbst verwalteten und was eine Reichsstadt war.“
+
+Die Ids der Aufgaben stehen in den Seitendateien; sie folgen dem Schema `<seite>-<muster>-<n>`, z. B.
+`grundherrschaft-zuordnen-1`.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Jede Seite hat diese Abschnitte, Ids gleich auf allen Seiten, Titel passend zur Seite:
+  1. `einstieg` – Ziel der Seite in zwei Sätzen (was man danach kann, worauf es aufbaut), dann eine leichte
+     Einstiegsfrage (Muster M5 oder M6) mit Begründung.
+  2. `erklaerung` – höchstens drei kurze Absätze, Fachbegriffe als `definition`, ein Schaubild.
+  3. `quelle` – nur wo eine geprüfte Quelle da ist (Seiten `staende`, `investiturstreit`, `quelle`).
+  4. `zeitleiste` – nur wo Jahreszahlen vorkommen; nie im selben Abschnitt wie eine Aufgabe zu denselben Jahren.
+  5. `merke` – Merksätze, je ein Gedanke pro Satz.
+  6. `uebung` – mindestens vier Aufgaben, leicht → schwer, davon mindestens zwei `matching` oder `ordering`.
+- Ende jeder Seite: ein Satz zur nächsten Seite, dann als letzter Block der Absatz „Seite n von 14“, über alle Kapitel
+  gezählt (Reihenfolge: Kapitel 1 Seiten 1–5, Kapitel 2 Seiten 6–10, Kapitel 3 Seiten 11–14).
+- Länge: höchstens 350 Wörter Lesetext je Seite. Kein durchgehender Fall; jede Seite beginnt mit einer Quelle, einer
+  Szene oder einer Frage aus der Kursarbeit.
+- Selbsteinschätzung je Kapitel und für die ganze App.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- Ansprache: „du“, sachlich, Oberstufe. Nicht kindlich.
+- Fachbegriffe genau wie auf der Lernliste der Creatorin: Grundherrschaft, Hörigkeit, familia, Lehnswesen, Investitur,
+  Königsherrschaft, Reisekönigtum, Dictatus Papae, Kirchenbann, Konkordat, oratores, bellatores, laboratores, Zünfte,
+  Patrizier, Bürgerrecht, Stadtrepublik. Dazu Salland, Hufenland, Fronhofsverband, Frondienste, Vasallität, Lehen.
+- Jeder Begriff wird genau einmal als `definition` erklärt, auf der Seite, wo er zuerst gebraucht wird; das Glossar
+  baut die Laufzeit daraus.
+- Nicht verwenden: „Feudalismus“ als Ersatz für „Lehnswesen“; „Leibeigene“ als Ersatz für „Hörige“.
+- „ora et labora“ ist eine spätere Kurzformel der Benediktsregel, kein Wortlaut der Regel: so bezeichnen.
+- Jahreszahlen als Zahl („1077“), Monat nur, wo geprüft („Januar 1077“). „um“ bei ungefähren Jahren („um 1020“).
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+Regeln der Creatorin, für jede Aufgabe:
+
+- Bei `single-choice` und `multiple-choice` zeigt die Laufzeit die Optionen in der Reihenfolge der Datei. Die richtige
+  Option steht daher an wechselnder Stelle – mal vorn, mal in der Mitte, mal hinten, ohne Muster. Pro Seite die
+  Positionen zählen.
+- Keine Lösung in der Aufgabe: keine Jahreszahl im Text einer zeitlichen Ordnen-Aufgabe; kein Begriff der Lösung in der
+  Frage; falsche Optionen gleich lang und gleich gebaut wie die richtige.
+- Merksätze: ein Gedanke pro Satz; lieber zwei Merksätze als einer, der zwei Dinge mischt.
+
+| Muster | Form | Beispiel (Seite, Aufgabe) |
+|---|---|---|
+| M1 Begriff zuordnen | `matching`, 4–5 Paare Begriff ↔ Bedeutung | `grundherrschaft`, `grundherrschaft-begriffe-1` |
+| M2 Schaubild beschriften | `matching`: Nummer im Aufgaben-Schaubild ↔ Begriff | `grundherrschaft`, `grundherrschaft-schaubild-1` |
+| M3 Zeitlich ordnen | `ordering`, 4–5 Ereignisse ohne Jahreszahl | `stationen` |
+| M3g Zeitlich ordnen, neu gezogen | `generated` aus `src/data/ereignisse.yaml`, 4 Ereignisse, Reihenfolge | `stationen` |
+| M4 Jahr zuordnen | `matching` Ereignis ↔ Jahr, mit Nachbarjahren | `stationen`, `gruendung` |
+| M5 Erklärung wählen | `single-choice`, 4 gleich gebaute Optionen, Grund je falscher | `grundherrschaft`, `grundherrschaft-warum-1` |
+| M6 Fall entscheiden | `single-choice` zu einer kurzen Szene | `grundherrschaft`, `grundherrschaft-fall-1` |
+| M7 Aussagen prüfen | `multiple-choice`, 1–3 richtig, höchstens eine je Seite | `kloster` |
+| M8 Quellenschritt | `ordering` der vier Schritte; `matching` Leitfrage ↔ Schritt; `single-choice` „In welcher Zeile …?“ | `quelle` |
+
+- Jede Aufgabe hat Feedback für jede falsche Antwort (was falsch ist, woran man es erkennt) und `examples` (richtig /
+  typisch falsch).
+- Kein eigener Vue-Baustein.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- Eigene SVG-Schaubilder in `src/images/`, Lizenz CC BY 4.0, Quelle „eigene Zeichnung“. Von oben nach unten
+  aufgebaut, lesbar bei 360 px, Schrift mindestens 14 px.
+- Farben in allen Schaubildern gleich: Herrschende / obere Gruppe `#f2d7a6`, mittlere Gruppe / Vasallen `#dce6f2`,
+  Bauern / Land / untere Gruppe `#e3edd5`, außerhalb des Schemas grau gestrichelt `#eeeeee`. Text schwarz `#222`.
+- Zu jedem Struktur-Schaubild gibt es eine Aufgabenfassung mit nummerierten, leeren Feldern ①–⑥
+  (`<name>-aufgabe.svg`), die nur in `uebung` steht.
+- Schaubilder: `fronhofsverband`, `lehnswesen`, `staende`, `stadtschichtung`, `quelle-vier-schritte`.
+- Bildunterschrift sagt, worauf man schauen soll; `alt` sagt, was zu sehen ist – in der Aufgabenfassung nur die
+  Nummern, nie die Lösung.
+- Zeitleisten (`timeline`) lesen `src/data/ereignisse.yaml`.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+- Lernkarte `geschichte` (lernapps.net, Quelle `map/geschichte.yaml` in `lernapps/apps`): Kompetenzen und
+  `requires`.
+- Fakten geprüft an Wikipedia (CC BY-SA 4.0, nur Fakten, keine Sätze): „Investiturstreit“, „Grundherrschaft“,
+  „Lehnswesen“, „Stadtluft macht frei“, „Geschichte Münchens“, „Freiburg im Breisgau“, „Benediktsregel“, „Zeitalter“.
+- Nicht geprüft: Ständelehre (Adalbero von Laon), die einzelnen Freiburger Zusicherungen von 1120, Cluny 910, Cîteaux
+  1098. Hier folgt die App der Lernliste; vor dem Zeigen eines Wortlauts wird er an einer offenen Quelle geprüft.
+- Quellen in der App: nur gemeinfreie lateinische Originale mit eigener Übersetzung (CC BY 4.0, als „eigene
+  Übersetzung“ bezeichnet), mit nummerierten Zeilen.
+- Das Material der Creatorin (Lernliste, Schulbuchseiten) bleibt lokal: kein Text, kein Bild, keine Übersetzung daraus.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Kompetenz im Strang `mittelalter` der Karte wählen (`map/geschichte.yaml`), `requires` prüfen.
+2. Ordner `src/<kapitel>/` mit `chapter.yaml` und einer Datei je Seite, Abschnitte wie unter „Content structure“.
+3. Neue Jahreszahlen in `src/data/ereignisse.yaml` ergänzen, mit Quelle im Feld `geprueft`.
+4. Aufgaben nach den Mustern M1–M8; Regeln der Creatorin prüfen (Positionen zählen, keine Lösung in der Frage).
+5. Die Zeilen „Seite n von N“ auf allen Seiten neu nummerieren.
+6. `npx --no -- lernapps check`, dann commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Ein Beispiel des Assistenten (Canossa als Fehlvorstellung) war im Plan als Stolperstein der Creatorin vermerkt.
+  Nur eintragen, was die Creatorin selbst sagt; eigene Beispiele bekommen keinen Schwerpunkt.
