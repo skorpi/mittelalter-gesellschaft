@@ -65,12 +65,19 @@ Die Ids der Aufgaben stehen in den Seitendateien; sie folgen dem Schema `<seite>
   1. `einstieg` – Ziel der Seite in zwei Sätzen (was man danach kann, worauf es aufbaut), dann eine leichte
      Einstiegsfrage (Muster M5 oder M6) mit Begründung.
   2. `erklaerung` – höchstens drei kurze Absätze, Fachbegriffe als `definition`, ein Schaubild.
-  3. `quelle` – nur wo eine geprüfte Quelle da ist (Seiten `staende`, `investiturstreit`, `quelle`).
+  3. `quelle` – nur wo ein geprüfter Wortlaut da ist: Seite `kirche/quelle` (Dictatus Papae, Sätze II, III, VIII,
+     XII, XXVII lateinisch als `quote`, darunter die eigene Übersetzung als Tabelle „Zeile | Übersetzung“ mit Zeilen
+     1–5 für Fragen mit Zeilenbeleg). Adalbero von Laon wird auf `staende` nur in eigenen Worten wiedergegeben, weil
+     der lateinische Wortlaut nicht geprüft werden konnte.
   4. `zeitleiste` – nur wo Jahreszahlen vorkommen; nie im selben Abschnitt wie eine Aufgabe zu denselben Jahren.
-  5. `merke` – Merksätze, je ein Gedanke pro Satz.
+  5. `merke` – ein `note`-Kasten „Merke“ mit Merksätzen, je ein Gedanke pro Satz.
   6. `uebung` – mindestens vier Aufgaben, leicht → schwer, davon mindestens zwei `matching` oder `ordering`.
-- Ende jeder Seite: ein Satz zur nächsten Seite, dann als letzter Block der Absatz „Seite n von 14“, über alle Kapitel
-  gezählt (Reihenfolge: Kapitel 1 Seiten 1–5, Kapitel 2 Seiten 6–10, Kapitel 3 Seiten 11–14).
+  7. `weiter` – ein Satz zur nächsten Seite (am Kapitelende ein Rückblick), dann als letzter Block ein eigener
+     `text`-Block „Seite n von 14“, über alle Kapitel gezählt (Kapitel 1 Seiten 1–5, Kapitel 2 Seiten 6–10,
+     Kapitel 3 Seiten 11–14).
+- Die Wiederholung (Seite 1) hat nur `einstieg`, `erklaerung`, `uebung` (zwei Aufgaben) und `weiter`.
+- Die Seite `stationen` hat `zeitleiste` vor `erklaerung`; zwischen Zeitleiste und Übung steht immer ein anderer
+  Abschnitt.
 - Länge: höchstens 350 Wörter Lesetext je Seite. Kein durchgehender Fall; jede Seite beginnt mit einer Quelle, einer
   Szene oder einer Frage aus der Kursarbeit.
 - Selbsteinschätzung je Kapitel und für die ganze App.
@@ -103,7 +110,7 @@ Regeln der Creatorin, für jede Aufgabe:
 | M1 Begriff zuordnen | `matching`, 4–5 Paare Begriff ↔ Bedeutung | `grundherrschaft`, `grundherrschaft-begriffe-1` |
 | M2 Schaubild beschriften | `matching`: Nummer im Aufgaben-Schaubild ↔ Begriff | `grundherrschaft`, `grundherrschaft-schaubild-1` |
 | M3 Zeitlich ordnen | `ordering`, 4–5 Ereignisse ohne Jahreszahl | `stationen` |
-| M3g Zeitlich ordnen, neu gezogen | `generated` aus `src/data/ereignisse.yaml`, 4 Ereignisse, Reihenfolge | `stationen` |
+| M3g Zeitlich ordnen, neu gezogen | `generated` aus `src/data/investiturstreit.yaml` (`pick: 4`, `sortBy(events, date)`, `compare: order`) | `stationen`, `stationen-neu-1` |
 | M4 Jahr zuordnen | `matching` Ereignis ↔ Jahr, mit Nachbarjahren | `stationen`, `gruendung` |
 | M5 Erklärung wählen | `single-choice`, 4 gleich gebaute Optionen, Grund je falscher | `grundherrschaft`, `grundherrschaft-warum-1` |
 | M6 Fall entscheiden | `single-choice` zu einer kurzen Szene | `grundherrschaft`, `grundherrschaft-fall-1` |
@@ -125,7 +132,7 @@ Regeln der Creatorin, für jede Aufgabe:
 - Schaubilder: `fronhofsverband`, `lehnswesen`, `staende`, `stadtschichtung`, `quelle-vier-schritte`.
 - Bildunterschrift sagt, worauf man schauen soll; `alt` sagt, was zu sehen ist – in der Aufgabenfassung nur die
   Nummern, nie die Lösung.
-- Zeitleisten (`timeline`) lesen `src/data/ereignisse.yaml`.
+- Die Zeitleiste auf `stationen` liest `src/data/investiturstreit.yaml`; die kurze Zeitleiste der Wiederholung (um 1450, 1492, 1517) steht als `events` direkt auf der Seite.
 
 ## Sources
 
@@ -133,8 +140,11 @@ Regeln der Creatorin, für jede Aufgabe:
   `requires`.
 - Fakten geprüft an Wikipedia (CC BY-SA 4.0, nur Fakten, keine Sätze): „Investiturstreit“, „Grundherrschaft“,
   „Lehnswesen“, „Stadtluft macht frei“, „Geschichte Münchens“, „Freiburg im Breisgau“, „Benediktsregel“, „Zeitalter“.
-- Nicht geprüft: Ständelehre (Adalbero von Laon), die einzelnen Freiburger Zusicherungen von 1120, Cluny 910, Cîteaux
-  1098. Hier folgt die App der Lernliste; vor dem Zeigen eines Wortlauts wird er an einer offenen Quelle geprüft.
+- Zusätzlich geprüft: „Adalbero von Laon“ (um 1025 Gedicht an König Robert), „Abtei Cluny“ (910), „Zisterzienser“
+  (Cîteaux 1098), „Bettelorden“ (13. Jahrhundert), „Reisekönigtum“, „Salbung“; Dictatus Papae lateinisch nach der
+  Edition Caspar 1920 (über Wikipedia „Dictatus papae“ und einen Abdruck der Edition).
+- Nicht geprüft: der lateinische Vers Adalberos zur Dreiteilung (darum nicht zitiert) und die einzelnen Freiburger
+  Zusicherungen von 1120 (nach der Lernliste und den Buchseiten der Creatorin).
 - Quellen in der App: nur gemeinfreie lateinische Originale mit eigener Übersetzung (CC BY 4.0, als „eigene
   Übersetzung“ bezeichnet), mit nummerierten Zeilen.
 - Das Material der Creatorin (Lernliste, Schulbuchseiten) bleibt lokal: kein Text, kein Bild, keine Übersetzung daraus.
@@ -143,10 +153,14 @@ Regeln der Creatorin, für jede Aufgabe:
 
 1. Kompetenz im Strang `mittelalter` der Karte wählen (`map/geschichte.yaml`), `requires` prüfen.
 2. Ordner `src/<kapitel>/` mit `chapter.yaml` und einer Datei je Seite, Abschnitte wie unter „Content structure“.
-3. Neue Jahreszahlen in `src/data/ereignisse.yaml` ergänzen, mit Quelle im Feld `geprueft`.
+3. Neue Jahreszahlen des Investiturstreits in `src/data/investiturstreit.yaml` ergänzen (Felder nur `date` als Text
+   „JJJJ“ oder „JJJJ-MM“, `label`, `title`, `text`; jeder Datensatz alle vier; die Quelle als Kommentar oben). Für
+   andere Themen eine eigene Datendatei mit denselben Feldern.
 4. Aufgaben nach den Mustern M1–M8; Regeln der Creatorin prüfen (Positionen zählen, keine Lösung in der Frage).
 5. Die Zeilen „Seite n von N“ auf allen Seiten neu nummerieren.
-6. `npx --no -- lernapps check`, dann commit.
+6. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (je
+   Kapitel in `chapter.yaml`; derzeit zwei Übungen je Inhaltsseite).
+7. `npx --no -- lernapps check`, dann commit.
 
 ## Rules learned from mistakes
 

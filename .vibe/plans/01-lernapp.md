@@ -43,6 +43,12 @@ Texteingabe.
 - Eigene Texte statt Schulbuch: Das Buch ist urheberrechtlich geschützt, die App ist öffentlich.
 - `scope` ja: Die App folgt der Lernliste der Creatorin; der Scope hält den Tutor bei diesen Inhalten und nimmt
   das Urteilen ausdrücklich heraus (`out`).
+- Datendatei `investiturstreit.yaml` statt `ereignisse.yaml` (guess): Zeitleisten-Daten erlauben nur `date`, `label`,
+  `title`, `text`; die neu gezogene Ordnen-Aufgabe soll nur Ereignisse eines Themas mischen. Sortiert wird nach `date`.
+- Kein Wortlaut von Adalbero von Laon (guess): Der lateinische Vers ließ sich an keiner offenen Quelle prüfen; die Seite
+  gibt ihn in eigenen Worten wieder. Dictatus Papae lateinisch geprüft, Übersetzung eigene.
+- Selbsteinschätzung schon in Code angelegt (je Kapitel, zwei Übungen je Inhaltsseite), weil der Plan sie bei den
+  Seiten-Aufgaben nennt.
 
 ## Notes
 
@@ -493,7 +499,7 @@ page, which a link. -->
 - [x] Seiten 11-14: Stadtgründung, Stadtluft macht frei, soziale Schichtung mit stadtschichtung.svg, Selbstverwaltung; Selbsteinschätzung Kapitel 3 und der ganzen App. Zeigt: Kapitel 3 komplett.
 - [x] Durchsicht aller Seiten nach den Regeln der Creatorin: Antwortpositionen zählen, keine Lösung in Fragen, ein Gedanke pro Merksatz, Zeilen 'Seite n von 14' stimmen; Vorschläge an lernapps/apps (Kompetenz Königsherrschaft ohne Staat) und lernapps/app-templates (sichtbarer Seitenzähler) als Text für die Creatorin.
 <!-- tasks: pages (6 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
