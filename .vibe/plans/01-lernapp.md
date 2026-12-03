@@ -41,6 +41,8 @@ Texteingabe.
   Simulation gibt.
 - Dauerhafte Katalog-App statt Üben-App: Wunsch der Creatorin.
 - Eigene Texte statt Schulbuch: Das Buch ist urheberrechtlich geschützt, die App ist öffentlich.
+- `scope` ja: Die App folgt der Lernliste der Creatorin; der Scope hält den Tutor bei diesen Inhalten und nimmt
+  das Urteilen ausdrücklich heraus (`out`).
 
 ## Notes
 
@@ -453,12 +455,12 @@ page, which a link. -->
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Musterseite 3 Grundherrschaft (Kapitel land-und-herrschaft): Schaubild fronhofsverband.svg (Erklär- und Aufgabenfassung), Begriffe Grundherrschaft, Hörigkeit, familia als definition, vier Aufgaben (M2, M1, M5, M6) mit wechselnden Antwortpositionen, Merke, Zeile 'Seite 3 von 14'. Zeigt: wie jede Seite aussieht.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
