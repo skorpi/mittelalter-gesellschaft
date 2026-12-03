@@ -1,0 +1,179 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Investiturstreit – eine Quelle in vier Schritten
+description: "Quelleninterpretation in vier Schritten am Dictatus Papae: formale Einordnung, inhaltliche Analyse mit Zeilenbeleg, historischer Kontext, Sachurteil."
+competencies: [investiturstreit]
+scope: |
+  Eine Quelle wird in vier Schritten interpretiert. 1. Formale Einordnung: Verfasser und sein Standpunkt, Zeit, Art der
+  Quelle, Adressat. 2. Inhaltliche Analyse: Was sagt die Quelle? Jede Aussage wird mit einer Zeilenangabe belegt.
+  3. Historischer Kontext: In welche Situation gehört die Quelle? 4. Sachurteil: Was zeigt die Quelle, was nicht, und
+  wie weit reicht ihre Aussage? Geübt wird an fünf Sätzen des Dictatus Papae von 1075, einer Liste von Leitsätzen über
+  die Rechte des Papstes im Briefregister Gregors VII., aus der Sicht des Reformpapsttums. Die eigene Übersetzung in
+  fünf Zeilen: Zeile 1, nur der römische Bischof heißt mit Recht allgemein; Zeile 2, nur er kann Bischöfe absetzen
+  oder wieder einsetzen; Zeile 3, nur er darf die kaiserlichen Herrschaftszeichen tragen; Zeile 4, er darf Kaiser
+  absetzen; Zeile 5, er kann Untertanen von der Treue gegenüber Ungerechten lösen. Kontext: Kirchenreform und Beginn
+  des Investiturstreits. Sachurteil: Die Quelle zeigt den Anspruch des Papstes, nicht seine tatsächliche Macht; ob
+  Gregor sie selbst verfasst hat, ist umstritten. Die App prüft keine ausformulierten Interpretationen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite übst du die vier Schritte der Quelleninterpretation an einer Quelle, die du schon kennst: dem
+          Dictatus Papae. Die App prüft nur Auswahl und Ordnen – das Ausformulieren übst du auf Papier.
+      - type: single-choice
+        id: quelle-einstieg-1
+        text: Du bekommst in der Kursarbeit eine unbekannte Quelle. Womit beginnst du?
+        options:
+          - text: mit deinem Urteil, ob die Quelle recht hat
+            correct: false
+            info: Das Urteil steht am Ende, wenn du die Quelle verstanden hast.
+          - text: mit dem historischen Hintergrund der Zeit
+            correct: false
+            info: Der Kontext ist Schritt 3. Erst musst du wissen, was die Quelle ist und sagt.
+          - text: mit einer Zusammenfassung mit Zeilenangaben
+            correct: false
+            info: Die inhaltliche Analyse ist Schritt 2.
+          - text: mit Verfasser, Zeit, Art und Adressat der Quelle
+            correct: true
+            info: Die formale Einordnung ist der erste Schritt.
+        explanation: Zuerst ordnest du die Quelle formal ein.
+  - type: section
+    id: erklaerung
+    title: Die vier Schritte
+    blocks:
+      - type: figure
+        image: images/quelle-vier-schritte.svg
+        alt: "Vier Kästen untereinander mit Pfeilen: 1 Formale Einordnung – wer schreibt, mit welchem Standpunkt, wann, welche Art, an wen. 2 Inhaltliche Analyse – was sagt die Quelle, Belege mit Zeilenangabe. 3 Historischer Kontext – in welche Situation gehört die Quelle. 4 Sachurteil – was zeigt sie, was nicht, wie weit reicht ihre Aussage."
+        caption: Jeder Schritt hat seine Leitfragen. Arbeite sie von oben nach unten ab.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+  - type: section
+    id: quelle
+    title: Die Quelle
+    blocks:
+      - type: text
+        text: Fünf der 27 Sätze des Dictatus Papae, zuerst im lateinischen Original, dann in eigener Übersetzung mit Zeilen.
+      - type: quote
+        text: |
+          II. Quod solus Romanus pontifex iure dicatur universalis.
+
+          III. Quod ille solus possit deponere episcopos vel reconciliare.
+
+          VIII. Quod solus possit uti imperialibus insigniis.
+
+          XII. Quod illi liceat imperatores deponere.
+
+          XXVII. Quod a fidelitate iniquorum subiectos potest absolvere.
+        origin:
+          author: Papst Gregor VII. (zugeschrieben)
+          work: Dictatus Papae, im Register Gregors VII. (II, 55a)
+          year: 1075
+        source: "Das Register Gregors VII., hg. von Erich Caspar (MGH Epistolae selectae 2,1), Berlin 1920, S. 201–208"
+        licence: gemeinfrei
+      - type: table
+        caption: "Eigene Übersetzung (Lizenz CC BY 4.0)"
+        header: [Zeile, Übersetzung]
+        rows:
+          - ["1", "Dass allein der römische Bischof mit Recht „allgemein“ genannt wird."]
+          - ["2", "Dass er allein Bischöfe absetzen oder wieder einsetzen kann."]
+          - ["3", "Dass er allein die kaiserlichen Herrschaftszeichen tragen darf."]
+          - ["4", "Dass es ihm erlaubt ist, Kaiser abzusetzen."]
+          - ["5", "Dass er Untertanen von der Treue gegenüber Ungerechten lösen kann."]
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: quelle-schritte-1
+        text: Bring die vier Schritte der Quelleninterpretation in die richtige Reihenfolge.
+        items: [formale Einordnung, inhaltliche Analyse, historischer Kontext, Sachurteil]
+        explanation: Erst einordnen, dann den Inhalt erschließen, dann in die Zeit stellen, zuletzt urteilen.
+      - type: matching
+        id: quelle-leitfragen-1
+        text: Zu welchem Schritt gehört welche Leitfrage?
+        pairs:
+          - { left: "Wer hat den Text verfasst, und für wen?", right: formale Einordnung }
+          - { left: "Welche Aussage steht in welcher Zeile?", right: inhaltliche Analyse }
+          - { left: "Welcher Konflikt herrschte, als der Text entstand?", right: historischer Kontext }
+          - { left: "Was verrät der Text, und was verschweigt er?", right: Sachurteil }
+        explanation: Jede Leitfrage gehört zu genau einem Schritt.
+      - type: single-choice
+        id: quelle-einordnung-1
+        text: "Schritt 1: Aus wessen Sicht ist der Dictatus Papae geschrieben?"
+        options:
+          - text: aus der Sicht des Reformpapsttums
+            correct: true
+            info: Die Sätze stehen im Register Gregors VII. und vertreten die Ansprüche des Papstes.
+          - text: aus der Sicht der deutschen Fürsten
+            correct: false
+            info: Die Fürsten kommen im Text nicht vor; sie verfolgten eigene Ziele.
+          - text: aus der Sicht des Königs Heinrich IV.
+            correct: false
+            info: Heinrich war der Gegner dieser Ansprüche.
+          - text: aus der Sicht eines königstreuen Bischofs
+            correct: false
+            info: Königstreue Bischöfe standen auf Heinrichs Seite und lehnten diese Ansprüche ab.
+        explanation: Der Text vertritt den Standpunkt des Papstes.
+      - type: single-choice
+        id: quelle-zeile-1
+        text: "Schritt 2: In welcher Zeile beansprucht der Papst, einen Kaiser abzusetzen?"
+        options:
+          - text: Zeile 2
+            correct: false
+            info: Zeile 2 handelt von Bischöfen, nicht vom Kaiser.
+          - text: Zeile 3
+            correct: false
+            info: Zeile 3 handelt von den kaiserlichen Herrschaftszeichen, nicht von einer Absetzung.
+          - text: Zeile 4
+            correct: true
+            info: Zeile 4 sagt, dass es dem Papst erlaubt ist, Kaiser abzusetzen.
+          - text: Zeile 5
+            correct: false
+            info: Zeile 5 lässt Untertanen von der Treue los, nennt aber keine Absetzung.
+        explanation: Der Beleg ist Zeile 4.
+      - type: single-choice
+        id: quelle-kontext-1
+        text: "Schritt 3: In welche Situation gehört die Quelle?"
+        options:
+          - text: in den Streit um die Wahl Rudolfs zum Gegenkönig
+            correct: false
+            info: Die Wahl Rudolfs fand erst 1077 statt.
+          - text: in die Kirchenreform und den Beginn des Streits
+            correct: true
+            info: 1075 forderten die Reformer die Freiheit der Kirche, und der Streit begann.
+          - text: in die Einigung zwischen Kaiser und Papst
+            correct: false
+            info: Die Einigung kam erst 1122.
+          - text: in die Gründung der Abtei Cluny durch einen Herzog
+            correct: false
+            info: Cluny wurde schon 910 gegründet, lange vor dem Text.
+        explanation: Der Dictatus Papae gehört an den Anfang des Investiturstreits.
+      - type: single-choice
+        id: quelle-urteil-1
+        text: "Schritt 4: Was kann man aus der Quelle sicher schließen?"
+        options:
+          - text: dass der Papst im Reich wirklich alle Bischöfe absetzte
+            correct: false
+            info: Die Quelle nennt einen Anspruch. Ob er durchgesetzt wurde, sagt sie nicht.
+          - text: welche Rechte der Papst für sich beanspruchte
+            correct: true
+            info: Die Quelle zeigt den Anspruch, nicht die tatsächliche Macht.
+          - text: dass Heinrich IV. die Sätze ausdrücklich anerkannte
+            correct: false
+            info: Davon sagt die Quelle nichts; Heinrich bekämpfte die Ansprüche.
+          - text: dass Gregor VII. jeden Satz selbst verfasst hat
+            correct: false
+            info: Wer die Sätze verfasst hat, ist in der Forschung umstritten.
+        explanation: Ein Sachurteil trennt den Anspruch einer Quelle von der Wirklichkeit.
+  - type: section
+    id: weiter
+    title: Rückblick und Ausblick
+    blocks:
+      - type: text
+        text: |
+          Damit hast du Kapitel 2 geschafft: Du kannst die Rolle der Kirche, die Klöster und den Investiturstreit
+          erklären und eine Quelle in vier Schritten erschließen. Im letzten Kapitel geht es um die Stadt.
+      - type: text
+        text: Seite 10 von 14
