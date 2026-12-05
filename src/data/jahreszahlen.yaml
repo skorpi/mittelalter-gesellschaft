@@ -1,0 +1,130 @@
+# Alle Jahreszahlen der App (Umfang A + B aus Plan 02). Geprüft an Lernliste, Schulbuchseiten der Creatorin
+# und Wikipedia (siehe Plan 02, „Notes“). Die Jahre des Investiturstreits stehen auch in investiturstreit.yaml
+# (Zeitleiste): Bei einer Änderung beide Dateien anpassen.
+# Felder: frage (Aufgabe), antwort (Zahl: Jahr; bei „um“ die runde Zahl; bei Jahrhunderten die Zahl des
+# Jahrhunderts), loesung (Satz für den Lösungsweg), seite (Seitennummer 1–15), kapitel (1–3).
+- frage: In welchem Jahr wurde Karl der Große zum Kaiser gekrönt?
+  antwort: 800
+  loesung: Karl der Große wurde im Jahr 800 vom Papst zum Kaiser gekrönt.
+  seite: 1
+  kapitel: 1
+- frage: In welchem Jahr wurde Otto I. zum Kaiser gekrönt?
+  antwort: 962
+  loesung: Otto I. wurde 962 in Rom zum Kaiser gekrönt.
+  seite: 1
+  kapitel: 1
+- frage: Um welches Jahr kam in Europa der Buchdruck mit beweglichen Lettern auf? (runde Zahl)
+  antwort: 1450
+  loesung: Gutenberg druckte um 1450 mit beweglichen Lettern.
+  seite: 1
+  kapitel: 1
+- frage: In welchem Jahr landete Kolumbus in Amerika?
+  antwort: 1492
+  loesung: Kolumbus landete 1492 in Amerika.
+  seite: 1
+  kapitel: 1
+- frage: In welchem Jahr begann die Reformation?
+  antwort: 1517
+  loesung: Die Reformation begann 1517.
+  seite: 1
+  kapitel: 1
+- frage: Um welches Jahr beschrieb Adalbero von Laon die drei Stände? (runde Zahl)
+  antwort: 1020
+  loesung: Adalbero von Laon beschrieb die drei Stände um 1020.
+  seite: 2
+  kapitel: 1
+- frage: In welchem Jahrhundert setzten die Vasallen die Erblichkeit der Lehen durch? (Zahl des Jahrhunderts)
+  antwort: 12
+  loesung: Die Erblichkeit der Lehen setzte sich im 12. Jahrhundert durch.
+  seite: 4
+  kapitel: 1
+- frage: Um welches Jahr schrieb Benedikt von Nursia seine Regel? (runde Zahl)
+  antwort: 540
+  loesung: Benedikt schrieb seine Regel um 540.
+  seite: 7
+  kapitel: 2
+- frage: In welchem Jahr wurde die Abtei Cluny gegründet?
+  antwort: 910
+  loesung: Die Abtei Cluny wurde 910 gegründet.
+  seite: 7
+  kapitel: 2
+- frage: In welchem Jahr wurde das Kloster Cîteaux gegründet, der Ursprung der Zisterzienser?
+  antwort: 1098
+  loesung: Cîteaux wurde 1098 gegründet.
+  seite: 7
+  kapitel: 2
+- frage: In welchem Jahrhundert entstanden die Bettelorden? (Zahl des Jahrhunderts)
+  antwort: 13
+  loesung: Die Bettelorden entstanden im 13. Jahrhundert.
+  seite: 7
+  kapitel: 2
+- frage: In welchem Jahr hielt Gregor VII. im Dictatus Papae die Rechte des Papstes fest?
+  antwort: 1075
+  loesung: Der Dictatus Papae stammt von 1075.
+  seite: 8
+  kapitel: 2
+- frage: In welchem Jahr sagten sich Heinrich IV. und viele Bischöfe in Worms von Gregor VII. los?
+  antwort: 1076
+  loesung: Die Lossagung in Worms war im Januar 1076.
+  seite: 9
+  kapitel: 2
+- frage: In welchem Jahr setzte Gregor VII. Heinrich IV. ab und belegte ihn mit dem Kirchenbann?
+  antwort: 1076
+  loesung: Absetzung und Kirchenbann waren im Februar 1076.
+  seite: 9
+  kapitel: 2
+- frage: In welchem Jahr drohten die Fürsten in Tribur mit der Wahl eines neuen Königs?
+  antwort: 1076
+  loesung: Die Fürsten drohten im Oktober 1076 in Tribur mit einer Neuwahl.
+  seite: 9
+  kapitel: 2
+- frage: In welchem Jahr ging Heinrich IV. nach Canossa?
+  antwort: 1077
+  loesung: Heinrich IV. war im Januar 1077 in Canossa.
+  seite: 9
+  kapitel: 2
+- frage: In welchem Jahr wählten Fürsten Rudolf von Rheinfelden zum Gegenkönig?
+  antwort: 1077
+  loesung: Rudolf von Rheinfelden wurde im März 1077 Gegenkönig.
+  seite: 9
+  kapitel: 2
+- frage: In welchem Jahr ließ Heinrich IV. einen Gegenpapst wählen?
+  antwort: 1080
+  loesung: Der Gegenpapst Clemens III. wurde 1080 gewählt.
+  seite: 9
+  kapitel: 2
+- frage: In welchem Jahr wurde Heinrich IV. in Rom zum Kaiser gekrönt?
+  antwort: 1084
+  loesung: Heinrich IV. wurde Ostern 1084 zum Kaiser gekrönt.
+  seite: 9
+  kapitel: 2
+- frage: In welchem Jahr starb Gregor VII.?
+  antwort: 1085
+  loesung: Gregor VII. starb 1085 in Salerno.
+  seite: 9
+  kapitel: 2
+- frage: In welchem Jahr einigten sich Kaiser und Papst im Wormser Konkordat?
+  antwort: 1122
+  loesung: Das Wormser Konkordat wurde 1122 geschlossen.
+  seite: 9
+  kapitel: 2
+- frage: In welchem Jahr erließ Papst Bonifaz VIII. die Bulle „Unam Sanctam“?
+  antwort: 1302
+  loesung: Die Bulle „Unam Sanctam“ stammt von 1302.
+  seite: 10
+  kapitel: 2
+- frage: In welchem Jahr gründete Konrad von Zähringen den Markt in Freiburg im Breisgau?
+  antwort: 1120
+  loesung: Freiburg im Breisgau wurde 1120 gegründet.
+  seite: 11
+  kapitel: 3
+- frage: In welchem Jahr bestätigte Kaiser Barbarossa Markt und Münze in München?
+  antwort: 1158
+  loesung: München ist seit 1158 bezeugt.
+  seite: 11
+  kapitel: 3
+- frage: In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? (Werden zwei Jahre genannt, zählt das erste.)
+  antwort: 1231
+  loesung: Das Gesetz zugunsten der Fürsten stammt von 1231/32.
+  seite: 12
+  kapitel: 3

@@ -80,17 +80,23 @@ blocks:
           - Die Fürsten drohen in Tribur mit der Wahl eines neuen Königs.
           - Heinrich IV. erreicht in Canossa die Lösung vom Bann.
           - Fürsten wählen Rudolf von Rheinfelden zum Gegenkönig.
-        explanation: Lossagung in Worms und Bann folgten 1076 kurz aufeinander, dann die Drohung der Fürsten; 1077 kamen Canossa und kurz danach der Gegenkönig.
-      - type: matching
-        id: stationen-jahre-1
-        text: Welches Jahr gehört zu welchem Ereignis?
-        pairs:
-          - { left: Dictatus Papae, right: "1075" }
-          - { left: Canossa, right: "1077" }
-          - { left: Kaiserkrönung Heinrichs IV., right: "1084" }
-          - { left: Wormser Konkordat, right: "1122" }
-        distractors: ["1076", "1080"]
-        explanation: "1075 der Anspruch, 1077 Canossa, 1084 die Kaiserkrönung durch den Gegenpapst, 1122 die Einigung."
+        explanation: Erst die Lossagung in Worms, dann der Bann, dann die Drohung der Fürsten; danach Canossa und kurz darauf der Gegenkönig.
+      - type: generated
+        id: stationen-jahreszahl-1
+        given:
+          e: { pick: 1, from: { data: jahreszahlen } }
+        where: ["e.seite == 9"]
+        task:
+          text: "{{e.frage}} Tippe die Jahreszahl ein."
+        answer: { value: "e.antwort", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.antwort - 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+          - value: "e.antwort + 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+        hint: "Überlege, welches Ereignis davor und welches danach geschah."
+        steps:
+          - "{{e.loesung}}"
       - type: generated
         id: stationen-neu-1
         given:
@@ -128,4 +134,4 @@ blocks:
       - type: text
         text: Als Nächstes untersuchst du eine Quelle aus diesem Streit in vier Schritten.
       - type: text
-        text: Seite 9 von 14
+        text: Seite 9 von 15

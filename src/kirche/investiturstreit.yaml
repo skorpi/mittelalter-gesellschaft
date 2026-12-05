@@ -131,6 +131,17 @@ blocks:
             correct: true
             info: Auch dieser Anspruch steht im Dictatus Papae.
         explanation: Gregor stellte den Papst über Bischöfe und Kaiser.
+      - type: number
+        id: investiturstreit-jahreszahl-1
+        text: "In welchem Jahr hielt Gregor VII. im Dictatus Papae die Rechte des Papstes fest? Tippe die Jahreszahl ein."
+        answer: 1075
+        tolerance: 0
+        mistakes:
+          - answer: 1076
+            message: "Knapp daneben – das Jahr gehört zu einem späteren Ereignis."
+          - answer: 1077
+            message: "Das Jahr gehört zu einem späteren Ereignis des Streits."
+        explanation: "Der Dictatus Papae stammt von 1075."
   - type: section
     id: weiter
     title: Wie es weitergeht
@@ -138,4 +149,4 @@ blocks:
       - type: text
         text: Als Nächstes verfolgst du, wie der Streit von 1075 bis 1122 verlief.
       - type: text
-        text: Seite 8 von 14
+        text: Seite 8 von 15

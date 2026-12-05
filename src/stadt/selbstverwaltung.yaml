@@ -126,14 +126,29 @@ blocks:
             correct: true
             info: Nürnberg war eine der bedeutendsten Reichsstädte.
         explanation: Reichsstädte waren praktisch selbstständig, aber keine Demokratien.
+      - type: generated
+        id: selbstverwaltung-wiederholen-1
+        given:
+          e: { pick: 1, from: { data: jahreszahlen } }
+        where: ["e.seite < 14"]
+        task:
+          text: "{{e.frage}} Tippe die Jahreszahl ein."
+        answer: { value: "e.antwort", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.antwort - 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+          - value: "e.antwort + 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+        hint: "Überlege, auf welcher Seite das Ereignis vorkam."
+        steps:
+          - "{{e.loesung}}"
   - type: section
     id: weiter
-    title: Rückblick
+    title: Rückblick und Ausblick
     blocks:
       - type: text
         text: |
-          Geschafft: Du hast alle drei Kapitel durchgearbeitet – Land und Herrschaft, Kirche, Stadt. Prüfe mit der
-          Selbsteinschätzung auf der Startseite, welche Seiten schon sitzen und welche du dir noch einmal anschauen
-          solltest.
+          Damit hast du die drei Kapitel Land und Herrschaft, Kirche und Stadt geschafft. Auf der letzten Seite übst du
+          alle Jahreszahlen noch einmal gemischt.
       - type: text
-        text: Seite 14 von 14
+        text: Seite 14 von 15

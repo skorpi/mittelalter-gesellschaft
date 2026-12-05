@@ -24,7 +24,7 @@ blocks:
           Land und Abgaben verdiente – eine Stadt brachte ihm noch mehr.
       - type: single-choice
         id: gruendung-einstieg-1
-        text: Ein Herzog lässt Mitte des 12. Jahrhunderts die Brücke eines Bischofs zerstören. Was will er damit erreichen?
+        text: Ein Herzog lässt die Brücke eines Bischofs zerstören. Was will er damit erreichen?
         options:
           - text: Er will den Bischof aus seinem Bistum vertreiben.
             correct: false
@@ -93,14 +93,26 @@ blocks:
           - { left: Stadtrecht, right: "die besonderen Rechte, die in einer Stadt gelten" }
         distractors: ["die unbezahlte Arbeit auf dem Salland"]
         explanation: Stadtherr, Zoll, Münzrecht und Stadtrecht beschreiben, wer an einer Stadt verdiente und was dort galt.
-      - type: matching
-        id: gruendung-jahre-1
-        text: Welches Jahr gehört zu welcher Gründung?
-        pairs:
-          - { left: München, right: "1158" }
-          - { left: Freiburg im Breisgau, right: "1120" }
-        distractors: ["1122", "1077"]
-        explanation: Freiburg wurde 1120 gegründet, München ist seit 1158 bezeugt.
+      - type: number
+        id: gruendung-jahreszahl-1
+        text: "In welchem Jahr gründete Konrad von Zähringen den Markt in Freiburg im Breisgau? Tippe die Jahreszahl ein."
+        answer: 1120
+        tolerance: 0
+        mistakes:
+          - answer: 1158
+            message: "Das ist das Jahr der anderen Stadtgründung."
+          - answer: 1122
+            message: "Das Jahr gehört zu einem anderen Ereignis."
+        explanation: "Freiburg im Breisgau wurde 1120 gegründet."
+      - type: number
+        id: gruendung-jahreszahl-2
+        text: "In welchem Jahr bestätigte Kaiser Barbarossa Markt und Münze in München? Tippe die Jahreszahl ein."
+        answer: 1158
+        tolerance: 0
+        mistakes:
+          - answer: 1120
+            message: "Das ist das Jahr der anderen Stadtgründung."
+        explanation: "München ist seit 1158 bezeugt."
       - type: single-choice
         id: gruendung-warum-1
         text: Warum sicherte Konrad von Zähringen den Freiburger Kaufleuten so viele Rechte zu?
@@ -120,11 +132,11 @@ blocks:
         explanation: Die Rechte waren ein Angebot, das Kaufleute in die neue Stadt ziehen sollte.
       - type: single-choice
         id: gruendung-fall-1
-        text: Ein Freiburger Kaufmann stirbt um 1125. Was geschieht nach der Gründungsurkunde mit seinem Besitz?
+        text: Einige Jahre nach der Gründung stirbt ein Freiburger Kaufmann. Was geschieht nach der Gründungsurkunde mit seinem Besitz?
         options:
           - text: Seine Frau und seine Kinder erben ihn.
             correct: true
-            info: Das Erbrecht für die Familie gehörte zu den Zusicherungen von 1120.
+            info: Das Erbrecht für die Familie gehörte zu den Zusicherungen der Gründungsurkunde.
           - text: Der Stadtherr zieht ihn vollständig ein.
             correct: false
             info: Genau das schloss die Urkunde aus, um Kaufleute anzulocken.
@@ -142,4 +154,4 @@ blocks:
       - type: text
         text: Als Nächstes geht es darum, warum auch Hörige vom Land in die Städte zogen.
       - type: text
-        text: Seite 11 von 14
+        text: Seite 11 von 15
