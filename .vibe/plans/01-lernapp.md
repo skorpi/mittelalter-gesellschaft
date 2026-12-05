@@ -25,7 +25,6 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
 
 Lernende der Oberstufe (Geschichte, Klasse 11) lesen kurze Erklärseiten zur Gesellschaft des Hoch- und
 Spätmittelalters – Land, Herrschaft, Kirche, Stadt – und üben auf jeder Seite durch Zuordnen, Ordnen und Auswählen:
@@ -34,7 +33,6 @@ Texteingabe.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
 
 - Archetyp `explainer`: Die Themen brauchen erst Erklärung, Schaubilder, Zeitleiste und Quellentexte, dann Übungen auf
   jeder Seite. `quiz` fällt weg, weil es nichts erklärt; `interactive` fällt weg, weil es kein Spiel und keine
@@ -52,7 +50,6 @@ Texteingabe.
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
 
 ### Lernkarte (geschichte)
 
@@ -239,6 +236,43 @@ Texteingabe.
   Betrachtungsformen, Dreiteilung eurozentrisch. Ereignisse um 1500 dort nicht → Lernliste, „not checked“.
 - Ständelehre: kein Artikel geöffnet (Adresse nicht gefunden) → „not checked“; Inhalt nach der Lernliste.
 
+### Entry draft
+
+```yaml
+title: Gesellschaft im Mittelalter
+subject: geschichte
+grades: [11, 12, 13]
+summary: >-
+  Land, Herrschaft, Kirche und Stadt im Hoch- und Spätmittelalter: kurze Erklärungen mit Schaubildern, einer
+  Zeitleiste und einer Quelle. Auf jeder Seite üben die Lernenden mit Zuordnen, Ordnen und Auswählen Fachbegriffe,
+  Jahreszahlen und die vier Schritte der Quelleninterpretation.
+url: https://skorpi.github.io/mittelalter-gesellschaft/
+strand: geschichte/mittelalter
+keywords:
+  - Mittelalter Oberstufe
+  - Investiturstreit üben
+  - Grundherrschaft Lehnswesen
+  - Ständegesellschaft
+  - mittelalterliche Stadt
+  - Quelleninterpretation Geschichte
+  - Geschichte Klasse 11 Rheinland-Pfalz
+creator:
+  name: skorpi
+  url: https://github.com/skorpi
+source: https://github.com/skorpi/mittelalter-gesellschaft
+commit: fc0c8d636b5dc3265080648141b7fae0f9266979
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
+```
+
+- Klassenstufen 11–13 (guess): gebaut für Klasse 11, passt für die ganze Oberstufe.
+- Name beim Urheber: der GitHub-Name „skorpi“ (guess), kein Klarname; die Creatorin kann ihn ändern.
+- Suchwörter: die Antwort der Creatorin „passt“ auf den Vorschlag bei „Finding the app“.
+
 ## Explore
 
 <!--
@@ -285,7 +319,6 @@ Texteingabe.
 
 ### Answers
 
-<!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
 
 - Goal: what learners do in the app, what they learn.
   - „Dort ist eine Lernliste mit Themen und Seitenangaben, und die entsprechenden Seiten“ (Lernliste zur Kursarbeit,
@@ -346,11 +379,6 @@ Texteingabe.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
 
 #### Aufbau (Map the content)
 
@@ -532,13 +560,13 @@ page, which a link. -->
 - [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
       Creator: ja
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -552,16 +580,27 @@ page, which a link. -->
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Checkpoints bestätigt: Recherche, Plan, Musterseite, Veröffentlichen. Die App ist online. Den
+Katalog-Eintrag hat die Creatorin zurückgestellt: Sie will zuerst eine Ergänzung zu den Jahreszahlen (nächster Plan).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+10 Nachrichten nach der Bestätigung des Plans: Musterseite bestätigt; Name des Repositorys; GitHub-Konto bestätigt;
+Repository angelegt (die Sitzung durfte keins anlegen); Zugriff der Claude-App freigegeben (Push wurde abgelehnt);
+Hinweis, dass Pages schon eingestellt war; Freigabe zum Veröffentlichen; Frage nach dem Stand; Wunsch nach einer
+Ergänzung zu den Jahreszahlen. Über dem Ziel von 3, vor allem wegen der Einrichtung auf GitHub.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Lernkarte von lernapps.net aus der Shell nicht erreichbar: Ids aus `map/geschichte.yaml` in `lernapps/apps`
+  gelesen; `competencies-on-map` blieb ein Hinweis.
+- „Königsherrschaft ohne Staat“ ohne eigene Kompetenz: an `koenigserhebung` gehängt.
+- Sichtbarer Seitenzähler fehlt im Explainer: als Textzeile „Seite n von 14“ von Hand.
+- Antwort-Reihenfolge: Die Laufzeit mischt Auswahl-Optionen nicht; Positionen von Hand verteilt und gezählt.
+- Wortlaut Adalberos nicht prüfbar: nur in eigenen Worten.
+- Datendatei `investiturstreit.yaml`, weil Zeitleisten-Daten keine Zusatzfelder erlauben.
+- Ansprache „du“, Klassenstufen 11–13 und Urheber-Name „skorpi“ im Eintrag.
+- Selbsteinschätzung schon in Code statt in Commit.
+- Unteragenten nicht eingesetzt (Lernenden-Check selbst gemacht), weil die Sitzung sie nur auf Wunsch erlaubt.
