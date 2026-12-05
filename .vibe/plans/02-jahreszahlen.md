@@ -199,7 +199,7 @@ Ereignis, sie tippen das Jahr ein – wie beim Vokabellernen, auf jeder Seite un
 - [x] Kapitel 1: Wiederholung, Ständelehre, Lehnswesen (12. Jahrhundert statt 1037) mit Tipp-Aufgabe ihrer Jahre; Grundherrschaft und Königsherrschaft mit Wiederholungs-Aufgabe. Kein Unteragent.
 - [x] Kapitel 2: Weltdeutung (Wiederholung), Klöster (Tipp statt Zuordnung), Investiturstreit, Quelle (Ausblick Unam Sanctam 1302) mit Tipp-Aufgaben. Kein Unteragent.
 - [x] Kapitel 3: Stadtgründung (Tipp statt Zuordnung), Stadtluft (1231), Schichtung und Selbstverwaltung (Wiederholung). Kein Unteragent.
-- [ ] Kapitel 4 Jahreszahlen-Training: neue Seite mit allen 22 Ereignissen; Zähler auf allen Seiten 'Seite n von 15'. Kein Unteragent.
+- [x] Kapitel 4 Jahreszahlen-Training: neue Seite mit allen 22 Ereignissen; Zähler auf allen Seiten 'Seite n von 15'. Kein Unteragent.
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it

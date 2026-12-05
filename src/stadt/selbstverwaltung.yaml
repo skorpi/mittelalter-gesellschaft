@@ -144,12 +144,11 @@ blocks:
           - "{{e.loesung}}"
   - type: section
     id: weiter
-    title: Rückblick
+    title: Rückblick und Ausblick
     blocks:
       - type: text
         text: |
-          Geschafft: Du hast alle drei Kapitel durchgearbeitet – Land und Herrschaft, Kirche, Stadt. Prüfe mit der
-          Selbsteinschätzung auf der Startseite, welche Seiten schon sitzen und welche du dir noch einmal anschauen
-          solltest.
+          Damit hast du die drei Kapitel Land und Herrschaft, Kirche und Stadt geschafft. Auf der letzten Seite übst du
+          alle Jahreszahlen noch einmal gemischt.
       - type: text
-        text: Seite 14 von 14
+        text: Seite 14 von 15
