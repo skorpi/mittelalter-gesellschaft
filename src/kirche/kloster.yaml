@@ -1,0 +1,140 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Klöster und Orden
+description: "Die Benediktsregel, die Reformorden Cluny, Zisterzienser und Bettelorden, und Klöster als Zentren von Wirtschaft, Bildung und Deutung."
+competencies: [kloster]
+scope: |
+  Benedikt von Nursia schrieb um 540 eine Regel für sein Kloster Monte Cassino. Die Benediktsregel verlangt von den
+  Mönchen unter anderem Gehorsam gegenüber dem Abt und die Bindung an ein Kloster (stabilitas loci). Der Tag ist
+  zwischen Gebet, Arbeit und Lesung geteilt; die Kurzformel „ora et labora“ (bete und arbeite) ist eine spätere
+  Zusammenfassung, kein Wortlaut der Regel. Reformorden wollten die Regel strenger befolgen: Die Abtei Cluny, 910
+  gegründet, unterstand direkt dem Papst und war frei von weltlicher Herrschaft; sie wollte das Klosterleben von
+  weltlichem Einfluss befreien. Die Zisterzienser, 1098 in Cîteaux gegründet, wollten einfach und abgeschieden leben
+  und von eigener Arbeit leben; Laienbrüder rodeten Wald und Sumpf. Mitte des 13. Jahrhunderts gab es fast 650
+  Zisterzienserklöster. Die Bettelorden des 13. Jahrhunderts, vor allem Franziskaner und Dominikaner, lehnten auch
+  Besitz der Gemeinschaft ab, lebten in den Städten und wirkten als Prediger und Seelsorger. Klöster waren
+  Wirtschaftszentren (als Grundherren und Musterbetriebe), Bildungszentren (Schulen, Bibliotheken, Schreibstuben) und
+  Deutungszentren (Chroniken).
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite lernst du, wie Mönche lebten und warum neue Orden entstanden. Du baust auf der vorigen Seite
+          auf: Klöster waren Orte, an denen die Welt gedeutet wurde.
+      - type: single-choice
+        id: kloster-einstieg-1
+        text: Was hatte ein großes Kloster mit einem Fronhof gemeinsam?
+        options:
+          - text: Beide waren Sitz eines Königs, der dort regierte.
+            correct: false
+            info: Der König zog zwar durch Klöster, aber regiert wurde nicht von einem festen Sitz aus.
+          - text: Beide hatten eine Schule für die Kinder der Bauern.
+            correct: false
+            info: Klosterschulen bildeten vor allem künftige Mönche und Geistliche aus.
+          - text: Beide gehörten immer einem adligen Ritter.
+            correct: false
+            info: Klöster gehörten keinem Ritter; viele waren selbst Grundherren.
+          - text: Beide waren Grundherren mit Land und abhängigen Bauern.
+            correct: true
+            info: Viele Klöster besaßen große Grundherrschaften mit Salland und Hufen.
+        explanation: Viele Klöster waren selbst Grundherren und damit Wirtschaftszentren.
+  - type: section
+    id: erklaerung
+    title: Leben nach der Regel
+    blocks:
+      - type: text
+        text: |
+          Um 540 schrieb **Benedikt von Nursia** eine Regel für sein Kloster Monte Cassino. Sie verlangt Gehorsam
+          gegenüber dem Abt und die Bindung an ein Kloster. Der Tag wechselt zwischen Gebet, Arbeit und Lesung. Die
+          bekannte Kurzformel dafür, „ora et labora“ (bete und arbeite), stammt aus späterer Zeit.
+      - type: table
+        caption: Drei Reformorden
+        header: [Orden, Was er wollte]
+        rows:
+          - ["Cluny (Burgund)", "Klosterleben frei von weltlicher Herrschaft, direkt dem Papst unterstellt"]
+          - ["Zisterzienser (Cîteaux)", "einfach und abgeschieden leben, von eigener Arbeit, Rodung von Wald und Sumpf"]
+          - ["Bettelorden (Franziskaner, Dominikaner)", "Armut auch der Gemeinschaft, Leben und Predigt in den Städten"]
+      - type: text
+        text: |
+          Klöster waren **Wirtschaftszentren**: Sie besaßen Land und führten Musterbetriebe. Sie waren
+          **Bildungszentren** mit Schulen, Bibliotheken und Schreibstuben. Und sie waren **Deutungszentren**, denn
+          Mönche schrieben die Chroniken.
+  - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Die Benediktsregel ordnet den Tag nach Gebet, Arbeit und Lesung.
+              - Reformorden wollten die Regel strenger befolgen.
+              - Die Bettelorden lebten in den Städten, nicht abgeschieden.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: kloster-orden-1
+        text: Welches Merkmal gehört zu welchem Orden?
+        pairs:
+          - { left: Cluny, right: "direkt dem Papst unterstellt, frei von weltlicher Herrschaft" }
+          - { left: Zisterzienser, right: "abgeschieden, eigene Arbeit, Rodung von Wald und Sumpf" }
+          - { left: Bettelorden, right: "kein Besitz der Gemeinschaft, Predigt in den Städten" }
+        distractors: ["Sitz in der Pfalz des Königs, Verwaltung des Reichsguts"]
+        explanation: Cluny suchte Freiheit von weltlicher Herrschaft, die Zisterzienser Einfachheit, die Bettelorden Armut in der Stadt.
+      - type: matching
+        id: kloster-jahre-1
+        text: Welche Zeitangabe gehört wozu?
+        pairs:
+          - { left: Benedikt schreibt seine Regel, right: um 540 }
+          - { left: Gründung der Abtei Cluny, right: "910" }
+          - { left: Gründung des Klosters Cîteaux, right: "1098" }
+          - { left: Entstehung der Bettelorden, right: 13. Jahrhundert }
+        distractors: ["800"]
+        explanation: Die Regel ist die älteste; Cluny, Cîteaux und die Bettelorden folgen im Abstand von jeweils rund 100 bis 200 Jahren.
+      - type: single-choice
+        id: kloster-warum-1
+        text: Warum gilt die Formel „ora et labora“ nicht als Zitat der Benediktsregel?
+        options:
+          - text: Sie stammt von Papst Gregor VII.
+            correct: false
+            info: Gregor VII. lebte rund 500 Jahre nach Benedikt. Von ihm stammt die Formel nicht.
+          - text: Sie fasst die Regel später zusammen.
+            correct: true
+            info: Die Regel selbst enthält diese Worte nicht; die Formel ist eine spätere Kurzfassung.
+          - text: Sie ist die Übersetzung eines Liedes.
+            correct: false
+            info: Die Formel hat mit einem Lied nichts zu tun.
+          - text: Sie gehört zur Regel von Cluny.
+            correct: false
+            info: Cluny folgte der Benediktsregel und hatte keine eigene Formel dieser Art.
+        explanation: „ora et labora“ beschreibt den Tag nach der Regel, steht aber nicht wörtlich darin.
+      - type: multiple-choice
+        id: kloster-zentren-1
+        text: Wofür waren Klöster im Mittelalter wichtig? Wähle alle richtigen Antworten.
+        options:
+          - text: für Bildung, mit Schulen und Bibliotheken
+            correct: true
+            info: In Klosterschulen lernten künftige Mönche lesen und schreiben.
+          - text: für die Wahl des Königs durch die Mönche
+            correct: false
+            info: Den König wählten die Großen des Reiches, nicht die Mönche.
+          - text: für die Wirtschaft, als Grundherren
+            correct: true
+            info: Klöster besaßen Land und abhängige Bauern.
+          - text: für den Fernhandel mit eigenen Schiffen
+            correct: false
+            info: Fernhandel war Sache der Kaufleute in den Städten.
+        explanation: Klöster waren Zentren von Bildung, Wirtschaft und Deutung der Welt.
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: Als Nächstes geht es um einen großen Streit, der von der Klosterreform ausging – den Investiturstreit.
+      - type: text
+        text: Seite 7 von 14

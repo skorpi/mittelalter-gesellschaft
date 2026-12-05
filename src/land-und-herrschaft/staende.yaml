@@ -1,0 +1,162 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ständelehre
+description: "Die Dreiständelehre: oratores, bellatores, laboratores, ihre Rechtfertigungen und wer im Schema fehlt."
+competencies: [staendegesellschaft]
+scope: |
+  Die mittelalterliche Ständelehre teilt die Gesellschaft nach ihren Aufgaben in drei Stände: die Geistlichen beten
+  (oratores), Adel und Ritter kämpfen (bellatores), die Bauern arbeiten (laboratores). Um 1025 beschrieb Bischof
+  Adalbero von Laon diese Dreiteilung in einem Gedicht an den französischen König Robert. Gerechtfertigt wurde sie so:
+  Gott selbst habe jedem Stand seinen Platz und seine Aufgabe gegeben; jeder Stand diene den anderen, wie die Glieder
+  eines Körpers zusammenwirken; über den Stand entscheidet die Geburt. Die Rangfolge stellte die Geistlichen wegen ihrer
+  Nähe zu Gott an die Spitze, die Bauern ganz unten. Wer aus seinem Stand ausbrechen wollte, verletzte nach dieser
+  Lehre die gottgewollte Ordnung. Die Stände waren in Wirklichkeit nie einheitlich: Es gab arme und reiche Bauern, eine
+  hohe und eine niedere Geistlichkeit. Kaufleute und Handwerker in den Städten hatten im Schema keinen Platz.
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite lernst du, wie Geistliche im Mittelalter die Gesellschaft beschrieben und begründeten. Du
+          brauchst dafür nur, was du über Kirche und Adel schon weißt.
+      - type: single-choice
+        id: staende-einstieg-1
+        text: Welche Aufgabe hatten die Geistlichen nach mittelalterlicher Vorstellung für alle anderen?
+        options:
+          - text: das Land der Bauern verwalten und verteilen
+            correct: false
+            info: Land verwalteten die Herren des Landes; das bestimmte nicht den Stand der Geistlichen.
+          - text: für alle beten und so ihr Seelenheil sichern
+            correct: true
+            info: Das Gebet galt als Dienst an der ganzen Gesellschaft. Darum standen die Geistlichen an der Spitze.
+          - text: Recht sprechen und die Gesetze aufschreiben
+            correct: false
+            info: Geistliche konnten oft schreiben, ihr Stand war aber durch das Beten bestimmt.
+          - text: das Land gegen Feinde von außen verteidigen
+            correct: false
+            info: Das Verteidigen war die Aufgabe von Adel und Rittern, nicht der Geistlichen.
+        explanation: Der erste Stand betete für alle; davon hing nach damaliger Vorstellung das Seelenheil ab.
+  - type: section
+    id: erklaerung
+    title: Drei Stände, drei Aufgaben
+    blocks:
+      - type: text
+        text: |
+          Um 1025 beschrieb Bischof **Adalbero von Laon** in einem Gedicht an den französischen König die Gesellschaft
+          als ein Haus Gottes mit drei Teilen: Die einen beten, die anderen kämpfen, die dritten arbeiten.
+      - type: definition
+        term: oratores
+        explanation: "Die Betenden: die Geistlichen, der erste Stand."
+      - type: definition
+        term: bellatores
+        explanation: "Die Kämpfenden: Adlige und Ritter, der zweite Stand."
+      - type: definition
+        term: laboratores
+        explanation: "Die Arbeitenden: die Bauern, der dritte Stand."
+      - type: figure
+        image: images/staende.svg
+        alt: "Schaubild: drei Kästen untereinander. Oben beten, oratores, Geistliche. In der Mitte kämpfen, bellatores, Adlige und Ritter. Unten arbeiten, laboratores, Bauern. Ein Pfeil links zeigt die Rangfolge von oben nach unten. Darunter ein grauer, gestrichelter Kasten: Kaufleute und Handwerker in der Stadt haben keinen Platz."
+        caption: Lies von oben nach unten – und achte auf den Kasten außerhalb.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Die Lehre begründete diese Ordnung auf drei Arten:
+
+          - Gott selbst hat jedem Stand seinen Platz gegeben.
+          - Jeder Stand dient den anderen, wie die Glieder eines Körpers.
+          - Über den Stand entscheidet die Geburt.
+
+          Wer seinen Stand verlassen wollte, verletzte also die Ordnung Gottes. Für Kaufleute und Handwerker in den
+          wachsenden Städten sah das Schema keinen Platz vor.
+  - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Die Ständelehre teilt die Gesellschaft in Betende, Kämpfende und Arbeitende.
+              - Die Ständelehre gilt als von Gott gewollte Ordnung.
+              - Die Geburt bestimmt, zu welchem Stand jemand gehört.
+              - Die Stadtbürger passen in keinen der drei Stände.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: staende-begriffe-1
+        text: Welche Gruppe gehört zu welchem Stand?
+        pairs:
+          - { left: oratores, right: "Geistliche, die für alle beten" }
+          - { left: bellatores, right: "Adlige und Ritter, die alle schützen" }
+          - { left: laboratores, right: "Bauern, die alle ernähren" }
+        distractors: ["Kaufleute, die mit Waren handeln"]
+        explanation: "Die drei lateinischen Namen beschreiben Aufgaben: beten, kämpfen, arbeiten; Kaufleute kommen nicht vor."
+      - type: ordering
+        id: staende-rang-1
+        text: Ordne die Stände nach ihrem Rang in der Ständelehre, den höchsten zuerst.
+        items: [Geistliche, Adlige und Ritter, Bauern]
+        explanation: Die Geistlichen standen wegen ihrer Nähe zu Gott vorn, die Bauern ganz unten.
+      - type: single-choice
+        id: staende-warum-1
+        text: Mit welchem Argument rechtfertigte die Ständelehre, dass die Bauern ganz unten standen?
+        options:
+          - text: Die Bauern hatten selbst in einer Wahl zugestimmt.
+            correct: false
+            info: Eine Wahl gab es nicht. Der Stand galt als von Gott gegeben, nicht als vereinbart.
+          - text: Die Bauern besaßen am wenigsten Bildung und Geld.
+            correct: false
+            info: Viele Bauern waren arm, doch die Lehre begründete ihren Platz nicht mit Geld.
+          - text: Die Bauern hatten in der Antike Kriege verloren.
+            correct: false
+            info: Dieses Argument kommt in der Ständelehre nicht vor. Sie blickt nicht auf Kriege, sondern auf Aufgaben.
+          - text: Gott hatte jedem Stand Platz und Aufgabe gegeben.
+            correct: true
+            info: Wer am Platz der Bauern zweifelte, zweifelte so an Gottes Ordnung.
+        explanation: Die Lehre machte die Rangfolge zu einer Ordnung Gottes und schützte sie so vor Kritik.
+      - type: single-choice
+        id: staende-fall-1
+        text: Ein Bauernsohn will Ritter werden. Wie beurteilt die Ständelehre seinen Wunsch?
+        options:
+          - text: Er verletzt die Ordnung Gottes, denn die Geburt bestimmt den Stand.
+            correct: true
+            info: Die Lehre sah keinen Wechsel des Standes vor.
+          - text: Er darf wechseln, wenn sein Grundherr dem Wechsel zustimmt.
+            correct: false
+            info: Die Ständelehre kennt keinen erlaubten Wechsel, auch nicht mit Zustimmung.
+          - text: Er darf wechseln, sobald er Pferd und Rüstung bezahlen kann.
+            correct: false
+            info: Geld spielt in der Ständelehre keine Rolle. Sie fragt nach Geburt und Aufgabe.
+          - text: Er darf wechseln, weil alle drei Stände gleich viel wert sind.
+            correct: false
+            info: Die Stände dienten einander, waren aber nicht gleich. Die Lehre kannte eine feste Rangfolge.
+        explanation: Nach der Ständelehre war der Stand von Geburt an festgelegt.
+      - type: single-choice
+        id: staende-stadt-1
+        text: Ein Kölner Kaufmann um 1200 fragt, wo er in der Ständelehre steht. Was ist die beste Antwort?
+        options:
+          - text: bei den Betenden, weil er der Kirche spendet
+            correct: false
+            info: Spenden machte niemanden zum Geistlichen. Zu den Betenden gehörten nur Geistliche.
+          - text: bei den Kämpfenden, weil er Waffen besitzt
+            correct: false
+            info: Waffen allein machten niemanden zum Adligen oder Ritter.
+          - text: nirgends, weil das Schema Kaufleute nicht kennt
+            correct: true
+            info: Das Schema entstand in einer Welt der Dörfer.
+          - text: bei den Arbeitenden, weil er für Geld arbeitet
+            correct: false
+            info: Die Arbeitenden waren in der Lehre die Bauern. Handel kam dort nicht vor.
+        explanation: Die Stadtbürger waren in der Ständelehre ein Fremdkörper.
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: Als Nächstes geht es um die, die arbeiten – und um die Frage, wem ihr Land gehörte.
+      - type: text
+        text: Seite 2 von 14

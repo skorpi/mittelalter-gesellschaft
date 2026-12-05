@@ -1,0 +1,131 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Investiturstreit – die Stationen
+description: "Der Verlauf des Investiturstreits von 1075 bis 1122: Kirchenbann, Canossa, Gegenkönig, Gegenpapst, Kaiserkrönung und Wormser Konkordat."
+competencies: [investiturstreit]
+scope: |
+  Der Verlauf des Investiturstreits, nach Jahren. Frühjahr 1075: Gregor VII. hält im Dictatus Papae die Rechte des
+  Papstes fest. Januar 1076: Heinrich IV. und 26 Bischöfe sagen sich auf einem Hoftag in Worms von Gregor los.
+  Februar 1076: Gregor setzt Heinrich ab und belegt ihn mit dem Kirchenbann; die Untertanen sind vom Treueid gelöst.
+  Oktober 1076: Die Fürsten nutzen die Lage für ihre Unabhängigkeit und drohen in Tribur mit der Wahl eines neuen
+  Königs, falls Heinrich nicht bis Februar 1077 vom Bann gelöst ist. Januar 1077: Heinrich erscheint im Büßergewand vor
+  der Burg Canossa; nach drei Tagen löst Gregor ihn vom Bann. März 1077: Trotzdem wählen Fürsten Rudolf von
+  Rheinfelden zum Gegenkönig. 1080: Gregor bannt Heinrich erneut; Heinrich lässt Gregor in Brixen absetzen und
+  Clemens III. zum Gegenpapst erheben. Ostern 1084: Clemens III. krönt Heinrich in Rom zum Kaiser. Mai 1085: Gregor
+  stirbt im Exil in Salerno. September 1122: Im Wormser Konkordat einigen sich Kaiser Heinrich V. und Papst Calixt II.:
+  Der Kaiser verzichtet auf die Investitur mit Ring und Stab, die Bischöfe werden nach Kirchenrecht gewählt, der
+  Kaiser darf dabei anwesend sein und belehnt sie mit dem Zepter mit ihren weltlichen Gütern (Regalien). Das Konkordat
+  war ein Kompromiss. Canossa beendete den Streit nicht.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was weißt du schon?
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite verfolgst du, wie der Streit von seinem Anfang bis zur Einigung verlief. Probier zuerst, was
+          du von der vorigen Seite noch weißt.
+      - type: ordering
+        id: stationen-einstieg-1
+        text: Ordne drei Ereignisse, ohne nachzusehen – das früheste zuerst.
+        items:
+          - Gregor VII. hält im Dictatus Papae die Rechte des Papstes fest.
+          - Heinrich IV. bittet in Canossa um die Lösung vom Bann.
+          - Kaiser und Papst einigen sich im Wormser Konkordat.
+        explanation: Am Anfang steht der Anspruch des Papstes, in der Mitte Canossa, am Ende die Einigung.
+  - type: section
+    id: zeitleiste
+    title: Der Verlauf auf der Zeitleiste
+    blocks:
+      - type: text
+        text: Lies die Zeitleiste von oben nach unten. Achte darauf, wer jeweils handelt.
+      - type: timeline
+        data: investiturstreit
+      - type: definition
+        term: Konkordat
+        explanation: Ein Vertrag zwischen dem Papst und einem weltlichen Herrscher.
+  - type: section
+    id: erklaerung
+    title: Wie der Streit endete
+    blocks:
+      - type: text
+        text: |
+          Den Streit nutzten die **Fürsten**, die auf ihre Unabhängigkeit bedacht waren: Sie drohten mit einer Neuwahl
+          und wählten später einen Gegenkönig.
+
+          Im **Wormser Konkordat** einigten sich Kaiser und Papst. Der Kaiser verzichtete auf die Investitur mit Ring
+          und Stab, also auf das geistliche Amt. Die Bischöfe wurden nach Kirchenrecht gewählt, der Kaiser durfte dabei
+          sein. Er belehnte sie mit dem Zepter mit ihren weltlichen Gütern. So bekam jede Seite einen Teil.
+  - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Der Investiturstreit dauerte von 1075 bis 1122.
+              - Das Wormser Konkordat war ein Kompromiss zwischen Kaiser und Papst.
+              - Im Konkordat behielt der Kaiser die Belehnung mit den weltlichen Gütern.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: stationen-ordnen-1
+        text: Bring die Ereignisse in die richtige zeitliche Reihenfolge, das früheste zuerst.
+        items:
+          - Heinrich IV. und viele Bischöfe sagen sich in Worms von Gregor los.
+          - Gregor VII. setzt Heinrich ab und belegt ihn mit dem Kirchenbann.
+          - Die Fürsten drohen in Tribur mit der Wahl eines neuen Königs.
+          - Heinrich IV. erreicht in Canossa die Lösung vom Bann.
+          - Fürsten wählen Rudolf von Rheinfelden zum Gegenkönig.
+        explanation: Lossagung in Worms und Bann folgten 1076 kurz aufeinander, dann die Drohung der Fürsten; 1077 kamen Canossa und kurz danach der Gegenkönig.
+      - type: matching
+        id: stationen-jahre-1
+        text: Welches Jahr gehört zu welchem Ereignis?
+        pairs:
+          - { left: Dictatus Papae, right: "1075" }
+          - { left: Canossa, right: "1077" }
+          - { left: Kaiserkrönung Heinrichs IV., right: "1084" }
+          - { left: Wormser Konkordat, right: "1122" }
+        distractors: ["1076", "1080"]
+        explanation: "1075 der Anspruch, 1077 Canossa, 1084 die Kaiserkrönung durch den Gegenpapst, 1122 die Einigung."
+      - type: generated
+        id: stationen-neu-1
+        given:
+          events: { pick: 4, distinct: true, from: { data: investiturstreit } }
+        task:
+          text: "Bring diese vier Ereignisse in die zeitliche Reihenfolge, das früheste zuerst."
+        answer: { value: "map(sortBy(events, date), title)", compare: order }
+        mistakes:
+          - value: "map(reverse(sortBy(events, date)), title)"
+            message: "Du hast genau verkehrt herum geordnet: Das früheste Ereignis kommt zuerst."
+        hint: "Überlege zuerst, welches Ereignis den Streit auslöst und welches ihn beendet."
+        steps:
+          - "Am Anfang steht der Anspruch des Papstes, am Ende die Einigung im Wormser Konkordat; dazwischen wechseln sich Papst und König ab."
+      - type: single-choice
+        id: stationen-konkordat-1
+        text: Wie lässt sich das Wormser Konkordat am besten beschreiben?
+        options:
+          - text: als Sieg des Papstes, der nun alle Bischöfe allein einsetzte
+            correct: false
+            info: Der Kaiser behielt die Belehnung mit den weltlichen Gütern. Ein reiner Sieg des Papstes war es nicht.
+          - text: als Kompromiss, bei dem jede Seite einen Teil der Rechte behielt
+            correct: true
+            info: Der Papst bekam das geistliche Amt, der Kaiser die Belehnung mit den Gütern.
+          - text: als Sieg des Kaisers, der weiter mit Ring und Stab investierte
+            correct: false
+            info: Gerade auf Ring und Stab verzichtete der Kaiser im Konkordat.
+          - text: als Ende des Reiches, das danach in viele Teile zerfiel
+            correct: false
+            info: Das Reich bestand weiter. Das Konkordat regelte nur die Einsetzung der Bischöfe.
+        explanation: Geistliches Amt und weltliche Güter wurden getrennt verliehen – ein Kompromiss.
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: Als Nächstes untersuchst du eine Quelle aus diesem Streit in vier Schritten.
+      - type: text
+        text: Seite 9 von 14

@@ -1,0 +1,168 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Grundherrschaft
+description: "Grundherrschaft und Fronhofsverband: Salland und Hufenland, Frondienste und Abgaben, Hörigkeit und familia."
+competencies: [grundherrschaft]
+scope: |
+  Die Grundherrschaft ist die Herrschaft über Land und über die Menschen, die darauf leben. In einer Gesellschaft, in
+  der fast alle von der Landwirtschaft lebten, war der Boden die wichtigste Machtquelle. Grundherren waren Adlige,
+  Klöster und Bischöfe. Im Fronhofsverband teilte sich ihr Land in das Salland, das zum Fronhof gehörte und das der
+  Herr unter einem Verwalter (Meier) bewirtschaften ließ, und das Hufenland, das in Hufen an Bauern ausgegeben war. Das
+  Salland bearbeiteten Hofhörige (Gesinde) und die Hufenbauern mit ihren Frondiensten. Die Hufenbauern lieferten
+  außerdem Abgaben: Zins und Naturalabgaben, den Zehnt und beim Tod eine Abgabe, oft das beste Stück Vieh (Todfall).
+  Hörige Bauern waren vom Herrn abhängig, an den Boden gebunden und standen unter seinem Schutz; politische oder
+  militärische Macht hatten sie nicht. Oft begaben sich Bauern aus Not freiwillig unter den Schutz eines Herrn.
+  Hofhörige und Hufenbauern bildeten zusammen die familia des Grundherrn. Die Grundherrschaft ist ein Verhältnis
+  zwischen Herr und abhängigen Bauern; das Lehnswesen (nächste Seite) dagegen eines zwischen Freien.
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite lernst du, wie ein Fronhof organisiert war: wer welches Land bewirtschaftete und was die
+          Bauern ihrem Herrn schuldeten. Du baust auf der Ständelehre auf: Hier geht es um die, die arbeiten.
+      - type: single-choice
+        id: grundherrschaft-einstieg-1
+        text: Wem gehörte um 1100 meistens das Feld, das ein Bauer pflügte?
+        options:
+          - text: dem Bauern selbst als freiem Eigentümer
+            correct: false
+            info: Freie Bauern mit eigenem Land wurden im Hochmittelalter immer weniger.
+          - text: dem König als Besitzer allen Landes
+            correct: false
+            info: Der König besaß viel Land, aber nicht alles.
+          - text: einem adligen oder geistlichen Herrn
+            correct: true
+            info: Adlige, Klöster und Bischöfe besaßen den meisten Boden. Die Bauern bewirtschafteten ihn für sie.
+          - text: der Dorfgemeinschaft als gemeinsamer Besitz
+            correct: false
+            info: Wald und Weide nutzte ein Dorf oft gemeinsam, die Äcker nicht.
+        explanation: Das Land gehörte meist einem Herrn, von dem die Bauern abhängig waren.
+  - type: section
+    id: erklaerung
+    title: So war ein Fronhof organisiert
+    blocks:
+      - type: definition
+        term: Grundherrschaft
+        explanation: Herrschaft über Land und über die Menschen, die auf diesem Land leben und arbeiten.
+      - type: text
+        text: |
+          Fast alle Menschen lebten von der Landwirtschaft. Wer den Boden besaß, hatte deshalb die Macht. Das Land
+          eines Grundherrn war im **Fronhofsverband** zweigeteilt:
+
+          - Das **Salland** gehörte zum Fronhof. Der Herr ließ es von einem Verwalter, dem Meier, bewirtschaften.
+          - Das **Hufenland** war in Hufen geteilt. Eine Hufe ist ein Bauernhof mit so viel Land, wie eine Familie
+            zum Leben braucht.
+      - type: figure
+        image: images/fronhofsverband.svg
+        alt: "Schaubild: Oben der Grundherr. Er verfügt über das Salland mit dem Fronhof und über das Hufenland. Unten bewirtschaften Hofhörige das Salland und Hufenbauern das Hufenland. Ein gestrichelter Pfeil zeigt die Frondienste der Hufenbauern auf dem Salland. Rechts gehen Abgaben von den Hufenbauern zum Grundherrn, links geht Schutz vom Grundherrn zu den Bauern."
+        caption: Verfolge die Pfeile von unten nach oben – wer arbeitet wo, und was geht an den Herrn?
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Das Salland bearbeiteten Hofhörige, die am Hof lebten. Dazu kamen die Hufenbauern mit ihren
+          **Frondiensten**: unbezahlter Arbeit auf dem Salland, oft an festen Tagen. Außerdem lieferten die
+          Hufenbauern **Abgaben**: Zins und Teile der Ernte, den Zehnt und beim Tod des Bauern eine besondere Abgabe,
+          oft das beste Stück Vieh. Der Herr schuldete ihnen dafür Schutz.
+      - type: definition
+        term: Hörigkeit
+        explanation: Abhängigkeit eines Bauern von seinem Grundherrn. Hörige waren an den Boden gebunden, standen unter dem Schutz des Herrn und hatten keine politische Macht.
+      - type: definition
+        term: familia
+        explanation: Alle Menschen, die von einem Grundherrn abhängig waren, zusammen – die Hofhörigen und die Hufenbauern.
+  - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Der Grundherr verfügt über das Land und über die Menschen, die darauf leben.
+              - Hörige Bauern schulden dem Grundherrn Frondienste und Abgaben.
+              - Der Grundherr schuldet seinen Hörigen Schutz.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: grundherrschaft-schaubild-1
+        text: Beschrifte das Schaubild. Welcher Begriff gehört zu welcher Nummer?
+        material:
+          - type: labelled-figure
+            image: images/fronhofsverband-leer.svg
+            alt: "Das Schaubild des Fronhofsverbands ohne Beschriftung. 1 der Kasten oben, 2 der linke mittlere Kasten, 3 der rechte mittlere Kasten, 4 der linke untere Kasten, 5 der rechte untere Kasten, 6 der gestrichelte Pfeil von unten rechts nach links oben."
+            source: eigene Zeichnung
+            licence: CC-BY-4.0
+            legend: false
+            labels:
+              - { marker: "1", x: 50, y: 8, text: Grundherr }
+              - { marker: "2", x: 26, y: 38, text: Salland }
+              - { marker: "3", x: 72, y: 38, text: Hufenland }
+              - { marker: "4", x: 26, y: 80, text: Hofhörige }
+              - { marker: "5", x: 72, y: 80, text: Hufenbauern }
+              - { marker: "6", x: 50, y: 58, text: Frondienste }
+        pairsFrom: material
+        distractors: [Meier, Abgaben]
+        explanation: Hofhörige bewirtschaften das Salland, Hufenbauern ihre Hufen und mit Frondiensten zusätzlich das Salland; Meier und Abgaben haben keine Nummer.
+      - type: matching
+        id: grundherrschaft-begriffe-1
+        text: Was bedeutet welcher Begriff?
+        pairs:
+          - { left: Salland, right: "Land, das der Herr am Fronhof bewirtschaften lässt" }
+          - { left: Hufenland, right: "Land, das Bauernfamilien gegen Abgaben erhalten" }
+          - { left: Frondienst, right: "unbezahlte Arbeit auf dem Land des Herrn" }
+          - { left: Zehnt, right: "Abgabe eines Zehntels des Ertrags" }
+          - { left: familia, right: "alle Abhängigen eines Grundherrn zusammen" }
+        distractors: ["Verwalter, der den Fronhof für den Herrn führt"]
+        explanation: Salland und Hufenland sind die Teile des Fronhofsverbands, Frondienst und Zehnt Leistungen der Bauern; der Verwalter ist der Meier.
+      - type: single-choice
+        id: grundherrschaft-warum-1
+        text: Warum gab ein Grundherr einen Teil seines Landes als Hufen an Bauern aus?
+        options:
+          - text: Die Bauern ernährten sich selbst und lieferten ihm Abgaben und Dienste.
+            correct: true
+            info: Der Herr musste die Hufenbauern nicht versorgen. Trotzdem bekam er Abgaben und Arbeit für sein Salland.
+          - text: Das Kirchenrecht verbot Adligen, eigenes Land bewirtschaften zu lassen.
+            correct: false
+            info: Ein solches Verbot gab es nicht. Das Salland zeigt, dass Herren Land selbst bewirtschaften ließen.
+          - text: Die Bauern kauften die Hufen und wurden dadurch freie Eigentümer.
+            correct: false
+            info: Die Hufe blieb Land des Herrn. Die Bauern waren hörig und schuldeten dafür Abgaben und Dienste.
+          - text: Der König schrieb vor, dass jeder Bauer einen eigenen Hof besaß.
+            correct: false
+            info: Eine allgemeine Vorschrift gab es nicht. Abgaben und Dienste unterschieden sich von Herrschaft zu Herrschaft.
+        explanation: "Hufen lohnten sich für den Herrn doppelt: Die Bauern versorgten sich selbst und dienten ihm."
+        links:
+          - title: Grundherrschaft (Wikipedia)
+            url: "https://de.wikipedia.org/wiki/Grundherrschaft"
+      - type: single-choice
+        id: grundherrschaft-fall-1
+        text: Ein höriger Hufenbauer stirbt. Sein Sohn will den Hof weiterführen. Womit muss die Familie rechnen?
+        options:
+          - text: Der Sohn muss die Hufe vom Grundherrn neu kaufen.
+            correct: false
+            info: Die Hufe blieb Besitz des Herrn; die Familie bewirtschaftete sie weiter.
+          - text: Die Hufe fällt an die Kirche, weil der Bauer hörig war.
+            correct: false
+            info: Hörigkeit band den Bauern an seinen Herrn, nicht an die Kirche.
+          - text: Der Sohn wird frei, weil die Bindung mit dem Tod endet.
+            correct: false
+            info: Die Hörigkeit endete nicht mit dem Tod. Die Kinder höriger Bauern wurden in dieselbe Abhängigkeit hineingeboren.
+          - text: Der Herr verlangt eine Abgabe, oft das beste Stück Vieh.
+            correct: true
+            info: Beim Tod eines Hörigen forderte der Herr eine besondere Abgabe. Oft war es das beste Stück Vieh.
+        explanation: Die Familie bleibt hörig und darf weitermachen, zahlt aber für den Erbfall eine Abgabe.
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: |
+          Als Nächstes geht es um das Lehnswesen. Auch dort gibt ein Herr Land aus – aber an Freie, die ihm dafür Treue
+          und Dienste schulden.
+      - type: text
+        text: Seite 3 von 14

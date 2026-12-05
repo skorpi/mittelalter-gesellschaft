@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Stadt
+summary: Warum Herren Städte gründeten, was die Stadt anziehend machte, wer dort oben und unten stand und wie Bürger sich selbst regierten.
+pages: [gruendung, stadtluft, schichtung, selbstverwaltung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /stadt/gruendung/#gruendung-begriffe-1
+        - /stadt/gruendung/#gruendung-warum-1
+        - /stadt/stadtluft/#stadtluft-ablauf-1
+        - /stadt/stadtluft/#stadtluft-fall-1
+    - exercises:
+        - /stadt/schichtung/#schichtung-schaubild-1
+        - /stadt/schichtung/#schichtung-rang-1
+        - /stadt/selbstverwaltung/#selbstverwaltung-begriffe-1
+        - /stadt/selbstverwaltung/#selbstverwaltung-aussagen-1

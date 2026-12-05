@@ -1,0 +1,91 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Wiederholung: Epochen und Epochengrenzen, Karl der Große, die Kaiserkrönung im Jahr 800 und das Heilige Römische Reich."
+recap:
+  - geschichte/epochen
+  - geschichte/karl-der-grosse
+  - geschichte/kaiserkroenung-800
+  - geschichte/heiliges-roemisches-reich
+scope: |
+  Wiederholung ohne neuen Stoff. Epochen der Geschichte: Urgeschichte, Antike, Mittelalter und Neuzeit, in dieser
+  Reihenfolge; das Mittelalter reicht ungefähr von 500 bis 1500. Eine Epochengrenze prüft man an vier Kriterien: Das
+  Ereignis verändert tiefgreifend; die Grenze wird rückblickend konstruiert, denn die Zeitgenossen wussten nichts von
+  ihr; sie gilt nur für einen Kulturraum; und der Übergang ist fließend. Um 1500 nennt man oft den Buchdruck mit
+  beweglichen Lettern (Gutenberg, um 1450), die Ankunft von Kolumbus in Amerika (1492) und den Beginn der Reformation
+  (1517). Für China spielte das Jahr 1500 keine Rolle, denn dort kannte man den Druck mit beweglichen Lettern schon
+  lange. Außerdem kurz: Karl der Große regierte sein Reich mit Pfalzen, Grafen und Königsboten; im Jahr 800 krönte
+  ihn der Papst zum Kaiser; unter Otto dem Großen entstand das Heilige Römische Reich, das mit dem Kaisertum verbunden
+  war.
+blocks:
+  - type: section
+    id: einstieg
+    title: Kannst du das schon?
+    blocks:
+      - type: text
+        text: |
+          Diese Seite wiederholt, was die folgenden Seiten voraussetzen. Lies die Sätze und prüfe im Kopf, ob du sie
+          erklären kannst:
+
+          - **Epochen der Geschichte:** Ich kann die Epochen Urgeschichte, Antike, Mittelalter und Neuzeit in die
+            richtige Reihenfolge bringen und ungefähr datieren.
+          - **Herrschaft Karls des Großen:** Ich kann erklären, wie Karl der Große sein Reich mit Pfalzen, Grafen und
+            Königsboten regierte.
+          - **Kaiserkrönung im Jahr 800:** Ich kann erklären, warum der Papst Karl zum Kaiser krönte und was das für
+            Kaiser und Papst bedeutete.
+          - **Entstehung des Heiligen Römischen Reiches:** Ich kann erklären, wie es unter Otto dem Großen entstand
+            und warum es mit dem Kaisertum verbunden war.
+  - type: section
+    id: erklaerung
+    title: Wann ist ein Ereignis eine Epochengrenze?
+    blocks:
+      - type: text
+        text: |
+          Das Mittelalter reicht ungefähr von 500 bis 1500. Ob ein Ereignis eine Epoche beendet, prüfen
+          Historikerinnen und Historiker an vier Kriterien:
+      - type: table
+        caption: Die vier Kriterien einer Epochengrenze
+        header: [Kriterium, Was es bedeutet]
+        rows:
+          - [tiefgreifend, "Das Ereignis verändert das Leben vieler Menschen grundlegend."]
+          - [rückblickend konstruiert, "Erst Spätere ziehen die Grenze; die Zeitgenossen kannten sie nicht."]
+          - [kulturraumgebunden, "Die Grenze gilt nur für einen Kulturraum, etwa Europa."]
+          - [fließend, "Der Übergang dauert lange; Altes und Neues bestehen nebeneinander."]
+      - type: timeline
+        events:
+          - { date: 1450, label: um 1450, title: Buchdruck mit beweglichen Lettern in Europa }
+          - { date: 1492, title: Kolumbus landet in Amerika }
+          - { date: 1517, title: Beginn der Reformation }
+  - type: section
+    id: uebung
+    title: Kurz prüfen
+    blocks:
+      - type: ordering
+        id: wiederholung-epochen-1
+        text: Bring die Epochen in die richtige Reihenfolge, die früheste zuerst.
+        items: [Urgeschichte, Antike, Mittelalter, Neuzeit]
+        explanation: Auf die Urgeschichte folgen Antike, Mittelalter (etwa 500 bis 1500) und Neuzeit.
+      - type: single-choice
+        id: wiederholung-kriterium-1
+        text: "In China druckte man schon lange vor Gutenberg mit beweglichen Lettern. Welches Kriterium zeigt das?"
+        options:
+          - text: Eine Epochengrenze ist tiefgreifend.
+            correct: false
+            info: Tiefgreifend heißt, dass sich das Leben vieler Menschen stark ändert. Das Beispiel China sagt dazu nichts.
+          - text: Eine Epochengrenze ist fließend.
+            correct: false
+            info: Fließend heißt, dass ein Übergang lange dauert. Hier geht es aber um einen anderen Teil der Welt.
+          - text: Eine Epochengrenze ist kulturraumgebunden.
+            correct: true
+            info: Für China war der Buchdruck um 1450 nichts Neues. Die Grenze um 1500 gilt nur für Europa.
+          - text: Eine Epochengrenze ist rückblickend konstruiert.
+            correct: false
+            info: Das heißt, dass erst Spätere die Grenze ziehen. China ist dafür kein Beispiel.
+        explanation: Die Grenze um 1500 gilt nur für den europäischen Kulturraum.
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: Als Nächstes geht es um die Frage, wie sich die Menschen im Mittelalter ihre Gesellschaft vorstellten.
+      - type: text
+        text: Seite 1 von 14

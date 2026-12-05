@@ -1,0 +1,141 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Investiturstreit – worum es ging
+description: "Die Streitfrage des Investiturstreits: Reichskirche und Laieninvestitur, Kirchenreform, der Anspruch Gregors VII. im Dictatus Papae."
+competencies: [investiturstreit]
+scope: |
+  Im Reichskirchensystem setzte der König die Bischöfe und Äbte ein und übergab ihnen ihr Amt mit Ring und Stab. Er
+  stattete sie mit Reichsgut und Rechten aus. Weil Bischöfe keine erbberechtigten Nachfolger hatten, fiel ihr Gut nach
+  ihrem Tod an den König zurück; darum waren sie die wichtigste Stütze der Reichsverwaltung. Die kirchliche
+  Reformbewegung, die von Klöstern wie Cluny ausging, forderte die Freiheit der Kirche: gegen den Kauf geistlicher
+  Ämter (Simonie) und gegen die Einsetzung von Geistlichen durch Laien (Laieninvestitur). Papst Gregor VII. verbot
+  die Laieninvestitur und hielt 1075 im Dictatus Papae die Rechte des Papstes fest, unter anderem, dass nur er
+  Bischöfe absetzen kann, dass er Kaiser absetzen darf und Untertanen vom Treueid lösen kann. Für König Heinrich IV.
+  hätte der Verzicht auf die Investitur bedeutet, die Kontrolle über die wichtigsten Stützen seiner Herrschaft zu
+  verlieren. Im Kern ging es um die Frage, wem der Vorrang gehört: der geistlichen Macht des Papstes oder der
+  weltlichen Macht des Königs.
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite lernst du, worüber Papst und König stritten. Du kennst die Investitur schon aus dem
+          Lehnswesen: die Einweisung in ein Lehen oder Amt mit einem Symbol.
+      - type: single-choice
+        id: investiturstreit-einstieg-1
+        text: Um 1050 wird ein Bischofssitz frei. Wer setzt den neuen Bischof im Reich in der Regel ein?
+        options:
+          - text: die Mönche des größten Klosters im Bistum
+            correct: false
+            info: Mönche wählten ihren Abt, nicht den Bischof.
+          - text: der Papst, ohne den König zu fragen
+            correct: false
+            info: Genau das forderten die Reformer erst. Um 1050 war es anders.
+          - text: der König, mit Ring und Stab als Zeichen
+            correct: true
+            info: Im Reichskirchensystem setzte der König die Bischöfe ein.
+          - text: die Bauern des Bistums durch eine Wahl
+            correct: false
+            info: Bauern hatten bei der Besetzung von Bistümern kein Mitspracherecht.
+        explanation: Bis zum Streit setzte der König Bischöfe ein und übergab ihnen Ring und Stab.
+  - type: section
+    id: erklaerung
+    title: Wer setzt die Bischöfe ein?
+    blocks:
+      - type: text
+        text: |
+          Der König setzte Bischöfe und Äbte ein und gab ihnen Land und Rechte. Bischöfe hatten keine Erben; ihr Gut
+          fiel nach ihrem Tod an den König zurück. Darum waren sie die wichtigste Stütze seiner Herrschaft.
+      - type: definition
+        term: Laieninvestitur
+        explanation: Die Einsetzung eines Bischofs oder Abtes durch einen Laien, etwa den König.
+      - type: definition
+        term: Simonie
+        explanation: Der Kauf eines geistlichen Amtes.
+      - type: table
+        caption: Zwei Positionen
+        header: [Papst Gregor VII., König Heinrich IV.]
+        rows:
+          - ["Die Kirche muss frei von weltlicher Herrschaft sein.", "Die Bischöfe sind die Stützen meines Reiches."]
+          - ["Laien dürfen keine Geistlichen einsetzen.", "Ich setze die Bischöfe ein, wie es meine Vorgänger taten."]
+      - type: definition
+        term: Dictatus Papae
+        explanation: Leitsätze Gregors VII. von 1075 über die Rechte des Papstes, etwa Bischöfe und sogar Kaiser abzusetzen.
+  - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Der Streit ging darum, wer die Bischöfe einsetzen darf.
+              - Für den König waren die Bischöfe die wichtigste Stütze seiner Herrschaft.
+              - Dahinter stand die Frage, ob Papst oder König den Vorrang hat.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: investiturstreit-begriffe-1
+        text: Was bedeutet welcher Begriff?
+        pairs:
+          - { left: Laieninvestitur, right: "Ein König setzt einen Bischof in sein Amt ein." }
+          - { left: Simonie, right: "Jemand kauft sich ein geistliches Amt." }
+          - { left: Dictatus Papae, right: "Leitsätze über die Rechte des Papstes" }
+          - { left: Reichskirche, right: "Bischöfe und Äbte als Stützen des Königs" }
+        distractors: ["Ein Vasall legt seine Hände in die des Herrn."]
+        explanation: Laieninvestitur und Simonie bekämpften die Reformer; der Dictatus Papae fasst den Anspruch des Papstes zusammen.
+      - type: ordering
+        id: investiturstreit-kette-1
+        text: Bring die Schritte zum Ausbruch des Streits in die richtige Reihenfolge.
+        items:
+          - Klöster wie Cluny fordern die Freiheit der Kirche.
+          - Gregor VII. verbietet die Laieninvestitur.
+          - Heinrich IV. setzt weiter selbst Bischöfe ein.
+          - Papst und König erklären einander für abgesetzt.
+        explanation: Aus der Kirchenreform folgte das Verbot; als der König es missachtete, eskalierte der Streit.
+      - type: single-choice
+        id: investiturstreit-warum-1
+        text: Warum konnte Heinrich IV. nicht auf die Investitur der Bischöfe verzichten?
+        options:
+          - text: Ohne sie verlor er die Kontrolle über die Stützen seiner Herrschaft.
+            correct: true
+            info: Bischöfe verwalteten Reichsgut, und ihr Gut fiel an den König zurück. Wer sie einsetzte, hatte Macht.
+          - text: Ohne sie durfte er nach dem Recht keine Kriege mehr führen.
+            correct: false
+            info: Ein solches Recht gab es nicht. Es ging um die Bischöfe als Stützen des Reiches.
+          - text: Ohne sie hätten die Bauern keine Abgaben mehr gezahlt.
+            correct: false
+            info: Die Abgaben der Bauern hingen von ihren Grundherren ab, nicht von der Investitur.
+          - text: Ohne sie hätte ihn die Kirche nicht mehr gesalbt.
+            correct: false
+            info: Die Salbung gehörte zur Königserhebung und war nicht an die Investitur gebunden.
+        explanation: Die Investitur sicherte dem König die Bischöfe als treue Stützen.
+      - type: multiple-choice
+        id: investiturstreit-gregor-1
+        text: Welche Ansprüche erhob Gregor VII. im Dictatus Papae? Wähle alle richtigen.
+        options:
+          - text: Der König darf den Papst wählen.
+            correct: false
+            info: Das widerspricht dem Ziel der Reformer, die Kirche von weltlicher Herrschaft zu befreien.
+          - text: Der Papst darf Kaiser absetzen.
+            correct: true
+            info: Das steht ausdrücklich unter den Leitsätzen.
+          - text: Bischöfe sind dem König zur Treue verpflichtet.
+            correct: false
+            info: Das war die Sicht des Königs, nicht die Gregors.
+          - text: Nur der Papst kann Bischöfe absetzen.
+            correct: true
+            info: Auch dieser Anspruch steht im Dictatus Papae.
+        explanation: Gregor stellte den Papst über Bischöfe und Kaiser.
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: Als Nächstes verfolgst du, wie der Streit von 1075 bis 1122 verlief.
+      - type: text
+        text: Seite 8 von 14

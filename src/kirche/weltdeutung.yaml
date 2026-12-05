@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Kirche und Weltdeutung
+description: "Wie die Kirche im Mittelalter die Welt erklärte: Seelenheil, Sünde und Strafe, Armut und Almosen, der Kirchenbann."
+competencies: [glaube-im-mittelalter]
+scope: |
+  Im Mittelalter deutete die Kirche die Welt. Das wichtigste Ziel des Lebens war das Seelenheil, also die Rettung der
+  Seele nach dem Tod. Die Kirche spendete die Sakramente und lehrte, was richtig und falsch ist. Unglück wie Hunger,
+  Krieg oder Krankheit erklärte man oft als Strafe Gottes für die Sünden der Menschen. Armut galt als Folge von Sünde
+  oder als Prüfung; Almosen zu geben galt als Tat, die Gott gefällt, und Arme konnten auf Mitleid hoffen. Wer gegen
+  die Kirche handelte, konnte mit dem Kirchenbann bestraft werden: dem Ausschluss aus der Gemeinschaft der Gläubigen
+  und von den Sakramenten. In Klöstern entstanden Chroniken und Abschriften; dort wurde aufgeschrieben, wie man die
+  Geschichte und die Welt verstehen sollte. Auch die Ständelehre stammte von Geistlichen. Das Christentum war seit der
+  Spätantike die Religion des Römischen Reiches.
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite lernst du, wie die Kirche den Menschen die Welt erklärte. Du weißt schon, dass das
+          Christentum im Römischen Reich zur Staatsreligion wurde
+          ([Christen im Römischen Reich](https://lernapps.net/apps/map/geschichte/c/christen-im-roemischen-reich/)).
+      - type: single-choice
+        id: weltdeutung-einstieg-1
+        text: Nach zwei Missernten hungert ein Dorf. Wie erklärt der Priester die Not am ehesten?
+        options:
+          - text: als Strafe Gottes für die Sünden der Menschen
+            correct: true
+            info: So deutete die Kirche häufig Unglück. Die Antwort darauf waren Buße und Gebet.
+          - text: als Folge eines kalten und nassen Klimas
+            correct: false
+            info: Das Wetter sahen die Menschen durchaus, aber dahinter vermuteten sie Gottes Willen.
+          - text: als Schuld des Grundherrn, der zu viel fordert
+            correct: false
+            info: Kritik an Grundherren kam vor, war aber nicht die Deutung der Kirche.
+          - text: als Zufall, der jedes Dorf einmal trifft
+            correct: false
+            info: Zufall als Erklärung passte nicht zum Bild einer von Gott gelenkten Welt.
+        explanation: Die Kirche deutete Unglück oft als Strafe Gottes für die Sünden.
+  - type: section
+    id: erklaerung
+    title: Die Kirche erklärt die Welt
+    blocks:
+      - type: text
+        text: |
+          Das wichtigste Ziel des Lebens war das **Seelenheil**: die Rettung der Seele nach dem Tod. Den Weg dahin
+          zeigte die Kirche. Sie spendete die Sakramente und lehrte, was richtig und falsch ist.
+      - type: table
+        caption: Wie die Kirche die Welt deutete
+        header: [Erfahrung, Deutung der Kirche]
+        rows:
+          - ["Hunger, Krieg, Krankheit", "Strafe Gottes für die Sünden"]
+          - [Armut, "Folge von Sünde oder Prüfung; Almosen geben gefällt Gott"]
+          - [Ordnung der Gesellschaft, "von Gott gewollte Stände"]
+      - type: definition
+        term: Kirchenbann
+        explanation: Strafe der Kirche – der Ausschluss aus der Gemeinschaft der Gläubigen und von den Sakramenten.
+      - type: text
+        text: |
+          In den Klöstern schrieben Mönche Chroniken und Bücher ab. Was dort stand, prägte, wie man Geschichte und
+          Welt verstand. Auch die Ständelehre stammte von Geistlichen.
+  - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Das Ziel des Lebens war das Seelenheil.
+              - Unglück galt oft als Strafe Gottes für die Sünden.
+              - Der Kirchenbann schloss aus der Gemeinschaft der Gläubigen aus.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: weltdeutung-begriffe-1
+        text: Was bedeutet welcher Begriff?
+        pairs:
+          - { left: Seelenheil, right: "die Rettung der Seele nach dem Tod" }
+          - { left: Almosen, right: "eine Gabe an Arme, die Gott gefällt" }
+          - { left: Kirchenbann, right: "der Ausschluss aus der Gemeinschaft der Gläubigen" }
+          - { left: Chronik, right: "ein Bericht über Ereignisse in ihrer zeitlichen Folge" }
+        distractors: ["eine Abgabe eines Zehntels der Ernte"]
+        explanation: Seelenheil, Almosen und Kirchenbann gehören zur Lehre der Kirche; Chroniken schrieben oft Mönche.
+      - type: matching
+        id: weltdeutung-deutung-1
+        text: Wie deutete die Kirche diese Erfahrungen?
+        pairs:
+          - { left: eine Seuche im Dorf, right: Strafe Gottes für Sünden }
+          - { left: ein Bettler vor der Kirche, right: "Gelegenheit, Gott mit einer Gabe zu gefallen" }
+          - { left: "die Herrschaft der Adligen", right: Teil der von Gott gewollten Ordnung }
+        explanation: Die Kirche deutete Not, Armut und Ordnung als Teil von Gottes Plan.
+      - type: single-choice
+        id: weltdeutung-fall-1
+        text: Ein Graf hat einem Kloster Land geraubt. Womit kann die Kirche ihn am härtesten treffen?
+        options:
+          - text: mit einer Geldbuße, die er dem König zahlt
+            correct: false
+            info: Geldbußen verhängten weltliche Gerichte, nicht die Kirche.
+          - text: mit einem Feldzug der Bischöfe gegen ihn
+            correct: false
+            info: Bischöfe hatten zwar oft Krieger, aber das ist keine Strafe der Kirche.
+          - text: mit dem Kirchenbann, der ihn ausschließt
+            correct: true
+            info: Der Gebannte war von den Sakramenten ausgeschlossen – und damit nach damaliger Vorstellung sein Seelenheil in Gefahr.
+          - text: mit dem Entzug seines Lehens durch den Papst
+            correct: false
+            info: Ein Lehen entzog der Lehnsherr, der es vergeben hatte, nicht der Papst.
+        explanation: Der Bann gefährdete das Seelenheil und die Treue der anderen zum Gebannten.
+      - type: multiple-choice
+        id: weltdeutung-aussagen-1
+        text: Welche Aussagen über die Kirche im Mittelalter stimmen? Wähle alle richtigen.
+        options:
+          - text: Sie lehrte, dass jeder Stand selbst seinen Platz wählt.
+            correct: false
+            info: Nach der Ständelehre gab Gott jedem Stand seinen Platz.
+          - text: Sie deutete Unglück oft als Strafe für Sünden.
+            correct: true
+            info: Hunger, Krieg und Krankheit galten oft als Folgen der Sünde.
+          - text: Sie überließ die Deutung der Welt den Königen.
+            correct: false
+            info: Die Deutung der Welt lag vor allem bei der Kirche.
+          - text: In ihren Klöstern entstanden Chroniken.
+            correct: true
+            info: Mönche schrieben auf, wie man Geschichte verstehen sollte.
+        explanation: Die Kirche deutete Unglück und Ordnung der Welt; ihre Klöster schrieben Geschichte auf.
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: Als Nächstes geht es um die Klöster selbst – wie Mönche lebten und warum neue Orden entstanden.
+      - type: text
+        text: Seite 6 von 14

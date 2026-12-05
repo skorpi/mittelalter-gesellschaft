@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/mittelalter
+title: Gesellschaft im Mittelalter
+intro: |
+  Land, Herrschaft, Kirche und Stadt im Hoch- und Spätmittelalter: kurze Erklärungen, Schaubilder, Zeitleisten und
+  Quellen, dazu auf jeder Seite Aufgaben zum Zuordnen, Ordnen und Auswählen. Für die Oberstufe, Geschichte.
+languages: [de]
+chapters: [land-und-herrschaft, kirche, stadt]
+scope:
+  text: |
+    Die App erklärt die Gesellschaft des Hoch- und Spätmittelalters in drei Bereichen. Land und Herrschaft: die
+    Ständelehre (oratores, bellatores, laboratores), die Grundherrschaft mit Fronhofsverband, Hörigkeit und familia,
+    das Lehnswesen mit Vasallität, Lehen und Investitur und die Königsherrschaft ohne Staat (personal, konsensual,
+    rituell, reisend). Kirche: die Kirche als Deutungsmacht, Klöster und Reformorden, der Investiturstreit von 1075 bis
+    1122 und die Quelleninterpretation in vier Schritten (formale Einordnung, inhaltliche Analyse, historischer
+    Kontext, Sachurteil). Stadt: Stadtgründung im Interesse des Stadtherrn, „Stadtluft macht frei nach Jahr und Tag“,
+    die soziale Schichtung und die Selbstverwaltung. Am Anfang steht eine Wiederholung zu Epochen und Epochengrenzen.
+  out:
+    - "ein eigenes begründetes Urteil schreiben oder bewerten (Anforderungsbereich 3)"
+    - "ausformulierte Quelleninterpretationen bewerten"
+    - "Kreuzzüge, Pest, Hanse, Kurfürsten und Goldene Bulle"

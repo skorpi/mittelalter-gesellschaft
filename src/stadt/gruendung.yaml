@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Stadtgründung
+description: "Warum Stadtherren Städte gründeten: München 1158 mit Markt, Zoll und Münze, Freiburg 1120 mit den Zusicherungen an die Kaufleute."
+competencies: [stadtgruendung]
+scope: |
+  Viele Städte des Mittelalters wurden gegründet, weil ein Stadtherr – ein König, Herzog, Graf oder Bischof – davon
+  profitierte: von Markt, Zoll, Wegen und Münze; außerdem sicherte eine Stadt sein Gebiet militärisch. Städte
+  entstanden an günstigen Orten, etwa an einer Brücke oder Furt, bei Bischofssitzen, Klöstern, Burgen oder Pfalzen.
+  Eine Stadt unterschied sich von einem Dorf durch Markt, Mauer und Stadtrecht. München: Herzog Heinrich der Löwe ließ
+  die Isarbrücke des Bischofs von Freising bei Föhring zerstören; die Salzhändler mussten nun über seinen Isarübergang,
+  an dem er Zoll erhob. Am 14. Juni 1158 vermittelte Kaiser Friedrich Barbarossa im Augsburger Vergleich: München
+  bekam Markt- und Münzrecht bestätigt, ein Drittel der Einnahmen ging an Freising. Freiburg im Breisgau: 1120 gab
+  Konrad von Zähringen dem Ort Markt- und Stadtrecht. Nach der Gründungsurkunde erhielt jeder Kaufmann ein Grundstück
+  für ein Haus gegen einen jährlichen Zins, Frieden und Schutz, ein Erbrecht für Frau und Kinder, Befreiung vom Zoll,
+  die freie Wahl von Vogt und Priester und ein Recht nach dem Brauch der Kaufleute, besonders der Kölner.
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite lernst du, warum Herren Städte gründeten. Du weißt aus der Grundherrschaft, wie ein Herr an
+          Land und Abgaben verdiente – eine Stadt brachte ihm noch mehr.
+      - type: single-choice
+        id: gruendung-einstieg-1
+        text: Ein Herzog lässt Mitte des 12. Jahrhunderts die Brücke eines Bischofs zerstören. Was will er damit erreichen?
+        options:
+          - text: Er will den Bischof aus seinem Bistum vertreiben.
+            correct: false
+            info: Um das Bistum ging es nicht; der Bischof blieb in Freising.
+          - text: Die Händler sollen über seinen Übergang ziehen und Zoll zahlen.
+            correct: true
+            info: So lenkte Heinrich der Löwe den Salzhandel zu seinem Isarübergang, wo er Zoll erhob.
+          - text: Er will einen Krieg gegen den Kaiser vorbereiten.
+            correct: false
+            info: Der Kaiser vermittelte später sogar zwischen Herzog und Bischof.
+          - text: Er will den Fluss für Schiffe frei machen.
+            correct: false
+            info: Um die Schifffahrt ging es nicht, sondern um den Handel über Land.
+        explanation: Wer den Übergang kontrollierte, verdiente am Zoll.
+  - type: section
+    id: erklaerung
+    title: Gründungen im Interesse des Herrn
+    blocks:
+      - type: text
+        text: |
+          Eine Stadt unterschied sich vom Dorf durch **Markt, Mauer und Stadtrecht**. Ihr Herr verdiente an Markt,
+          Zoll und Münze. Darum gründeten Herren gezielt Städte, am liebsten an Brücken, Furten oder Burgen.
+      - type: table
+        caption: Zwei Gründungen
+        header: [Stadt, Was geschah]
+        rows:
+          - [
+              "München",
+              "Heinrich der Löwe zerstört die Föhringer Isarbrücke des Bischofs von Freising. Die Salzhändler müssen über seinen Übergang. Kaiser Barbarossa bestätigt 1158 Markt und Münze.",
+            ]
+          - [
+              "Freiburg im Breisgau",
+              "Konrad von Zähringen gründet 1120 einen Markt und sichert den Kaufleuten Rechte zu.",
+            ]
+      - type: text
+        text: |
+          Die Freiburger Kaufleute erhielten nach der Gründungsurkunde:
+
+          - ein Grundstück für ein Haus gegen einen jährlichen Zins,
+          - Frieden und Schutz,
+          - ein Erbrecht für Frau und Kinder,
+          - die freie Wahl von Vogt und Priester.
+  - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Ein Stadtherr gründete Städte, weil er an Markt, Zoll und Münze verdiente.
+              - Markt, Mauer und Stadtrecht unterscheiden eine Stadt vom Dorf.
+              - Mit Rechten lockten Stadtherren Kaufleute in ihre neuen Städte.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: gruendung-begriffe-1
+        text: Was bedeutet welcher Begriff?
+        pairs:
+          - { left: Stadtherr, right: "der Herr, dem die Stadt untersteht und der an ihr verdient" }
+          - { left: Zoll, right: "eine Abgabe für Waren, die einen Ort passieren" }
+          - { left: Münzrecht, right: "das Recht, eigenes Geld zu prägen" }
+          - { left: Stadtrecht, right: "die besonderen Rechte, die in einer Stadt gelten" }
+        distractors: ["die unbezahlte Arbeit auf dem Salland"]
+        explanation: Stadtherr, Zoll, Münzrecht und Stadtrecht beschreiben, wer an einer Stadt verdiente und was dort galt.
+      - type: matching
+        id: gruendung-jahre-1
+        text: Welches Jahr gehört zu welcher Gründung?
+        pairs:
+          - { left: München, right: "1158" }
+          - { left: Freiburg im Breisgau, right: "1120" }
+        distractors: ["1122", "1077"]
+        explanation: Freiburg wurde 1120 gegründet, München ist seit 1158 bezeugt.
+      - type: single-choice
+        id: gruendung-warum-1
+        text: Warum sicherte Konrad von Zähringen den Freiburger Kaufleuten so viele Rechte zu?
+        options:
+          - text: Der Papst hatte ihm befohlen, Kaufleute zu schützen.
+            correct: false
+            info: Der Papst spielte bei der Gründung keine Rolle.
+          - text: Die Kaufleute hatten ihm die Stadt abgekauft.
+            correct: false
+            info: Die Stadt gehörte weiter dem Stadtherrn; die Kaufleute zahlten einen Zins.
+          - text: Ein Gesetz des Königs schrieb diese Rechte vor.
+            correct: false
+            info: Die Rechte gewährte der Stadtherr selbst, in seiner Urkunde.
+          - text: Er wollte Kaufleute anlocken, damit sein Markt wuchs.
+            correct: true
+            info: Ohne Kaufleute kein Markt – und ohne Markt keine Einnahmen.
+        explanation: Die Rechte waren ein Angebot, das Kaufleute in die neue Stadt ziehen sollte.
+      - type: single-choice
+        id: gruendung-fall-1
+        text: Ein Freiburger Kaufmann stirbt um 1125. Was geschieht nach der Gründungsurkunde mit seinem Besitz?
+        options:
+          - text: Seine Frau und seine Kinder erben ihn.
+            correct: true
+            info: Das Erbrecht für die Familie gehörte zu den Zusicherungen von 1120.
+          - text: Der Stadtherr zieht ihn vollständig ein.
+            correct: false
+            info: Genau das schloss die Urkunde aus, um Kaufleute anzulocken.
+          - text: Die Kirche erhält ihn für ihr Gebet.
+            correct: false
+            info: Davon steht nichts in den Zusicherungen.
+          - text: Der Vogt verteilt ihn an die Armen.
+            correct: false
+            info: Der Vogt war Richter, kein Verwalter von Erbschaften.
+        explanation: Das gesicherte Erbe machte die neue Stadt für Kaufleute attraktiv.
+  - type: section
+    id: weiter
+    title: Wie es weitergeht
+    blocks:
+      - type: text
+        text: Als Nächstes geht es darum, warum auch Hörige vom Land in die Städte zogen.
+      - type: text
+        text: Seite 11 von 14

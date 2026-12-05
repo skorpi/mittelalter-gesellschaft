@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" font-family="sans-serif" font-size="14">
+<title>Skizze: Dreiständelehre</title>
+<rect x="5" y="20" width="110" height="110" rx="6" fill="#f2d7a6" stroke="#333"/><text x="60" y="55" text-anchor="middle" font-weight="bold">beten</text><text x="60" y="80" text-anchor="middle" font-style="italic">oratores</text><text x="60" y="104" text-anchor="middle" font-size="12">Geistliche</text>
+<rect x="125" y="20" width="110" height="110" rx="6" fill="#dce6f2" stroke="#333"/><text x="180" y="55" text-anchor="middle" font-weight="bold">kämpfen</text><text x="180" y="80" text-anchor="middle" font-style="italic">bellatores</text><text x="180" y="104" text-anchor="middle" font-size="12">Adel, Ritter</text>
+<rect x="245" y="20" width="110" height="110" rx="6" fill="#e3edd5" stroke="#333"/><text x="300" y="55" text-anchor="middle" font-weight="bold">arbeiten</text><text x="300" y="80" text-anchor="middle" font-style="italic">laboratores</text><text x="300" y="104" text-anchor="middle" font-size="12">Bauern</text>
+<text x="180" y="160" text-anchor="middle" font-size="12">gottgewollt · jeder dient den anderen</text>
+<rect x="90" y="185" width="180" height="56" rx="6" fill="#eee" stroke="#777" stroke-dasharray="6 4"/><text x="180" y="210" text-anchor="middle">Kaufleute, Handwerker</text><text x="180" y="229" text-anchor="middle">in der Stadt?</text>
+</svg>
