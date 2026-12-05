@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" font-family="sans-serif" font-size="14">
+<title>Skizze: Lehnswesen</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#333"/></marker></defs>
+<text x="90" y="22" text-anchor="middle" font-weight="bold">personale Seite</text><text x="90" y="40" text-anchor="middle">Vasallität</text>
+<text x="270" y="22" text-anchor="middle" font-weight="bold">dingliche Seite</text><text x="270" y="40" text-anchor="middle">Lehen</text>
+<line x1="180" y1="10" x2="180" y2="420" stroke="#999" stroke-dasharray="4 4"/>
+<rect x="110" y="60" width="140" height="44" rx="6" fill="#f2d7a6" stroke="#333"/><text x="180" y="87" text-anchor="middle" font-weight="bold">Lehnsherr</text>
+<rect x="110" y="250" width="140" height="44" rx="6" fill="#dce6f2" stroke="#333"/><text x="180" y="277" text-anchor="middle" font-weight="bold">Vasall</text>
+<rect x="110" y="370" width="140" height="44" rx="6" fill="#e8e8e8" stroke="#333"/><text x="180" y="397" text-anchor="middle">Aftervasall</text>
+<line x1="140" y1="108" x2="140" y2="246" stroke="#333" marker-end="url(#a)"/><text x="10" y="160">Schutz und</text><text x="10" y="178">Schirm</text>
+<line x1="125" y1="246" x2="125" y2="108" stroke="#333" marker-end="url(#a)"/><text x="10" y="210">Rat und Hilfe</text>
+<line x1="220" y1="108" x2="220" y2="246" stroke="#333" marker-end="url(#a)"/><text x="228" y="150">Lehen: Land,</text><text x="228" y="168">Ämter, Rechte</text><text x="228" y="196">Investitur</text>
+<text x="10" y="320">Handgang, Treueid</text><text x="228" y="320">bleibt Eigentum</text><text x="228" y="338">des Herrn</text>
+<line x1="180" y1="298" x2="180" y2="366" stroke="#333" marker-end="url(#a)"/><text x="188" y="352" font-size="12">gibt weiter</text>
+</svg>

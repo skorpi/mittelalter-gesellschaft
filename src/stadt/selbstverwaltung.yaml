@@ -1,0 +1,139 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Selbstverwaltung der Stadt
+description: "Wie Bürger ihre Stadt selbst regierten: Schwurgemeinschaft, Rat, Reichsstadt, Stadtrepublik und Städtebünde."
+competencies: [selbstverwaltung-der-stadt]
+scope: |
+  Ursprünglich hatte jede Stadt einen Stadtherrn. Seine Interessen stießen oft mit denen der Bewohner zusammen. Die
+  Bürger schlossen sich deshalb zu Schwurgemeinschaften zusammen, um Selbstverwaltung zu gewinnen. Die Stadt wurde dann
+  von einem Rat regiert. Zunächst waren nur die Patrizier ratsfähig; in manchen Städten erkämpften die Zünfte später
+  Sitze im Rat, oft aber nur wenige. Einzelnen Städten gelang der Aufstieg zur freien Reichsstadt: formal nur dem König
+  unterworfen, in ihrer Politik aber tatsächlich unabhängig; Nürnberg ist ein Beispiel. Eine Stadt, die sich so durch
+  ihren Rat selbst regiert und keinem Landesherrn untersteht, nennt man auch Stadtrepublik. Eine Demokratie mit
+  gleichem Wahlrecht für alle war sie nicht: Die Unterschicht hatte meist kein Bürgerrecht. Am Ende der Stauferzeit
+  gewannen Städte durch Bünde politische Geltung. In den Städten entstanden Anfänge der modernen Verwaltung, etwa
+  Steuersystem und Armenfürsorge.
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Auf dieser Seite lernst du, wie Bürger ihre Stadt selbst regierten. Du nutzt dafür, was du über Patrizier,
+          Zünfte und Bürgerrecht weißt.
+      - type: single-choice
+        id: selbstverwaltung-einstieg-1
+        text: Wer regierte um 1300 eine große Stadt wie Nürnberg im Alltag?
+        options:
+          - text: ein Rat aus Bürgern der Stadt
+            correct: true
+            info: Der Rat entschied über die Angelegenheiten der Stadt.
+          - text: der König von seiner Hauptstadt aus
+            correct: false
+            info: Der König hatte keine Hauptstadt und regierte keine Stadt im Alltag.
+          - text: der Bischof mit seinen Mönchen
+            correct: false
+            info: In manchen Städten war ein Bischof Stadtherr, aber Nürnberg regierte sein Rat.
+          - text: alle Einwohner in einer Versammlung
+            correct: false
+            info: Eine Versammlung aller gab es nicht; nur Bürger hatten Rechte, und nicht alle gleich.
+        explanation: Große Städte wurden von einem Rat aus Bürgern regiert.
+  - type: section
+    id: erklaerung
+    title: Vom Stadtherrn zum Rat
+    blocks:
+      - type: text
+        text: |
+          Jede Stadt hatte zuerst einen **Stadtherrn**. Gegen ihn schlossen sich die Bürger zu
+          **Schwurgemeinschaften** zusammen. So gewannen sie Schritt für Schritt das Recht, die Stadt selbst zu
+          verwalten – durch einen **Rat**.
+      - type: table
+        caption: Wer saß im Rat?
+        header: [Gruppe, Platz im Rat]
+        rows:
+          - [Patrizier, "zunächst allein ratsfähig"]
+          - [Zunfthandwerker, "in manchen Städten später einige Sitze"]
+          - [Unterschicht, "meist kein Bürgerrecht, also kein Sitz"]
+      - type: definition
+        term: Stadtrepublik
+        explanation: Eine Stadt, die sich durch ihren Rat selbst regiert und keinem Landesherrn untersteht.
+      - type: text
+        text: |
+          Manche Städte stiegen zur **freien Reichsstadt** auf: Formal unterstanden sie nur dem König, tatsächlich
+          machten sie ihre eigene Politik, etwa Nürnberg. Durch Städtebünde gewannen Städte auch politisches Gewicht.
+  - type: section
+    id: merke
+    title: Das solltest du dir merken
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              - Die Bürger regierten ihre Stadt durch einen Rat.
+              - Eine Reichsstadt unterstand formal nur dem König.
+              - Eine Stadtrepublik war keine Demokratie mit gleichem Recht für alle.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: selbstverwaltung-begriffe-1
+        text: Was bedeutet welcher Begriff?
+        pairs:
+          - { left: Schwurgemeinschaft, right: "Bürger verbünden sich durch einen Eid gegen den Stadtherrn." }
+          - { left: Rat, right: "Gremium aus Bürgern, das die Stadt regiert" }
+          - { left: Reichsstadt, right: "Stadt, die formal nur dem König untersteht" }
+          - { left: Stadtrepublik, right: "Stadt, die sich ohne Landesherrn selbst regiert" }
+        distractors: ["Stadt, die einem Bischof als Lehen gehört"]
+        explanation: Schwurgemeinschaft und Rat sind die Mittel der Selbstverwaltung, Reichsstadt und Stadtrepublik ihr Ergebnis.
+      - type: ordering
+        id: selbstverwaltung-rat-1
+        text: Ordne die Gruppen nach ihrem Einfluss im Rat einer Stadt um 1350, den größten zuerst.
+        items: [Patrizier, Zunfthandwerker, Gesellen und Tagelöhner]
+        explanation: Die Patrizier beherrschten den Rat, Zünfte hatten in manchen Städten einige Sitze, die Unterschicht keinen.
+      - type: single-choice
+        id: selbstverwaltung-warum-1
+        text: Warum schlossen sich Bürger zu Schwurgemeinschaften zusammen?
+        options:
+          - text: um gemeinsam einen neuen König zu wählen
+            correct: false
+            info: Den König wählten die Großen des Reiches, nicht die Bürger einer Stadt.
+          - text: um sich gemeinsam einem Kloster zu unterstellen
+            correct: false
+            info: Die Bürger wollten weniger Herrschaft über sich, nicht einen neuen Herrn.
+          - text: um dem Stadtherrn Rechte der Selbstverwaltung abzuringen
+            correct: true
+            info: Gemeinsam waren sie stark genug, um vom Stadtherrn Rechte zu gewinnen.
+          - text: um die Hörigen der Umgebung zurückzuschicken
+            correct: false
+            info: Die Städte brauchten Zuwanderer; zurückgeschickt haben sie sie nicht.
+        explanation: Der Eid machte die Bürger zu einer Gemeinschaft, die dem Stadtherrn entgegentreten konnte.
+      - type: multiple-choice
+        id: selbstverwaltung-aussagen-1
+        text: Welche Aussagen über Reichsstädte und Stadtrepubliken stimmen? Wähle alle richtigen.
+        options:
+          - text: Eine Reichsstadt machte tatsächlich ihre eigene Politik.
+            correct: true
+            info: Formal unterstand sie dem König, praktisch war sie unabhängig.
+          - text: In einer Stadtrepublik durften alle Einwohner gleich wählen.
+            correct: false
+            info: Die Unterschicht hatte meist kein Bürgerrecht; gleiches Wahlrecht gab es nicht.
+          - text: Eine Reichsstadt gehörte einem Herzog als Lehen.
+            correct: false
+            info: Eine Reichsstadt unterstand keinem Herzog, sondern nur dem König.
+          - text: Nürnberg ist ein Beispiel für eine Reichsstadt.
+            correct: true
+            info: Nürnberg war eine der bedeutendsten Reichsstädte.
+        explanation: Reichsstädte waren praktisch selbstständig, aber keine Demokratien.
+  - type: section
+    id: weiter
+    title: Rückblick
+    blocks:
+      - type: text
+        text: |
+          Geschafft: Du hast alle drei Kapitel durchgearbeitet – Land und Herrschaft, Kirche, Stadt. Prüfe mit der
+          Selbsteinschätzung auf der Startseite, welche Seiten schon sitzen und welche du dir noch einmal anschauen
+          solltest.
+      - type: text
+        text: Seite 14 von 14
