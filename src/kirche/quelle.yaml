@@ -13,6 +13,8 @@ scope: |
   absetzen; Zeile 5, er kann Untertanen von der Treue gegenüber Ungerechten lösen. Kontext: Kirchenreform und Beginn
   des Investiturstreits. Sachurteil: Die Quelle zeigt den Anspruch des Papstes, nicht seine tatsächliche Macht; ob
   Gregor sie selbst verfasst hat, ist umstritten. Die App prüft keine ausformulierten Interpretationen.
+  Ausblick: 1302 erklärte Papst Bonifaz VIII. in der Bulle „Unam Sanctam“, beide Schwerter – geistliche und weltliche
+  Gewalt – lägen in der Hand der Kirche, die weltliche Macht müsse sich der geistlichen unterordnen.
 blocks:
   - type: section
     id: einstieg
@@ -81,6 +83,11 @@ blocks:
           - ["3", "Dass er allein die kaiserlichen Herrschaftszeichen tragen darf."]
           - ["4", "Dass es ihm erlaubt ist, Kaiser abzusetzen."]
           - ["5", "Dass er Untertanen von der Treue gegenüber Ungerechten lösen kann."]
+      - type: text
+        text: |
+          Ausblick: Der Anspruch blieb. 1302 erklärte Papst Bonifaz VIII. in der Bulle **„Unam Sanctam“**, beide
+          Schwerter – die geistliche und die weltliche Gewalt – lägen in der Hand der Kirche und die weltliche Macht
+          müsse sich der geistlichen unterordnen.
   - type: section
     id: merke
     title: Das solltest du dir merken
@@ -117,7 +124,7 @@ blocks:
         options:
           - text: aus der Sicht des Reformpapsttums
             correct: true
-            info: Die Sätze stehen im Register Gregors VII. und vertreten die Ansprüche des Papstes.
+            info: Die Sätze stehen im Register Gregors VII. und vertreten den Papst.
           - text: aus der Sicht der deutschen Fürsten
             correct: false
             info: Die Fürsten kommen im Text nicht vor; sie verfolgten eigene Ziele.
@@ -179,6 +186,17 @@ blocks:
             correct: false
             info: Wer die Sätze verfasst hat, ist in der Forschung umstritten.
         explanation: Ein Sachurteil trennt den Anspruch einer Quelle von der Wirklichkeit.
+      - type: number
+        id: quelle-jahreszahl-1
+        text: "In welchem Jahr erließ Papst Bonifaz VIII. die Bulle „Unam Sanctam“? Tippe die Jahreszahl ein."
+        answer: 1302
+        tolerance: 0
+        mistakes:
+          - answer: 1122
+            message: "1122 ist das Wormser Konkordat."
+          - answer: 1075
+            message: "1075 ist der Dictatus Papae."
+        explanation: "Die Bulle „Unam Sanctam“ stammt von 1302."
   - type: section
     id: weiter
     title: Rückblick und Ausblick

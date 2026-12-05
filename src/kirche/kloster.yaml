@@ -86,16 +86,22 @@ blocks:
           - { left: Bettelorden, right: "kein Besitz der Gemeinschaft, Predigt in den Städten" }
         distractors: ["Sitz in der Pfalz des Königs, Verwaltung des Reichsguts"]
         explanation: Cluny suchte Freiheit von weltlicher Herrschaft, die Zisterzienser Einfachheit, die Bettelorden Armut in der Stadt.
-      - type: matching
-        id: kloster-jahre-1
-        text: Welche Zeitangabe gehört wozu?
-        pairs:
-          - { left: Benedikt schreibt seine Regel, right: um 540 }
-          - { left: Gründung der Abtei Cluny, right: "910" }
-          - { left: Gründung des Klosters Cîteaux, right: "1098" }
-          - { left: Entstehung der Bettelorden, right: 13. Jahrhundert }
-        distractors: ["800"]
-        explanation: Die Regel ist die älteste; Cluny, Cîteaux und die Bettelorden folgen im Abstand von jeweils rund 100 bis 200 Jahren.
+      - type: generated
+        id: kloster-jahreszahl-1
+        given:
+          e: { pick: 1, from: { data: jahreszahlen } }
+        where: ["e.seite == 7"]
+        task:
+          text: "{{e.frage}} Tippe die Jahreszahl ein."
+        answer: { value: "e.antwort", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.antwort - 1"
+            message: "Knapp daneben: Es war eins später."
+          - value: "e.antwort + 1"
+            message: "Knapp daneben: Es war eins früher."
+        hint: "Die Regel ist am ältesten, die Bettelorden am jüngsten."
+        steps:
+          - "{{e.loesung}}"
       - type: single-choice
         id: kloster-warum-1
         text: Warum gilt die Formel „ora et labora“ nicht als Zitat der Benediktsregel?
