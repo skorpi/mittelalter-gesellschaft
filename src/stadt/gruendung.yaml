@@ -93,14 +93,26 @@ blocks:
           - { left: Stadtrecht, right: "die besonderen Rechte, die in einer Stadt gelten" }
         distractors: ["die unbezahlte Arbeit auf dem Salland"]
         explanation: Stadtherr, Zoll, Münzrecht und Stadtrecht beschreiben, wer an einer Stadt verdiente und was dort galt.
-      - type: matching
-        id: gruendung-jahre-1
-        text: Welches Jahr gehört zu welcher Gründung?
-        pairs:
-          - { left: München, right: "1158" }
-          - { left: Freiburg im Breisgau, right: "1120" }
-        distractors: ["1122", "1077"]
-        explanation: Freiburg wurde 1120 gegründet, München ist seit 1158 bezeugt.
+      - type: number
+        id: gruendung-jahreszahl-1
+        text: "In welchem Jahr gründete Konrad von Zähringen den Markt in Freiburg im Breisgau? Tippe die Jahreszahl ein."
+        answer: 1120
+        tolerance: 0
+        mistakes:
+          - answer: 1158
+            message: "1158 ist München, nicht Freiburg."
+          - answer: 1122
+            message: "1122 ist das Wormser Konkordat."
+        explanation: "Freiburg im Breisgau wurde 1120 gegründet."
+      - type: number
+        id: gruendung-jahreszahl-2
+        text: "In welchem Jahr bestätigte Kaiser Barbarossa Markt und Münze in München? Tippe die Jahreszahl ein."
+        answer: 1158
+        tolerance: 0
+        mistakes:
+          - answer: 1120
+            message: "1120 ist Freiburg, nicht München."
+        explanation: "München ist seit 1158 bezeugt."
       - type: single-choice
         id: gruendung-warum-1
         text: Warum sicherte Konrad von Zähringen den Freiburger Kaufleuten so viele Rechte zu?
