@@ -112,6 +112,43 @@ Ereignis, sie tippen das Jahr ein – wie beim Vokabellernen, auf jeder Seite un
   Lebensdaten).
 
 
+### Entry draft
+
+```yaml
+title: Gesellschaft im Mittelalter
+subject: geschichte
+grades: [11, 12, 13]
+summary: >-
+  Land, Herrschaft, Kirche und Stadt im Hoch- und Spätmittelalter: kurze Erklärungen mit Schaubildern, einer
+  Zeitleiste und einer Quelle. Auf jeder Seite üben die Lernenden Fachbegriffe, Strukturen und die vier Schritte der
+  Quelleninterpretation; alle wichtigen Jahreszahlen tippen sie ein wie Vokabeln.
+url: https://skorpi.github.io/mittelalter-gesellschaft/
+strand: geschichte/mittelalter
+keywords:
+  - Mittelalter Oberstufe
+  - Investiturstreit üben
+  - Grundherrschaft Lehnswesen
+  - Ständegesellschaft
+  - mittelalterliche Stadt
+  - Quelleninterpretation Geschichte
+  - Geschichte Klasse 11 Rheinland-Pfalz
+  - Jahreszahlen Mittelalter
+creator:
+  name: skorpi
+  url: https://github.com/skorpi
+source: https://github.com/skorpi/mittelalter-gesellschaft
+commit: 7d59e902d01e5947ade1e53f0b97ea8ff4a0590c
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
+```
+
+- Erster Eintrag (aus Plan 01 zurückgestellt), jetzt mit Jahreszahlen in `summary` und `keywords`.
+- Lokaler Listing-Check: Die App ist aus dieser Umgebung nicht erreichbar (Proxy); die Prüfung läuft im Pull Request.
+
 ## Explore
 
 
@@ -231,12 +268,13 @@ Ereignis, sie tippen das Jahr ein – wie beim Vokabellernen, auf jeder Seite un
 - [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
       Creator: Ja, online
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Die App ist noch nicht gelistet; der erste Eintrag folgt als eigene Aufgabe.) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
+- [x] Fill the retrospective.
+- [ ] Erster Katalog-Eintrag (zurückgestellt aus Plan 01): Eintrag schreiben, mit dem Listing-Check von lernapps/apps prüfen, Fork der Creatorin, Pull Request bis 'bestanden'.
 - [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
 - [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
@@ -246,16 +284,23 @@ Ereignis, sie tippen das Jahr ein – wie beim Vokabellernen, auf jeder Seite un
 
 ## Retrospective
 
-<!-- At the end of Commit. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Checkpoints bestätigt: Recherche, Plan, Musterseite, Veröffentlichen. Die Ergänzung ist online. Der erste
+Katalog-Eintrag folgt (aus Plan 01 zurückgestellt).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+3 Nachrichten nach der Bestätigung des Plans: Musterseite bestätigt; Rückmeldung zur Vorschau (eine Frage nannte die
+Jahreszahl, dazu der Auftrag, alle Aufgaben darauf zu prüfen); Freigabe zum Veröffentlichen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Ungefähre Daten: runde Zahl („um 1450“ → 1450), Jahrhunderte als Zahl, bei 1231/32 das erste Jahr.
+- Feste Tipp-Aufgaben (`number`) auf Seiten mit nur 1–2 Jahren, weil ein Filter jeden zehnten Zug treffen muss.
+- Trainingsseite als eigenes Kapitel mit mehreren Kompetenzen (Hinweis `one-competency-per-page`).
+- Keine Nachschlage-Tabelle auf der Trainingsseite (es gibt keinen zugeklappten Block; die Lösungen stünden sonst
+  über den Aufgaben).
+- Fehler: Einmal verrieten Frage, Tipps und Rückmeldungen Jahreszahlen; die Creatorin fand es in der Vorschau. Jetzt
+  Regel im Leitfaden.
+- Ein Commit lief durch, obwohl der Build fehlschlug (doppelte Übung in der Selbsteinschätzung); sofort korrigiert.
