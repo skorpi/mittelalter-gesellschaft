@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "strand": "geschichte/mittelalter",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "land-und-herrschaft/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "geschichte/epochen",
+        "geschichte/karl-der-grosse",
+        "geschichte/kaiserkroenung-800",
+        "geschichte/heiliges-roemisches-reich"
+      ]
+    },
+    {
+      "path": "land-und-herrschaft/staende/",
+      "title": "Ständelehre",
+      "competencies": [
+        "staendegesellschaft"
+      ]
+    },
+    {
+      "path": "land-und-herrschaft/grundherrschaft/",
+      "title": "Grundherrschaft",
+      "competencies": [
+        "grundherrschaft"
+      ]
+    },
+    {
+      "path": "land-und-herrschaft/lehnswesen/",
+      "title": "Lehnswesen",
+      "competencies": [
+        "lehnswesen"
+      ]
+    },
+    {
+      "path": "land-und-herrschaft/koenigsherrschaft/",
+      "title": "Königsherrschaft ohne Staat",
+      "competencies": [
+        "koenigserhebung"
+      ]
+    },
+    {
+      "path": "kirche/weltdeutung/",
+      "title": "Kirche und Weltdeutung",
+      "competencies": [
+        "glaube-im-mittelalter"
+      ]
+    },
+    {
+      "path": "kirche/kloster/",
+      "title": "Klöster und Orden",
+      "competencies": [
+        "kloster"
+      ]
+    },
+    {
+      "path": "kirche/investiturstreit/",
+      "title": "Investiturstreit – worum es ging",
+      "competencies": [
+        "investiturstreit"
+      ]
+    },
+    {
+      "path": "kirche/stationen/",
+      "title": "Investiturstreit – die Stationen",
+      "competencies": [
+        "investiturstreit"
+      ]
+    },
+    {
+      "path": "kirche/quelle/",
+      "title": "Investiturstreit – eine Quelle in vier Schritten",
+      "competencies": [
+        "investiturstreit"
+      ]
+    },
+    {
+      "path": "stadt/gruendung/",
+      "title": "Stadtgründung",
+      "competencies": [
+        "stadtgruendung"
+      ]
+    },
+    {
+      "path": "stadt/stadtluft/",
+      "title": "Stadtluft macht frei",
+      "competencies": [
+        "stadtluft-macht-frei"
+      ]
+    },
+    {
+      "path": "stadt/schichtung/",
+      "title": "Soziale Schichtung der Stadt",
+      "competencies": [
+        "stadtgesellschaft"
+      ]
+    },
+    {
+      "path": "stadt/selbstverwaltung/",
+      "title": "Selbstverwaltung der Stadt",
+      "competencies": [
+        "selbstverwaltung-der-stadt"
+      ]
+    }
+  ]
+}
