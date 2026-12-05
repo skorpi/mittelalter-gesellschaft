@@ -95,7 +95,7 @@ Seite 11 von 15
 
 ### Aufgabe gruendung-einstieg-1
 
-- Aufgabe: Ein Herzog lässt Mitte des 12. Jahrhunderts die Brücke eines Bischofs zerstören. Was will er damit erreichen?
+- Aufgabe: Ein Herzog lässt die Brücke eines Bischofs zerstören. Was will er damit erreichen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Er will den Bischof aus seinem Bistum vertreiben. – Um das Bistum ging es nicht; der Bischof blieb in Freising.
@@ -121,8 +121,8 @@ Seite 11 von 15
 - Lösung: 1120
 - Erklärung: Freiburg im Breisgau wurde 1120 gegründet.
 - Typische Fehler und was die App sagt:
-  - 1158: 1158 ist München, nicht Freiburg.
-  - 1122: 1122 ist das Wormser Konkordat.
+  - 1158: Das ist das Jahr der anderen Stadtgründung.
+  - 1122: Das Jahr gehört zu einem anderen Ereignis.
 - Link: [../?via=tutor#gruendung-jahreszahl-1](../?via=tutor#gruendung-jahreszahl-1)
 
 ### Aufgabe gruendung-jahreszahl-2
@@ -132,7 +132,7 @@ Seite 11 von 15
 - Lösung: 1158
 - Erklärung: München ist seit 1158 bezeugt.
 - Typische Fehler und was die App sagt:
-  - 1120: 1120 ist Freiburg, nicht München.
+  - 1120: Das ist das Jahr der anderen Stadtgründung.
 - Link: [../?via=tutor#gruendung-jahreszahl-2](../?via=tutor#gruendung-jahreszahl-2)
 
 ### Aufgabe gruendung-warum-1
@@ -150,10 +150,10 @@ Seite 11 von 15
 
 ### Aufgabe gruendung-fall-1
 
-- Aufgabe: Ein Freiburger Kaufmann stirbt um 1125. Was geschieht nach der Gründungsurkunde mit seinem Besitz?
+- Aufgabe: Einige Jahre nach der Gründung stirbt ein Freiburger Kaufmann. Was geschieht nach der Gründungsurkunde mit seinem Besitz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Seine Frau und seine Kinder erben ihn. – Das Erbrecht für die Familie gehörte zu den Zusicherungen von 1120.
+  - ✓ Seine Frau und seine Kinder erben ihn. – Das Erbrecht für die Familie gehörte zu den Zusicherungen der Gründungsurkunde.
   - ✗ Der Stadtherr zieht ihn vollständig ein. – Genau das schloss die Urkunde aus, um Kaufleute anzulocken.
   - ✗ Die Kirche erhält ihn für ihr Gebet. – Davon steht nichts in den Zusicherungen.
   - ✗ Der Vogt verteilt ihn an die Armen. – Der Vogt war Richter, kein Verwalter von Erbschaften.

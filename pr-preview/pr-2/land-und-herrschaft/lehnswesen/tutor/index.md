@@ -127,7 +127,7 @@ Seite 4 von 15
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Es geht an den König, auch wenn ein anderer Herr es vergab. – Das Lehen fiel an den Herrn, der es vergeben hatte, nicht automatisch an den König.
-  - ✗ Sein ältester Sohn erbt es, ohne den Herrn zu fragen. – Ein Recht auf das Erbe setzte sich erst im 12. Jahrhundert durch. Um 1000 entschied der Herr.
+  - ✗ Sein ältester Sohn erbt es, ohne den Herrn zu fragen. – Ein Recht auf das Erbe setzte sich erst viel später durch. Um 1000 entschied der Herr.
   - ✓ Es fällt an den Herrn zurück, weil der Vertrag mit dem Tod endet. – Das Lehnsverhältnis war persönlich. Mit dem Tod eines der beiden endete es.
   - ✗ Es wird Eigentum der Familie, weil sie es lange genutzt hat. – Lange Nutzung machte ein Lehen nicht zum Eigentum. Es gehörte dem Herrn.
 - Lösung: Es fällt an den Herrn zurück, weil der Vertrag mit dem Tod endet.
@@ -154,6 +154,6 @@ Seite 4 von 15
 - Lösung: 12
 - Erklärung: Die Erblichkeit der Lehen setzte sich im 12. Jahrhundert durch.
 - Typische Fehler und was die App sagt:
-  - 11: Im 11. Jahrhundert fielen Lehen noch an den Herrn zurück.
-  - 13: Knapp daneben: Es war ein Jahrhundert früher.
+  - 11: Da fielen Lehen noch an den Herrn zurück.
+  - 13: Knapp daneben – schau dir die Jahreszahl noch einmal genau an.
 - Link: [../?via=tutor#lehnswesen-jahreszahl-1](../?via=tutor#lehnswesen-jahreszahl-1)

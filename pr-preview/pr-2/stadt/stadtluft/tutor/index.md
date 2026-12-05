@@ -147,10 +147,10 @@ Seite 12 von 15
 
 ### Aufgabe stadtluft-jahreszahl-1
 
-- Aufgabe: In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? Das Gesetz wird mit 1231/32 angegeben – tippe das erste Jahr ein.
+- Aufgabe: In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? Werden zwei Jahre genannt, tippe das erste ein.
 - Antwortformat: eine Zahl eintippen
 - Lösung: 1231
 - Erklärung: Das Gesetz zugunsten der Fürsten stammt von 1231/32.
 - Typische Fehler und was die App sagt:
-  - 1232: Fast: Gefragt ist das erste der beiden Jahre, 1231.
+  - 1232: Fast – werden zwei Jahre genannt, zählt das erste.
 - Link: [../?via=tutor#stadtluft-jahreszahl-1](../?via=tutor#stadtluft-jahreszahl-1)

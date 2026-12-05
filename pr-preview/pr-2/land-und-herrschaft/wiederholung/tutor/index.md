@@ -104,7 +104,7 @@ Seite 1 von 15
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Eine Epochengrenze ist tiefgreifend. – Tiefgreifend heißt, dass sich das Leben vieler Menschen stark ändert. Das Beispiel China sagt dazu nichts.
   - ✗ Eine Epochengrenze ist fließend. – Fließend heißt, dass ein Übergang lange dauert. Hier geht es aber um einen anderen Teil der Welt.
-  - ✓ Eine Epochengrenze ist kulturraumgebunden. – Für China war der Buchdruck um 1450 nichts Neues. Die Grenze um 1500 gilt nur für Europa.
+  - ✓ Eine Epochengrenze ist kulturraumgebunden. – Für China war der Buchdruck nichts Neues. Die Grenze um 1500 gilt nur für Europa.
   - ✗ Eine Epochengrenze ist rückblickend konstruiert. – Das heißt, dass erst Spätere die Grenze ziehen. China ist dafür kein Beispiel.
 - Lösung: Eine Epochengrenze ist kulturraumgebunden.
 - Erklärung: Die Grenze um 1500 gilt nur für den europäischen Kulturraum.

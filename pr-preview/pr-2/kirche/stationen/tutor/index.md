@@ -113,19 +113,19 @@ Seite 9 von 15
 - Aufgabe: Bring die Ereignisse in die richtige zeitliche Reihenfolge, das früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Heinrich IV. und viele Bischöfe sagen sich in Worms von Gregor los., 2. Gregor VII. setzt Heinrich ab und belegt ihn mit dem Kirchenbann., 3. Die Fürsten drohen in Tribur mit der Wahl eines neuen Königs., 4. Heinrich IV. erreicht in Canossa die Lösung vom Bann., 5. Fürsten wählen Rudolf von Rheinfelden zum Gegenkönig.
-- Erklärung: Lossagung in Worms und Bann folgten 1076 kurz aufeinander, dann die Drohung der Fürsten; 1077 kamen Canossa und kurz danach der Gegenkönig.
+- Erklärung: Erst die Lossagung in Worms, dann der Bann, dann die Drohung der Fürsten; danach Canossa und kurz darauf der Gegenkönig.
 - Link: [../?via=tutor#stationen-ordnen-1](../?via=tutor#stationen-ordnen-1)
 
 ### Aufgabe stationen-jahreszahl-1
 
 - Aufgabe: „{e.frage} Tippe die Jahreszahl ein.“
 - Antwortformat: eine Zahl eintippen
-- Tipp der App: „Der Streit begann 1075 und endete 1122. Überlege, was davor und danach geschah.“
+- Tipp der App: „Überlege, welches Ereignis davor und welches danach geschah.“
 - Lösungsweg:
   - {e.loesung}
 - Typische Fehler und was die App sagt:
-  - F1: „Knapp daneben: Das Ereignis war ein Jahr später.“
-  - F2: „Knapp daneben: Das Ereignis war ein Jahr früher.“
+  - F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+  - F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
 - Link zu Nummer n: `../?stationen-jahreszahl-1=n&via=tutor#stationen-jahreszahl-1`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 

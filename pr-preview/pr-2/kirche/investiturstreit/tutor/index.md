@@ -154,6 +154,6 @@ Seite 8 von 15
 - Lösung: 1075
 - Erklärung: Der Dictatus Papae stammt von 1075.
 - Typische Fehler und was die App sagt:
-  - 1076: 1076 kamen Absetzung und Kirchenbann, ein Jahr später.
-  - 1077: 1077 ist Canossa, zwei Jahre später.
+  - 1076: Knapp daneben – das Jahr gehört zu einem späteren Ereignis.
+  - 1077: Das Jahr gehört zu einem späteren Ereignis des Streits.
 - Link: [../?via=tutor#investiturstreit-jahreszahl-1](../?via=tutor#investiturstreit-jahreszahl-1)

@@ -74,8 +74,8 @@ Seite 15 von 15
 - Lösungsweg:
   - {e.loesung}
 - Typische Fehler und was die App sagt:
-  - F1: „Knapp daneben: Es war eins später.“
-  - F2: „Knapp daneben: Es war eins früher.“
+  - F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+  - F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
 - Link zu Nummer n: `../?training-kapitel-1=n&via=tutor#training-kapitel-1`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -94,12 +94,12 @@ Nr. | e.frage | e.loesung | Lösung | F1 | F2
 
 - Aufgabe: „{e.frage} Tippe die Jahreszahl ein.“
 - Antwortformat: eine Zahl eintippen
-- Tipp der App: „Kapitel 2: Klöster und Investiturstreit von 1075 bis 1122.“
+- Tipp der App: „Kapitel 2: Klöster und Investiturstreit.“
 - Lösungsweg:
   - {e.loesung}
 - Typische Fehler und was die App sagt:
-  - F1: „Knapp daneben: Es war eins später.“
-  - F2: „Knapp daneben: Es war eins früher.“
+  - F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+  - F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
 - Link zu Nummer n: `../?training-kapitel-2=n&via=tutor#training-kapitel-2`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -130,15 +130,15 @@ Nr. | e.frage | e.loesung | Lösung | F1 | F2
 - Lösungsweg:
   - {e.loesung}
 - Typische Fehler und was die App sagt:
-  - F1: „Knapp daneben: Es war eins später.“
-  - F2: „Knapp daneben: Es war eins früher.“
+  - F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+  - F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
 - Link zu Nummer n: `../?training-kapitel-3=n&via=tutor#training-kapitel-3`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
 Nr. | e.frage | e.loesung | Lösung | F1 | F2
 1 | In welchem Jahr bestätigte Kaiser Barbarossa Markt und Münze in München? | München ist seit 1158 bezeugt. | 1158 | 1157 | 1159
-2 | In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? (1231/32 – erstes Jahr) | Das Gesetz zugunsten der Fürsten stammt von 1231/32. | 1231 | 1230 | 1232
+2 | In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? (Werden zwei Jahre genannt, zählt das erste.) | Das Gesetz zugunsten der Fürsten stammt von 1231/32. | 1231 | 1230 | 1232
 3 | In welchem Jahr gründete Konrad von Zähringen den Markt in Freiburg im Breisgau? | Freiburg im Breisgau wurde 1120 gegründet. | 1120 | 1119 | 1121
 ```
 
@@ -150,8 +150,8 @@ Nr. | e.frage | e.loesung | Lösung | F1 | F2
 - Lösungsweg:
   - {e.loesung}
 - Typische Fehler und was die App sagt:
-  - F1: „Knapp daneben: Es war eins später.“
-  - F2: „Knapp daneben: Es war eins früher.“
+  - F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+  - F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
 - Link zu Nummer n: `../?training-alle-1=n&via=tutor#training-alle-1`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -168,7 +168,7 @@ Nr. | e.frage | e.loesung | Lösung | F1 | F2
 9 | In welchem Jahr gründete Konrad von Zähringen den Markt in Freiburg im Breisgau? | Freiburg im Breisgau wurde 1120 gegründet. | 1120 | 1119 | 1121
 10 | In welchem Jahr setzte Gregor VII. Heinrich IV. ab und belegte ihn mit dem Kirchenbann? | Absetzung und Kirchenbann waren im Februar 1076. | 1076 | 1075 | 1077
 11 | In welchem Jahr begann die Reformation? | Die Reformation begann 1517. | 1517 | 1516 | 1518
-12 | In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? (1231/32 – erstes Jahr) | Das Gesetz zugunsten der Fürsten stammt von 1231/32. | 1231 | 1230 | 1232
+12 | In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? (Werden zwei Jahre genannt, zählt das erste.) | Das Gesetz zugunsten der Fürsten stammt von 1231/32. | 1231 | 1230 | 1232
 13 | In welchem Jahr landete Kolumbus in Amerika? | Kolumbus landete 1492 in Amerika. | 1492 | 1491 | 1493
 14 | Um welches Jahr schrieb Benedikt von Nursia seine Regel? (runde Zahl) | Benedikt schrieb seine Regel um 540. | 540 | 539 | 541
 15 | In welchem Jahr hielt Gregor VII. im Dictatus Papae die Rechte des Papstes fest? | Der Dictatus Papae stammt von 1075. | 1075 | 1074 | 1076

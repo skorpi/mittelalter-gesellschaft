@@ -178,8 +178,8 @@ Seite 2 von 15
 - Lösung: 1020
 - Erklärung: Adalbero von Laon beschrieb die drei Stände um 1020.
 - Typische Fehler und was die App sagt:
-  - 1025: Fast: Gefragt ist die runde Zahl aus dem Text, um 1020.
-  - 1075: 1075 ist der Dictatus Papae, viel später.
+  - 1025: Fast – gefragt ist die runde Zahl aus dem Text.
+  - 1075: Das ist viel später.
 - Link: [../?via=tutor#staende-jahreszahl-1](../?via=tutor#staende-jahreszahl-1)
 
 ### Aufgabe staende-wiederholen-1
@@ -190,8 +190,8 @@ Seite 2 von 15
 - Lösungsweg:
   - {e.loesung}
 - Typische Fehler und was die App sagt:
-  - F1: „Knapp daneben: Es war eins später.“
-  - F2: „Knapp daneben: Es war eins früher.“
+  - F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+  - F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
 - Link zu Nummer n: `../?staende-wiederholen-1=n&via=tutor#staende-wiederholen-1`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 

@@ -155,8 +155,8 @@ Seite 13 von 15
 - Lösungsweg:
   - {e.loesung}
 - Typische Fehler und was die App sagt:
-  - F1: „Knapp daneben: Es war eins später.“
-  - F2: „Knapp daneben: Es war eins früher.“
+  - F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+  - F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
 - Link zu Nummer n: `../?schichtung-wiederholen-1=n&via=tutor#schichtung-wiederholen-1`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -183,7 +183,7 @@ Nr. | e.frage | e.loesung | Lösung | F1 | F2
 19 | In welchem Jahr hielt Gregor VII. im Dictatus Papae die Rechte des Papstes fest? | Der Dictatus Papae stammt von 1075. | 1075 | 1074 | 1076
 20 | In welchem Jahr wurde die Abtei Cluny gegründet? | Die Abtei Cluny wurde 910 gegründet. | 910 | 909 | 911
 21 | In welchem Jahr wählten Fürsten Rudolf von Rheinfelden zum Gegenkönig? | Rudolf von Rheinfelden wurde im März 1077 Gegenkönig. | 1077 | 1076 | 1078
-22 | In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? (1231/32 – erstes Jahr) | Das Gesetz zugunsten der Fürsten stammt von 1231/32. | 1231 | 1230 | 1232
+22 | In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? (Werden zwei Jahre genannt, zählt das erste.) | Das Gesetz zugunsten der Fürsten stammt von 1231/32. | 1231 | 1230 | 1232
 23 | In welchem Jahr landete Kolumbus in Amerika? | Kolumbus landete 1492 in Amerika. | 1492 | 1491 | 1493
 24 | In welchem Jahrhundert setzten die Vasallen die Erblichkeit der Lehen durch? (Zahl des Jahrhunderts) | Die Erblichkeit der Lehen setzte sich im 12. Jahrhundert durch. | 12 | 11 | 13
 25 | In welchem Jahr ließ Heinrich IV. einen Gegenpapst wählen? | Der Gegenpapst Clemens III. wurde 1080 gewählt. | 1080 | 1079 | 1081

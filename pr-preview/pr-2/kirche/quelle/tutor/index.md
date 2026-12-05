@@ -173,10 +173,10 @@ Seite 10 von 15
 - Aufgabe: Schritt 3: In welche Situation gehört die Quelle?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ in den Streit um die Wahl Rudolfs zum Gegenkönig – Die Wahl Rudolfs fand erst 1077 statt.
-  - ✓ in die Kirchenreform und den Beginn des Streits – 1075 forderten die Reformer die Freiheit der Kirche, und der Streit begann.
-  - ✗ in die Einigung zwischen Kaiser und Papst – Die Einigung kam erst 1122.
-  - ✗ in die Gründung der Abtei Cluny durch einen Herzog – Cluny wurde schon 910 gegründet, lange vor dem Text.
+  - ✗ in den Streit um die Wahl Rudolfs zum Gegenkönig – Die Wahl Rudolfs kam erst nach Canossa.
+  - ✓ in die Kirchenreform und den Beginn des Streits – Als die Reformer die Freiheit der Kirche forderten, begann der Streit.
+  - ✗ in die Einigung zwischen Kaiser und Papst – Die Einigung kam erst am Ende des Streits.
+  - ✗ in die Gründung der Abtei Cluny durch einen Herzog – Cluny war schon lange vor dem Text gegründet.
 - Lösung: in die Kirchenreform und den Beginn des Streits
 - Erklärung: Der Dictatus Papae gehört an den Anfang des Investiturstreits.
 - Link: [../?via=tutor#quelle-kontext-1](../?via=tutor#quelle-kontext-1)
@@ -201,6 +201,6 @@ Seite 10 von 15
 - Lösung: 1302
 - Erklärung: Die Bulle „Unam Sanctam“ stammt von 1302.
 - Typische Fehler und was die App sagt:
-  - 1122: 1122 ist das Wormser Konkordat.
-  - 1075: 1075 ist der Dictatus Papae.
+  - 1122: Das ist ein Jahr aus dem Investiturstreit; die Bulle kam viel später.
+  - 1075: Das ist ein Jahr vom Anfang des Investiturstreits; die Bulle kam viel später.
 - Link: [../?via=tutor#quelle-jahreszahl-1](../?via=tutor#quelle-jahreszahl-1)

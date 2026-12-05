@@ -119,8 +119,8 @@ Seite 7 von 15
 - Lösungsweg:
   - {e.loesung}
 - Typische Fehler und was die App sagt:
-  - F1: „Knapp daneben: Es war eins später.“
-  - F2: „Knapp daneben: Es war eins früher.“
+  - F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+  - F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
 - Link zu Nummer n: `../?kloster-jahreszahl-1=n&via=tutor#kloster-jahreszahl-1`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -137,7 +137,7 @@ Nr. | e.frage | e.loesung | Lösung | F1 | F2
 - Aufgabe: Warum gilt die Formel „ora et labora“ nicht als Zitat der Benediktsregel?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie stammt von Papst Gregor VII. – Gregor VII. lebte rund 500 Jahre nach Benedikt. Von ihm stammt die Formel nicht.
+  - ✗ Sie stammt von Papst Gregor VII. – Gregor VII. lebte Jahrhunderte nach Benedikt. Von ihm stammt die Formel nicht.
   - ✓ Sie fasst die Regel später zusammen. – Die Regel selbst enthält diese Worte nicht; die Formel ist eine spätere Kurzfassung.
   - ✗ Sie ist die Übersetzung eines Liedes. – Die Formel hat mit einem Lied nichts zu tun.
   - ✗ Sie gehört zur Regel von Cluny. – Cluny folgte der Benediktsregel und hatte keine eigene Formel dieser Art.

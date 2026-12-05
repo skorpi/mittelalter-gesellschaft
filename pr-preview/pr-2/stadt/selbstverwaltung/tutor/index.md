@@ -157,8 +157,8 @@ Seite 14 von 15
 - Lösungsweg:
   - {e.loesung}
 - Typische Fehler und was die App sagt:
-  - F1: „Knapp daneben: Es war eins später.“
-  - F2: „Knapp daneben: Es war eins früher.“
+  - F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+  - F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
 - Link zu Nummer n: `../?selbstverwaltung-wiederholen-1=n&via=tutor#selbstverwaltung-wiederholen-1`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
@@ -186,7 +186,7 @@ Nr. | e.frage | e.loesung | Lösung | F1 | F2
 20 | In welchem Jahr ließ Heinrich IV. einen Gegenpapst wählen? | Der Gegenpapst Clemens III. wurde 1080 gewählt. | 1080 | 1079 | 1081
 21 | In welchem Jahr bestätigte Kaiser Barbarossa Markt und Münze in München? | München ist seit 1158 bezeugt. | 1158 | 1157 | 1159
 22 | Um welches Jahr schrieb Benedikt von Nursia seine Regel? (runde Zahl) | Benedikt schrieb seine Regel um 540. | 540 | 539 | 541
-23 | In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? (1231/32 – erstes Jahr) | Das Gesetz zugunsten der Fürsten stammt von 1231/32. | 1231 | 1230 | 1232
+23 | In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? (Werden zwei Jahre genannt, zählt das erste.) | Das Gesetz zugunsten der Fürsten stammt von 1231/32. | 1231 | 1230 | 1232
 24 | In welchem Jahr hielt Gregor VII. im Dictatus Papae die Rechte des Papstes fest? | Der Dictatus Papae stammt von 1075. | 1075 | 1074 | 1076
 25 | In welchem Jahr begann die Reformation? | Die Reformation begann 1517. | 1517 | 1516 | 1518
 ```
