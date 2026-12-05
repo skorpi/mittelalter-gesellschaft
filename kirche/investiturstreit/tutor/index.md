@@ -84,11 +84,13 @@ Zwei Positionen:
 
 - Aufgabe `investiturstreit-gregor-1` (unten)
 
+- Aufgabe `investiturstreit-jahreszahl-1` (unten)
+
 ### Wie es weitergeht
 
 Als Nächstes verfolgst du, wie der Streit von 1075 bis 1122 verlief.
 
-Seite 8 von 14
+Seite 8 von 15
 
 ### Aufgabe investiturstreit-einstieg-1
 
@@ -144,3 +146,14 @@ Seite 8 von 14
 - Lösung: Der Papst darf Kaiser absetzen.; Nur der Papst kann Bischöfe absetzen.
 - Erklärung: Gregor stellte den Papst über Bischöfe und Kaiser.
 - Link: [../?via=tutor#investiturstreit-gregor-1](../?via=tutor#investiturstreit-gregor-1)
+
+### Aufgabe investiturstreit-jahreszahl-1
+
+- Aufgabe: In welchem Jahr hielt Gregor VII. im Dictatus Papae die Rechte des Papstes fest? Tippe die Jahreszahl ein.
+- Antwortformat: eine Zahl eintippen
+- Lösung: 1075
+- Erklärung: Der Dictatus Papae stammt von 1075.
+- Typische Fehler und was die App sagt:
+  - 1076: Knapp daneben – das Jahr gehört zu einem späteren Ereignis.
+  - 1077: Das Jahr gehört zu einem späteren Ereignis des Streits.
+- Link: [../?via=tutor#investiturstreit-jahreszahl-1](../?via=tutor#investiturstreit-jahreszahl-1)

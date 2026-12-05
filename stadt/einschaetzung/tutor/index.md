@@ -59,10 +59,15 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Stadt“
 
 - Selbsteinschätzung des Kapitels
-- „Stadtgründung“ · Aufgaben A1, A2
-- „Stadtluft macht frei“ · Aufgaben A3, A4
+- „Stadtgründung“ · Aufgaben A1, A2, A9, A10
+- „Stadtluft macht frei“ · Aufgaben A3, A4, A11
 - „Soziale Schichtung der Stadt“ · Aufgaben A5, A6
 - „Selbstverwaltung der Stadt“ · Aufgaben A7, A8
+
+### Kapitel „Jahreszahlen“
+
+- Selbsteinschätzung des Kapitels
+- „Jahreszahlen-Training“
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
@@ -74,3 +79,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A6: Aufgabe schichtung-rang-1 der Seite „Soziale Schichtung der Stadt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe selbstverwaltung-begriffe-1 der Seite „Selbstverwaltung der Stadt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A8: Aufgabe selbstverwaltung-aussagen-1 der Seite „Selbstverwaltung der Stadt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A9: Aufgabe gruendung-jahreszahl-1 der Seite „Stadtgründung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A10: Aufgabe gruendung-jahreszahl-2 der Seite „Stadtgründung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A11: Aufgabe stadtluft-jahreszahl-1 der Seite „Stadtluft macht frei“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

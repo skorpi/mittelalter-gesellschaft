@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=grundherrschaft-einstieg-1`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?grundherrschaft-wiederholen-1=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/land-und-herrschaft/grundherrschaft/?via=tutor#grundherrschaft-einstieg-1`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/land-und-herrschaft/grundherrschaft/?grundherrschaft-wiederholen-1=12&via=tutor#grundherrschaft-wiederholen-1`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -90,12 +90,14 @@ oft das beste Stück Vieh. Der Herr schuldete ihnen dafür Schutz.
 
 - Aufgabe `grundherrschaft-fall-1` (unten)
 
+- Aufgabe `grundherrschaft-wiederholen-1` (unten)
+
 ### Wie es weitergeht
 
 Als Nächstes geht es um das Lehnswesen. Auch dort gibt ein Herr Land aus – aber an Freie, die ihm dafür Treue
 und Dienste schulden.
 
-Seite 3 von 14
+Seite 3 von 15
 
 ### Aufgabe grundherrschaft-einstieg-1
 
@@ -151,3 +153,26 @@ Seite 3 von 14
 - Lösung: Der Herr verlangt eine Abgabe, oft das beste Stück Vieh.
 - Erklärung: Die Familie bleibt hörig und darf weitermachen, zahlt aber für den Erbfall eine Abgabe.
 - Link: [../?via=tutor#grundherrschaft-fall-1](../?via=tutor#grundherrschaft-fall-1)
+
+### Aufgabe grundherrschaft-wiederholen-1
+
+- Aufgabe: „{e.frage} Tippe die Jahreszahl ein.“
+- Antwortformat: eine Zahl eintippen
+- Tipp der App: „Überlege, auf welcher Seite das Ereignis vorkam.“
+- Lösungsweg:
+  - {e.loesung}
+- Typische Fehler und was die App sagt:
+  - F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+  - F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+- Link zu Nummer n: `../?grundherrschaft-wiederholen-1=n&via=tutor#grundherrschaft-wiederholen-1`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | e.frage | e.loesung | Lösung | F1 | F2
+1 | In welchem Jahr landete Kolumbus in Amerika? | Kolumbus landete 1492 in Amerika. | 1492 | 1491 | 1493
+2 | In welchem Jahr wurde Otto I. zum Kaiser gekrönt? | Otto I. wurde 962 in Rom zum Kaiser gekrönt. | 962 | 961 | 963
+3 | Um welches Jahr kam in Europa der Buchdruck mit beweglichen Lettern auf? (runde Zahl) | Gutenberg druckte um 1450 mit beweglichen Lettern. | 1450 | 1449 | 1451
+4 | In welchem Jahr wurde Karl der Große zum Kaiser gekrönt? | Karl der Große wurde im Jahr 800 vom Papst zum Kaiser gekrönt. | 800 | 799 | 801
+5 | In welchem Jahr begann die Reformation? | Die Reformation begann 1517. | 1517 | 1516 | 1518
+6 | Um welches Jahr beschrieb Adalbero von Laon die drei Stände? (runde Zahl) | Adalbero von Laon beschrieb die drei Stände um 1020. | 1020 | 1019 | 1021
+```

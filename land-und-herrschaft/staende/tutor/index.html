@@ -29,11 +29,11 @@
 </ul>
 <h2>Wo das Kind gerade ist</h2>
 <ul>
-<li>Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. <code>?uebung=staende-einstieg-1</code>. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt <code>uebung=</code> die Aufgabe und <code>abschnitt=</code> ihren Abschnitt.</li>
+<li>Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. <code>?staende-wiederholen-1=12</code>. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt <code>uebung=</code> die Aufgabe und <code>abschnitt=</code> ihren Abschnitt.</li>
 <li>Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.</li>
 <li>Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.</li>
 <li>„Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.</li>
-<li>Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne <code>tutor/</code> und ohne <code>?…</code>, mit der Nummer und <code>via=tutor</code>, z. B. <code>…/land-und-herrschaft/staende/?via=tutor#staende-einstieg-1</code>. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. <code>https://</code>). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“</li>
+<li>Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne <code>tutor/</code> und ohne <code>?…</code>, mit der Nummer und <code>via=tutor</code>, z. B. <code>…/land-und-herrschaft/staende/?staende-wiederholen-1=12&amp;via=tutor#staende-wiederholen-1</code>. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. <code>https://</code>). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“</li>
 </ul>
 <h2>Besondere Anforderungen</h2>
 <p>Nennt die Adresse dieser Seite <code>bedarf=</code>, gilt jeder Abschnitt, den sie nennt, mehrere durch Komma getrennt. Er geht dem oben Gesagten vor; widersprechen sich zwei, gilt der strengere. Ohne <code>bedarf=</code> gilt keiner.</p>
@@ -54,7 +54,7 @@ brauchst dafür nur, was du über Kirche und Adel schon weißt.</p>
 <li>Aufgabe <code>staende-einstieg-1</code> (unten)</li>
 </ul>
 <h3>Drei Stände, drei Aufgaben</h3>
-<p>Um 1025 beschrieb Bischof <strong>Adalbero von Laon</strong> in einem Gedicht an den französischen König die Gesellschaft
+<p>Um 1020 beschrieb Bischof <strong>Adalbero von Laon</strong> in einem Gedicht an den französischen König die Gesellschaft
 als ein Haus Gottes mit drei Teilen: Die einen beten, die anderen kämpfen, die dritten arbeiten.</p>
 <ul>
 <li><p><strong>oratores</strong>: Die Betenden: die Geistlichen, der erste Stand.</p>
@@ -93,19 +93,23 @@ wachsenden Städten sah das Schema keinen Platz vor.</p>
 </li>
 <li><p>Aufgabe <code>staende-stadt-1</code> (unten)</p>
 </li>
+<li><p>Aufgabe <code>staende-jahreszahl-1</code> (unten)</p>
+</li>
+<li><p>Aufgabe <code>staende-wiederholen-1</code> (unten)</p>
+</li>
 </ul>
 <h3>Wie es weitergeht</h3>
 <p>Als Nächstes geht es um die, die arbeiten – und um die Frage, wem ihr Land gehörte.</p>
-<p>Seite 2 von 14</p>
+<p>Seite 2 von 15</p>
 <h3>Aufgabe staende-einstieg-1</h3>
 <ul>
 <li>Aufgabe: Welche Aufgabe hatten die Geistlichen nach mittelalterlicher Vorstellung für alle anderen?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
 <li>✗ das Land der Bauern verwalten und verteilen – Land verwalteten die Herren des Landes; das bestimmte nicht den Stand der Geistlichen.</li>
-<li>✓ für alle beten und so ihr Seelenheil sichern – Das Gebet galt als Dienst an der ganzen Gesellschaft. Darum standen die Geistlichen an der Spitze.</li>
-<li>✗ Recht sprechen und die Gesetze aufschreiben – Geistliche konnten oft schreiben, ihr Stand war aber durch das Beten bestimmt.</li>
-<li>✗ das Land gegen Feinde von außen verteidigen – Das Verteidigen war die Aufgabe von Adel und Rittern, nicht der Geistlichen.</li>
+<li>✓ für alle beten und so ihr Seelenheil sichern – Das Gebet galt als Dienst an der ganzen Gesellschaft.</li>
+<li>✗ Recht sprechen und die Gesetze aufschreiben – Ihr Stand war durch das Beten bestimmt.</li>
+<li>✗ das Land gegen Feinde von außen verteidigen – Das war die Aufgabe von Adel und Rittern.</li>
 </ul>
 </li>
 <li>Lösung: für alle beten und so ihr Seelenheil sichern</li>
@@ -133,9 +137,9 @@ wachsenden Städten sah das Schema keinen Platz vor.</p>
 <li>Aufgabe: Mit welchem Argument rechtfertigte die Ständelehre, dass die Bauern ganz unten standen?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✗ Die Bauern hatten selbst in einer Wahl zugestimmt. – Eine Wahl gab es nicht. Der Stand galt als von Gott gegeben, nicht als vereinbart.</li>
+<li>✗ Die Bauern hatten selbst in einer Wahl zugestimmt. – Eine Wahl gab es nicht; der Stand galt als von Gott gegeben.</li>
 <li>✗ Die Bauern besaßen am wenigsten Bildung und Geld. – Viele Bauern waren arm, doch die Lehre begründete ihren Platz nicht mit Geld.</li>
-<li>✗ Die Bauern hatten in der Antike Kriege verloren. – Dieses Argument kommt in der Ständelehre nicht vor. Sie blickt nicht auf Kriege, sondern auf Aufgaben.</li>
+<li>✗ Die Bauern hatten in der Antike Kriege verloren. – Dieses Argument kommt in der Ständelehre nicht vor.</li>
 <li>✓ Gott hatte jedem Stand Platz und Aufgabe gegeben. – Wer am Platz der Bauern zweifelte, zweifelte so an Gottes Ordnung.</li>
 </ul>
 </li>
@@ -150,8 +154,8 @@ wachsenden Städten sah das Schema keinen Platz vor.</p>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
 <li>✓ Er verletzt die Ordnung Gottes, denn die Geburt bestimmt den Stand. – Die Lehre sah keinen Wechsel des Standes vor.</li>
 <li>✗ Er darf wechseln, wenn sein Grundherr dem Wechsel zustimmt. – Die Ständelehre kennt keinen erlaubten Wechsel, auch nicht mit Zustimmung.</li>
-<li>✗ Er darf wechseln, sobald er Pferd und Rüstung bezahlen kann. – Geld spielt in der Ständelehre keine Rolle. Sie fragt nach Geburt und Aufgabe.</li>
-<li>✗ Er darf wechseln, weil alle drei Stände gleich viel wert sind. – Die Stände dienten einander, waren aber nicht gleich. Die Lehre kannte eine feste Rangfolge.</li>
+<li>✗ Er darf wechseln, sobald er Pferd und Rüstung bezahlen kann. – Geld spielt in der Ständelehre keine Rolle.</li>
+<li>✗ Er darf wechseln, weil alle drei Stände gleich viel wert sind. – Die Stände dienten einander, waren aber nicht gleich.</li>
 </ul>
 </li>
 <li>Lösung: Er verletzt die Ordnung Gottes, denn die Geburt bestimmt den Stand.</li>
@@ -163,16 +167,53 @@ wachsenden Städten sah das Schema keinen Platz vor.</p>
 <li>Aufgabe: Ein Kölner Kaufmann um 1200 fragt, wo er in der Ständelehre steht. Was ist die beste Antwort?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✗ bei den Betenden, weil er der Kirche spendet – Spenden machte niemanden zum Geistlichen. Zu den Betenden gehörten nur Geistliche.</li>
-<li>✗ bei den Kämpfenden, weil er Waffen besitzt – Waffen allein machten niemanden zum Adligen oder Ritter.</li>
+<li>✗ bei den Betenden, weil er der Kirche spendet – Zu den Betenden gehörten nur Geistliche.</li>
+<li>✗ bei den Kämpfenden, weil er Waffen besitzt – Waffen machten niemanden zum Ritter.</li>
 <li>✓ nirgends, weil das Schema Kaufleute nicht kennt – Das Schema entstand in einer Welt der Dörfer.</li>
-<li>✗ bei den Arbeitenden, weil er für Geld arbeitet – Die Arbeitenden waren in der Lehre die Bauern. Handel kam dort nicht vor.</li>
+<li>✗ bei den Arbeitenden, weil er für Geld arbeitet – Die Arbeitenden waren in der Lehre die Bauern.</li>
 </ul>
 </li>
 <li>Lösung: nirgends, weil das Schema Kaufleute nicht kennt</li>
 <li>Erklärung: Die Stadtbürger waren in der Ständelehre ein Fremdkörper.</li>
 <li>Link: <a href="../?via=tutor#staende-stadt-1">../?via=tutor#staende-stadt-1</a></li>
 </ul>
+<h3>Aufgabe staende-jahreszahl-1</h3>
+<ul>
+<li>Aufgabe: Um welches Jahr beschrieb Adalbero von Laon die drei Stände? Tippe die runde Zahl ein.</li>
+<li>Antwortformat: eine Zahl eintippen</li>
+<li>Lösung: 1020</li>
+<li>Erklärung: Adalbero von Laon beschrieb die drei Stände um 1020.</li>
+<li>Typische Fehler und was die App sagt:<ul>
+<li>1025: Fast – gefragt ist die runde Zahl aus dem Text.</li>
+<li>1075: Das ist viel später.</li>
+</ul>
+</li>
+<li>Link: <a href="../?via=tutor#staende-jahreszahl-1">../?via=tutor#staende-jahreszahl-1</a></li>
+</ul>
+<h3>Aufgabe staende-wiederholen-1</h3>
+<ul>
+<li>Aufgabe: „{e.frage} Tippe die Jahreszahl ein.“</li>
+<li>Antwortformat: eine Zahl eintippen</li>
+<li>Tipp der App: „Die Jahre stehen auf der Seite „Das brauchst du hier“.“</li>
+<li>Lösungsweg:<ul>
+<li>{e.loesung}</li>
+</ul>
+</li>
+<li>Typische Fehler und was die App sagt:<ul>
+<li>F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“</li>
+<li>F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“</li>
+</ul>
+</li>
+<li>Link zu Nummer n: <code>../?staende-wiederholen-1=n&amp;via=tutor#staende-wiederholen-1</code></li>
+<li>Aufgaben nach Nummer: die Werte für <code>{…}</code>, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.</li>
+</ul>
+<pre><code>Nr. | e.frage | e.loesung | Lösung | F1 | F2
+1 | In welchem Jahr begann die Reformation? | Die Reformation begann 1517. | 1517 | 1516 | 1518
+2 | Um welches Jahr kam in Europa der Buchdruck mit beweglichen Lettern auf? (runde Zahl) | Gutenberg druckte um 1450 mit beweglichen Lettern. | 1450 | 1449 | 1451
+3 | In welchem Jahr landete Kolumbus in Amerika? | Kolumbus landete 1492 in Amerika. | 1492 | 1491 | 1493
+4 | In welchem Jahr wurde Karl der Große zum Kaiser gekrönt? | Karl der Große wurde im Jahr 800 vom Papst zum Kaiser gekrönt. | 800 | 799 | 801
+5 | In welchem Jahr wurde Otto I. zum Kaiser gekrönt? | Otto I. wurde 962 in Rom zum Kaiser gekrönt. | 962 | 961 | 963
+</code></pre>
 </main>
 </body>
 </html>

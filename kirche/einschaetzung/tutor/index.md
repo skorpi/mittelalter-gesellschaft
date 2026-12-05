@@ -53,7 +53,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Kirche und Weltdeutung“ · Aufgaben A1, A2
 - „Klöster und Orden“ · Aufgaben A3, A4
 - „Investiturstreit – worum es ging“ · Aufgaben A5, A6
-- „Investiturstreit – die Stationen“ · Aufgaben A7, A8
+- „Investiturstreit – die Stationen“ · Aufgaben A7, A8, A11, A12
 - „Investiturstreit – eine Quelle in vier Schritten“ · Aufgaben A9, A10
 
 ### Kapitel „Stadt“
@@ -64,15 +64,22 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Soziale Schichtung der Stadt“
 - „Selbstverwaltung der Stadt“
 
+### Kapitel „Jahreszahlen“
+
+- Selbsteinschätzung des Kapitels
+- „Jahreszahlen-Training“
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe weltdeutung-begriffe-1 der Seite „Kirche und Weltdeutung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A2: Aufgabe weltdeutung-fall-1 der Seite „Kirche und Weltdeutung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe kloster-orden-1 der Seite „Klöster und Orden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe kloster-jahre-1 der Seite „Klöster und Orden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe kloster-jahreszahl-1 der Seite „Klöster und Orden“
 - A5: Aufgabe investiturstreit-begriffe-1 der Seite „Investiturstreit – worum es ging“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe investiturstreit-warum-1 der Seite „Investiturstreit – worum es ging“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe stationen-neu-1 der Seite „Investiturstreit – die Stationen“
 - A8: Aufgabe stationen-neu-1 der Seite „Investiturstreit – die Stationen“
 - A9: Aufgabe quelle-schritte-1 der Seite „Investiturstreit – eine Quelle in vier Schritten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A10: Aufgabe quelle-leitfragen-1 der Seite „Investiturstreit – eine Quelle in vier Schritten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A11: Aufgabe stationen-jahreszahl-1 der Seite „Investiturstreit – die Stationen“
+- A12: Aufgabe stationen-jahreszahl-1 der Seite „Investiturstreit – die Stationen“

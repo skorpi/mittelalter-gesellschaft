@@ -78,6 +78,10 @@ Eigene Übersetzung (Lizenz CC BY 4.0):
 - 4 | Dass es ihm erlaubt ist, Kaiser abzusetzen.
 - 5 | Dass er Untertanen von der Treue gegenüber Ungerechten lösen kann.
 
+Ausblick: Der Anspruch blieb. 1302 erklärte Papst Bonifaz VIII. in der Bulle **„Unam Sanctam“**, beide
+Schwerter – die geistliche und die weltliche Gewalt – lägen in der Hand der Kirche und die weltliche Macht
+müsse sich der geistlichen unterordnen.
+
 ### Das solltest du dir merken
 
 **Merke: Merke**
@@ -100,12 +104,14 @@ Eigene Übersetzung (Lizenz CC BY 4.0):
 
 - Aufgabe `quelle-urteil-1` (unten)
 
+- Aufgabe `quelle-jahreszahl-1` (unten)
+
 ### Rückblick und Ausblick
 
 Damit hast du Kapitel 2 geschafft: Du kannst die Rolle der Kirche, die Klöster und den Investiturstreit
 erklären und eine Quelle in vier Schritten erschließen. Im letzten Kapitel geht es um die Stadt.
 
-Seite 10 von 14
+Seite 10 von 15
 
 ### Aufgabe quelle-einstieg-1
 
@@ -141,7 +147,7 @@ Seite 10 von 14
 - Aufgabe: Schritt 1: Aus wessen Sicht ist der Dictatus Papae geschrieben?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ aus der Sicht des Reformpapsttums – Die Sätze stehen im Register Gregors VII. und vertreten die Ansprüche des Papstes.
+  - ✓ aus der Sicht des Reformpapsttums – Die Sätze stehen im Register Gregors VII. und vertreten den Papst.
   - ✗ aus der Sicht der deutschen Fürsten – Die Fürsten kommen im Text nicht vor; sie verfolgten eigene Ziele.
   - ✗ aus der Sicht des Königs Heinrich IV. – Heinrich war der Gegner dieser Ansprüche.
   - ✗ aus der Sicht eines königstreuen Bischofs – Königstreue Bischöfe standen auf Heinrichs Seite und lehnten diese Ansprüche ab.
@@ -167,10 +173,10 @@ Seite 10 von 14
 - Aufgabe: Schritt 3: In welche Situation gehört die Quelle?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ in den Streit um die Wahl Rudolfs zum Gegenkönig – Die Wahl Rudolfs fand erst 1077 statt.
-  - ✓ in die Kirchenreform und den Beginn des Streits – 1075 forderten die Reformer die Freiheit der Kirche, und der Streit begann.
-  - ✗ in die Einigung zwischen Kaiser und Papst – Die Einigung kam erst 1122.
-  - ✗ in die Gründung der Abtei Cluny durch einen Herzog – Cluny wurde schon 910 gegründet, lange vor dem Text.
+  - ✗ in den Streit um die Wahl Rudolfs zum Gegenkönig – Die Wahl Rudolfs kam erst nach Canossa.
+  - ✓ in die Kirchenreform und den Beginn des Streits – Als die Reformer die Freiheit der Kirche forderten, begann der Streit.
+  - ✗ in die Einigung zwischen Kaiser und Papst – Die Einigung kam erst am Ende des Streits.
+  - ✗ in die Gründung der Abtei Cluny durch einen Herzog – Cluny war schon lange vor dem Text gegründet.
 - Lösung: in die Kirchenreform und den Beginn des Streits
 - Erklärung: Der Dictatus Papae gehört an den Anfang des Investiturstreits.
 - Link: [../?via=tutor#quelle-kontext-1](../?via=tutor#quelle-kontext-1)
@@ -187,3 +193,14 @@ Seite 10 von 14
 - Lösung: welche Rechte der Papst für sich beanspruchte
 - Erklärung: Ein Sachurteil trennt den Anspruch einer Quelle von der Wirklichkeit.
 - Link: [../?via=tutor#quelle-urteil-1](../?via=tutor#quelle-urteil-1)
+
+### Aufgabe quelle-jahreszahl-1
+
+- Aufgabe: In welchem Jahr erließ Papst Bonifaz VIII. die Bulle „Unam Sanctam“? Tippe die Jahreszahl ein.
+- Antwortformat: eine Zahl eintippen
+- Lösung: 1302
+- Erklärung: Die Bulle „Unam Sanctam“ stammt von 1302.
+- Typische Fehler und was die App sagt:
+  - 1122: Das ist ein Jahr aus dem Investiturstreit; die Bulle kam viel später.
+  - 1075: Das ist ein Jahr vom Anfang des Investiturstreits; die Bulle kam viel später.
+- Link: [../?via=tutor#quelle-jahreszahl-1](../?via=tutor#quelle-jahreszahl-1)

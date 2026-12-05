@@ -45,24 +45,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Ständelehre“ · Aufgaben A1, A2
 - „Grundherrschaft“ · Aufgaben A3, A4
 - „Lehnswesen“ · Aufgaben A5, A6
-- „Königsherrschaft ohne Staat“ · Aufgaben A7, A8
+- „Königsherrschaft ohne Staat“ · Aufgaben A7, A8, A9, A10
 
 ### Kapitel „Kirche und Weltdeutung“
 
 - Selbsteinschätzung des Kapitels
-- „Kirche und Weltdeutung“ · Aufgaben A9, A10
-- „Klöster und Orden“ · Aufgaben A11, A12
-- „Investiturstreit – worum es ging“ · Aufgaben A13, A14
-- „Investiturstreit – die Stationen“ · Aufgaben A15, A16
-- „Investiturstreit – eine Quelle in vier Schritten“ · Aufgaben A17, A18
+- „Kirche und Weltdeutung“ · Aufgaben A11, A12
+- „Klöster und Orden“ · Aufgaben A13, A14
+- „Investiturstreit – worum es ging“ · Aufgaben A15, A16
+- „Investiturstreit – die Stationen“ · Aufgaben A17, A18, A21, A22
+- „Investiturstreit – eine Quelle in vier Schritten“ · Aufgaben A19, A20
 
 ### Kapitel „Stadt“
 
 - Selbsteinschätzung des Kapitels
-- „Stadtgründung“ · Aufgaben A19, A20
-- „Stadtluft macht frei“ · Aufgaben A21, A22
-- „Soziale Schichtung der Stadt“ · Aufgaben A23, A24
-- „Selbstverwaltung der Stadt“ · Aufgaben A25, A26
+- „Stadtgründung“ · Aufgaben A23, A24, A31, A32
+- „Stadtluft macht frei“ · Aufgaben A25, A26, A33
+- „Soziale Schichtung der Stadt“ · Aufgaben A27, A28
+- „Selbstverwaltung der Stadt“ · Aufgaben A29, A30
+
+### Kapitel „Jahreszahlen“
+
+- Selbsteinschätzung des Kapitels
+- „Jahreszahlen-Training“ · Aufgaben A34, A35, A36
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
@@ -74,21 +79,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A6: Aufgabe lehnswesen-fall-1 der Seite „Lehnswesen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe koenigsherrschaft-merkmale-1 der Seite „Königsherrschaft ohne Staat“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A8: Aufgabe koenigsherrschaft-erhebung-1 der Seite „Königsherrschaft ohne Staat“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A9: Aufgabe weltdeutung-begriffe-1 der Seite „Kirche und Weltdeutung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A10: Aufgabe weltdeutung-fall-1 der Seite „Kirche und Weltdeutung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A11: Aufgabe kloster-orden-1 der Seite „Klöster und Orden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A12: Aufgabe kloster-jahre-1 der Seite „Klöster und Orden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A13: Aufgabe investiturstreit-begriffe-1 der Seite „Investiturstreit – worum es ging“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A14: Aufgabe investiturstreit-warum-1 der Seite „Investiturstreit – worum es ging“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A15: Aufgabe stationen-neu-1 der Seite „Investiturstreit – die Stationen“
-- A16: Aufgabe stationen-neu-1 der Seite „Investiturstreit – die Stationen“
-- A17: Aufgabe quelle-schritte-1 der Seite „Investiturstreit – eine Quelle in vier Schritten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A18: Aufgabe quelle-leitfragen-1 der Seite „Investiturstreit – eine Quelle in vier Schritten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A19: Aufgabe gruendung-begriffe-1 der Seite „Stadtgründung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A20: Aufgabe gruendung-warum-1 der Seite „Stadtgründung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A21: Aufgabe stadtluft-ablauf-1 der Seite „Stadtluft macht frei“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A22: Aufgabe stadtluft-fall-1 der Seite „Stadtluft macht frei“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A23: Aufgabe schichtung-schaubild-1 der Seite „Soziale Schichtung der Stadt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A24: Aufgabe schichtung-rang-1 der Seite „Soziale Schichtung der Stadt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A25: Aufgabe selbstverwaltung-begriffe-1 der Seite „Selbstverwaltung der Stadt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A26: Aufgabe selbstverwaltung-aussagen-1 der Seite „Selbstverwaltung der Stadt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A9: Aufgabe koenigsherrschaft-wiederholen-1 der Seite „Königsherrschaft ohne Staat“
+- A10: Aufgabe koenigsherrschaft-wiederholen-1 der Seite „Königsherrschaft ohne Staat“
+- A11: Aufgabe weltdeutung-begriffe-1 der Seite „Kirche und Weltdeutung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A12: Aufgabe weltdeutung-fall-1 der Seite „Kirche und Weltdeutung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A13: Aufgabe kloster-orden-1 der Seite „Klöster und Orden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A14: Aufgabe kloster-jahreszahl-1 der Seite „Klöster und Orden“
+- A15: Aufgabe investiturstreit-begriffe-1 der Seite „Investiturstreit – worum es ging“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A16: Aufgabe investiturstreit-warum-1 der Seite „Investiturstreit – worum es ging“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe stationen-neu-1 der Seite „Investiturstreit – die Stationen“
+- A18: Aufgabe stationen-neu-1 der Seite „Investiturstreit – die Stationen“
+- A19: Aufgabe quelle-schritte-1 der Seite „Investiturstreit – eine Quelle in vier Schritten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A20: Aufgabe quelle-leitfragen-1 der Seite „Investiturstreit – eine Quelle in vier Schritten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A21: Aufgabe stationen-jahreszahl-1 der Seite „Investiturstreit – die Stationen“
+- A22: Aufgabe stationen-jahreszahl-1 der Seite „Investiturstreit – die Stationen“
+- A23: Aufgabe gruendung-begriffe-1 der Seite „Stadtgründung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A24: Aufgabe gruendung-warum-1 der Seite „Stadtgründung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A25: Aufgabe stadtluft-ablauf-1 der Seite „Stadtluft macht frei“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A26: Aufgabe stadtluft-fall-1 der Seite „Stadtluft macht frei“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A27: Aufgabe schichtung-schaubild-1 der Seite „Soziale Schichtung der Stadt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A28: Aufgabe schichtung-rang-1 der Seite „Soziale Schichtung der Stadt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A29: Aufgabe selbstverwaltung-begriffe-1 der Seite „Selbstverwaltung der Stadt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A30: Aufgabe selbstverwaltung-aussagen-1 der Seite „Selbstverwaltung der Stadt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A31: Aufgabe gruendung-jahreszahl-1 der Seite „Stadtgründung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A32: Aufgabe gruendung-jahreszahl-2 der Seite „Stadtgründung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A33: Aufgabe stadtluft-jahreszahl-1 der Seite „Stadtluft macht frei“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A34: Aufgabe training-alle-1 der Seite „Jahreszahlen-Training“
+- A35: Aufgabe training-alle-1 der Seite „Jahreszahlen-Training“
+- A36: Aufgabe training-alle-1 der Seite „Jahreszahlen-Training“

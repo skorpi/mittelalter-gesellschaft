@@ -29,11 +29,11 @@
 </ul>
 <h2>Wo das Kind gerade ist</h2>
 <ul>
-<li>Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. <code>?uebung=koenigsherrschaft-einstieg-1</code>. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt <code>uebung=</code> die Aufgabe und <code>abschnitt=</code> ihren Abschnitt.</li>
+<li>Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. <code>?koenigsherrschaft-wiederholen-1=12</code>. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt <code>uebung=</code> die Aufgabe und <code>abschnitt=</code> ihren Abschnitt.</li>
 <li>Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.</li>
 <li>Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.</li>
 <li>„Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.</li>
-<li>Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne <code>tutor/</code> und ohne <code>?…</code>, mit der Nummer und <code>via=tutor</code>, z. B. <code>…/land-und-herrschaft/koenigsherrschaft/?via=tutor#koenigsherrschaft-einstieg-1</code>. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. <code>https://</code>). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“</li>
+<li>Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne <code>tutor/</code> und ohne <code>?…</code>, mit der Nummer und <code>via=tutor</code>, z. B. <code>…/land-und-herrschaft/koenigsherrschaft/?koenigsherrschaft-wiederholen-1=12&amp;via=tutor#koenigsherrschaft-wiederholen-1</code>. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. <code>https://</code>). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“</li>
 </ul>
 <h2>Besondere Anforderungen</h2>
 <p>Nennt die Adresse dieser Seite <code>bedarf=</code>, gilt jeder Abschnitt, den sie nennt, mehrere durch Komma getrennt. Er geht dem oben Gesagten vor; widersprechen sich zwei, gilt der strengere. Ohne <code>bedarf=</code> gilt keiner.</p>
@@ -93,12 +93,14 @@ Herrschaftszeichen. Gekrönt wurde meist in Aachen.</p>
 </li>
 <li><p>Aufgabe <code>koenigsherrschaft-reisen-1</code> (unten)</p>
 </li>
+<li><p>Aufgabe <code>koenigsherrschaft-wiederholen-1</code> (unten)</p>
+</li>
 </ul>
 <h3>Rückblick und Ausblick</h3>
 <p>Damit hast du Kapitel 1 geschafft: Du kannst die Ständelehre, die Grundherrschaft, das Lehnswesen und die
 Königsherrschaft erklären. Im nächsten Kapitel geht es um die Kirche – und um einen Streit darüber, wer
 Bischöfe einsetzen darf.</p>
-<p>Seite 5 von 14</p>
+<p>Seite 5 von 15</p>
 <h3>Aufgabe koenigsherrschaft-einstieg-1</h3>
 <ul>
 <li>Aufgabe: Wo hatte das Heilige Römische Reich im 11. Jahrhundert seine Hauptstadt?</li>
@@ -160,6 +162,32 @@ Bischöfe einsetzen darf.</p>
 <li>Erklärung: Das Reisen diente der persönlichen Herrschaft und der Versorgung des Hofes.</li>
 <li>Link: <a href="../?via=tutor#koenigsherrschaft-reisen-1">../?via=tutor#koenigsherrschaft-reisen-1</a></li>
 </ul>
+<h3>Aufgabe koenigsherrschaft-wiederholen-1</h3>
+<ul>
+<li>Aufgabe: „{e.frage} Tippe die Jahreszahl ein.“</li>
+<li>Antwortformat: eine Zahl eintippen</li>
+<li>Tipp der App: „Überlege, auf welcher Seite das Ereignis vorkam.“</li>
+<li>Lösungsweg:<ul>
+<li>{e.loesung}</li>
+</ul>
+</li>
+<li>Typische Fehler und was die App sagt:<ul>
+<li>F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“</li>
+<li>F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“</li>
+</ul>
+</li>
+<li>Link zu Nummer n: <code>../?koenigsherrschaft-wiederholen-1=n&amp;via=tutor#koenigsherrschaft-wiederholen-1</code></li>
+<li>Aufgaben nach Nummer: die Werte für <code>{…}</code>, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.</li>
+</ul>
+<pre><code>Nr. | e.frage | e.loesung | Lösung | F1 | F2
+1 | In welchem Jahrhundert setzten die Vasallen die Erblichkeit der Lehen durch? (Zahl des Jahrhunderts) | Die Erblichkeit der Lehen setzte sich im 12. Jahrhundert durch. | 12 | 11 | 13
+2 | In welchem Jahr begann die Reformation? | Die Reformation begann 1517. | 1517 | 1516 | 1518
+3 | In welchem Jahr wurde Otto I. zum Kaiser gekrönt? | Otto I. wurde 962 in Rom zum Kaiser gekrönt. | 962 | 961 | 963
+4 | Um welches Jahr kam in Europa der Buchdruck mit beweglichen Lettern auf? (runde Zahl) | Gutenberg druckte um 1450 mit beweglichen Lettern. | 1450 | 1449 | 1451
+5 | In welchem Jahr landete Kolumbus in Amerika? | Kolumbus landete 1492 in Amerika. | 1492 | 1491 | 1493
+6 | Um welches Jahr beschrieb Adalbero von Laon die drei Stände? (runde Zahl) | Adalbero von Laon beschrieb die drei Stände um 1020. | 1020 | 1019 | 1021
+7 | In welchem Jahr wurde Karl der Große zum Kaiser gekrönt? | Karl der Große wurde im Jahr 800 vom Papst zum Kaiser gekrönt. | 800 | 799 | 801
+</code></pre>
 </main>
 </body>
 </html>

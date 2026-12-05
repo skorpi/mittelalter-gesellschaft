@@ -62,7 +62,7 @@ Bild: Schaubild: links die personale Seite, Vasallität, rechts die dingliche Se
 
 Der Vertrag begann mit dem **Handgang**: Der Vasall legte seine gefalteten Hände in die Hände des Herrn.
 Dann schwor er einen Treueid. Nur Freie konnten so einen Vertrag schließen. Er endete mit dem Tod eines der
-beiden; erst 1037 wurden die Lehen erblich. Ein Vasall konnte Teile seines Lehens an **Aftervasallen**
+beiden; erst im 12. Jahrhundert setzten die Vasallen durch, dass Lehen erblich wurden. Ein Vasall konnte Teile seines Lehens an **Aftervasallen**
 weitergeben.
 
 ### Das solltest du dir merken
@@ -84,11 +84,13 @@ weitergeben.
 
 - Aufgabe `lehnswesen-unterschied-1` (unten)
 
+- Aufgabe `lehnswesen-jahreszahl-1` (unten)
+
 ### Wie es weitergeht
 
 Als Nächstes geht es um die Frage, wie ein König mit diesen Bindungen ein großes Reich regierte – ganz ohne Hauptstadt.
 
-Seite 4 von 14
+Seite 4 von 15
 
 ### Aufgabe lehnswesen-einstieg-1
 
@@ -125,11 +127,11 @@ Seite 4 von 14
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Es geht an den König, auch wenn ein anderer Herr es vergab. – Das Lehen fiel an den Herrn, der es vergeben hatte, nicht automatisch an den König.
-  - ✗ Sein ältester Sohn erbt es, ohne den Herrn zu fragen. – Ein Recht auf das Erbe gab es erst ab 1037. Um 1000 entschied der Herr.
+  - ✗ Sein ältester Sohn erbt es, ohne den Herrn zu fragen. – Ein Recht auf das Erbe setzte sich erst viel später durch. Um 1000 entschied der Herr.
   - ✓ Es fällt an den Herrn zurück, weil der Vertrag mit dem Tod endet. – Das Lehnsverhältnis war persönlich. Mit dem Tod eines der beiden endete es.
   - ✗ Es wird Eigentum der Familie, weil sie es lange genutzt hat. – Lange Nutzung machte ein Lehen nicht zum Eigentum. Es gehörte dem Herrn.
 - Lösung: Es fällt an den Herrn zurück, weil der Vertrag mit dem Tod endet.
-- Erklärung: Vor 1037 endete das Lehnsverhältnis mit dem Tod; das Lehen fiel zurück.
+- Erklärung: Um 1000 endete das Lehnsverhältnis mit dem Tod; das Lehen fiel zurück.
 - Link: [../?via=tutor#lehnswesen-fall-1](../?via=tutor#lehnswesen-fall-1)
 
 ### Aufgabe lehnswesen-unterschied-1
@@ -144,3 +146,14 @@ Seite 4 von 14
 - Lösung: Im Lehnswesen schließen Freie einen gegenseitigen Vertrag.
 - Erklärung: Der Unterschied liegt im Stand der Beteiligten: Freie im Lehnswesen, Abhängige in der Grundherrschaft.
 - Link: [../?via=tutor#lehnswesen-unterschied-1](../?via=tutor#lehnswesen-unterschied-1)
+
+### Aufgabe lehnswesen-jahreszahl-1
+
+- Aufgabe: In welchem Jahrhundert setzten die Vasallen die Erblichkeit der Lehen durch? Tippe die Zahl des Jahrhunderts ein.
+- Antwortformat: eine Zahl eintippen
+- Lösung: 12
+- Erklärung: Die Erblichkeit der Lehen setzte sich im 12. Jahrhundert durch.
+- Typische Fehler und was die App sagt:
+  - 11: Da fielen Lehen noch an den Herrn zurück.
+  - 13: Knapp daneben – schau dir die Jahreszahl noch einmal genau an.
+- Link: [../?via=tutor#lehnswesen-jahreszahl-1](../?via=tutor#lehnswesen-jahreszahl-1)

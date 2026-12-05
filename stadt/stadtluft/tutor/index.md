@@ -82,11 +82,13 @@ Freiheit der Zuwanderer ging aber weiter.
 
 - Aufgabe `stadtluft-fall-2` (unten)
 
+- Aufgabe `stadtluft-jahreszahl-1` (unten)
+
 ### Wie es weitergeht
 
 Als Nächstes siehst du, dass in der Stadt trotzdem nicht alle gleich waren.
 
-Seite 12 von 14
+Seite 12 von 15
 
 ### Aufgabe stadtluft-einstieg-1
 
@@ -142,3 +144,13 @@ Seite 12 von 14
 - Lösung: Der Knecht bleibt frei, weil die Frist vorbei ist.
 - Erklärung: Die Frist ist abgelaufen, also bleibt der Knecht frei.
 - Link: [../?via=tutor#stadtluft-fall-2](../?via=tutor#stadtluft-fall-2)
+
+### Aufgabe stadtluft-jahreszahl-1
+
+- Aufgabe: In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? Werden zwei Jahre genannt, tippe das erste ein.
+- Antwortformat: eine Zahl eintippen
+- Lösung: 1231
+- Erklärung: Das Gesetz zugunsten der Fürsten stammt von 1231/32.
+- Typische Fehler und was die App sagt:
+  - 1232: Fast – werden zwei Jahre genannt, zählt das erste.
+- Link: [../?via=tutor#stadtluft-jahreszahl-1](../?via=tutor#stadtluft-jahreszahl-1)

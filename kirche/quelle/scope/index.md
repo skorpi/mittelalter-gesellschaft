@@ -10,6 +10,8 @@ oder wieder einsetzen; Zeile 3, nur er darf die kaiserlichen Herrschaftszeichen 
 absetzen; Zeile 5, er kann Untertanen von der Treue gegenüber Ungerechten lösen. Kontext: Kirchenreform und Beginn
 des Investiturstreits. Sachurteil: Die Quelle zeigt den Anspruch des Papstes, nicht seine tatsächliche Macht; ob
 Gregor sie selbst verfasst hat, ist umstritten. Die App prüft keine ausformulierten Interpretationen.
+Ausblick: 1302 erklärte Papst Bonifaz VIII. in der Bulle „Unam Sanctam“, beide Schwerter – geistliche und weltliche
+Gewalt – lägen in der Hand der Kirche, die weltliche Macht müsse sich der geistlichen unterordnen.
 
 ## Gehört nicht dazu
 

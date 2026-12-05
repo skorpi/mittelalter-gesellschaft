@@ -103,6 +103,18 @@
       "competencies": [
         "selbstverwaltung-der-stadt"
       ]
+    },
+    {
+      "path": "jahreszahlen/training/",
+      "title": "Jahreszahlen-Training",
+      "competencies": [
+        "staendegesellschaft",
+        "lehnswesen",
+        "kloster",
+        "investiturstreit",
+        "stadtgruendung",
+        "stadtluft-macht-frei"
+      ]
     }
   ]
 }

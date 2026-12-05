@@ -45,7 +45,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Ständelehre“ · Aufgaben A1, A2
 - „Grundherrschaft“ · Aufgaben A3, A4
 - „Lehnswesen“ · Aufgaben A5, A6
-- „Königsherrschaft ohne Staat“ · Aufgaben A7, A8
+- „Königsherrschaft ohne Staat“ · Aufgaben A7, A8, A9, A10
 
 ### Kapitel „Kirche und Weltdeutung“
 
@@ -64,6 +64,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Soziale Schichtung der Stadt“
 - „Selbstverwaltung der Stadt“
 
+### Kapitel „Jahreszahlen“
+
+- Selbsteinschätzung des Kapitels
+- „Jahreszahlen-Training“
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe staende-begriffe-1 der Seite „Ständelehre“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
@@ -74,3 +79,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A6: Aufgabe lehnswesen-fall-1 der Seite „Lehnswesen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe koenigsherrschaft-merkmale-1 der Seite „Königsherrschaft ohne Staat“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A8: Aufgabe koenigsherrschaft-erhebung-1 der Seite „Königsherrschaft ohne Staat“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A9: Aufgabe koenigsherrschaft-wiederholen-1 der Seite „Königsherrschaft ohne Staat“
+- A10: Aufgabe koenigsherrschaft-wiederholen-1 der Seite „Königsherrschaft ohne Staat“

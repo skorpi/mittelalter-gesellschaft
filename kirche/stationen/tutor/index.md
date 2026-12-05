@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?stationen-neu-1=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?stationen-jahreszahl-1=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/kirche/stationen/?stationen-neu-1=12&via=tutor#stationen-neu-1`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/kirche/stationen/?stationen-jahreszahl-1=12&via=tutor#stationen-jahreszahl-1`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -88,7 +88,7 @@ sein. Er belehnte sie mit dem Zepter mit ihren weltlichen Gütern. So bekam jede
 
 - Aufgabe `stationen-ordnen-1` (unten)
 
-- Aufgabe `stationen-jahre-1` (unten)
+- Aufgabe `stationen-jahreszahl-1` (unten)
 
 - Aufgabe `stationen-neu-1` (unten)
 
@@ -98,7 +98,7 @@ sein. Er belehnte sie mit dem Zepter mit ihren weltlichen Gütern. So bekam jede
 
 Als Nächstes untersuchst du eine Quelle aus diesem Streit in vier Schritten.
 
-Seite 9 von 14
+Seite 9 von 15
 
 ### Aufgabe stationen-einstieg-1
 
@@ -113,16 +113,34 @@ Seite 9 von 14
 - Aufgabe: Bring die Ereignisse in die richtige zeitliche Reihenfolge, das früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Heinrich IV. und viele Bischöfe sagen sich in Worms von Gregor los., 2. Gregor VII. setzt Heinrich ab und belegt ihn mit dem Kirchenbann., 3. Die Fürsten drohen in Tribur mit der Wahl eines neuen Königs., 4. Heinrich IV. erreicht in Canossa die Lösung vom Bann., 5. Fürsten wählen Rudolf von Rheinfelden zum Gegenkönig.
-- Erklärung: Lossagung in Worms und Bann folgten 1076 kurz aufeinander, dann die Drohung der Fürsten; 1077 kamen Canossa und kurz danach der Gegenkönig.
+- Erklärung: Erst die Lossagung in Worms, dann der Bann, dann die Drohung der Fürsten; danach Canossa und kurz darauf der Gegenkönig.
 - Link: [../?via=tutor#stationen-ordnen-1](../?via=tutor#stationen-ordnen-1)
 
-### Aufgabe stationen-jahre-1
+### Aufgabe stationen-jahreszahl-1
 
-- Aufgabe: Welches Jahr gehört zu welchem Ereignis?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Dictatus Papae – 1075; Canossa – 1077; Kaiserkrönung Heinrichs IV. – 1084; Wormser Konkordat – 1122
-- Erklärung: 1075 der Anspruch, 1077 Canossa, 1084 die Kaiserkrönung durch den Gegenpapst, 1122 die Einigung.
-- Link: [../?via=tutor#stationen-jahre-1](../?via=tutor#stationen-jahre-1)
+- Aufgabe: „{e.frage} Tippe die Jahreszahl ein.“
+- Antwortformat: eine Zahl eintippen
+- Tipp der App: „Überlege, welches Ereignis davor und welches danach geschah.“
+- Lösungsweg:
+  - {e.loesung}
+- Typische Fehler und was die App sagt:
+  - F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+  - F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+- Link zu Nummer n: `../?stationen-jahreszahl-1=n&via=tutor#stationen-jahreszahl-1`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | e.frage | e.loesung | Lösung | F1 | F2
+1 | In welchem Jahr drohten die Fürsten in Tribur mit der Wahl eines neuen Königs? | Die Fürsten drohten im Oktober 1076 in Tribur mit einer Neuwahl. | 1076 | 1075 | 1077
+2 | In welchem Jahr ließ Heinrich IV. einen Gegenpapst wählen? | Der Gegenpapst Clemens III. wurde 1080 gewählt. | 1080 | 1079 | 1081
+3 | In welchem Jahr einigten sich Kaiser und Papst im Wormser Konkordat? | Das Wormser Konkordat wurde 1122 geschlossen. | 1122 | 1121 | 1123
+4 | In welchem Jahr ging Heinrich IV. nach Canossa? | Heinrich IV. war im Januar 1077 in Canossa. | 1077 | 1076 | 1078
+5 | In welchem Jahr starb Gregor VII.? | Gregor VII. starb 1085 in Salerno. | 1085 | 1084 | 1086
+6 | In welchem Jahr wählten Fürsten Rudolf von Rheinfelden zum Gegenkönig? | Rudolf von Rheinfelden wurde im März 1077 Gegenkönig. | 1077 | 1076 | 1078
+7 | In welchem Jahr wurde Heinrich IV. in Rom zum Kaiser gekrönt? | Heinrich IV. wurde Ostern 1084 zum Kaiser gekrönt. | 1084 | 1083 | 1085
+8 | In welchem Jahr sagten sich Heinrich IV. und viele Bischöfe in Worms von Gregor VII. los? | Die Lossagung in Worms war im Januar 1076. | 1076 | 1075 | 1077
+9 | In welchem Jahr setzte Gregor VII. Heinrich IV. ab und belegte ihn mit dem Kirchenbann? | Absetzung und Kirchenbann waren im Februar 1076. | 1076 | 1075 | 1077
+```
 
 ### Aufgabe stationen-neu-1
 

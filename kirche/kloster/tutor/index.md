@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=kloster-einstieg-1`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?kloster-jahreszahl-1=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/kirche/kloster/?via=tutor#kloster-einstieg-1`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/kirche/kloster/?kloster-jahreszahl-1=12&via=tutor#kloster-jahreszahl-1`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -78,7 +78,7 @@ Mönche schrieben die Chroniken.
 
 - Aufgabe `kloster-orden-1` (unten)
 
-- Aufgabe `kloster-jahre-1` (unten)
+- Aufgabe `kloster-jahreszahl-1` (unten)
 
 - Aufgabe `kloster-warum-1` (unten)
 
@@ -88,7 +88,7 @@ Mönche schrieben die Chroniken.
 
 Als Nächstes geht es um einen großen Streit, der von der Klosterreform ausging – den Investiturstreit.
 
-Seite 7 von 14
+Seite 7 von 15
 
 ### Aufgabe kloster-einstieg-1
 
@@ -111,20 +111,33 @@ Seite 7 von 14
 - Erklärung: Cluny suchte Freiheit von weltlicher Herrschaft, die Zisterzienser Einfachheit, die Bettelorden Armut in der Stadt.
 - Link: [../?via=tutor#kloster-orden-1](../?via=tutor#kloster-orden-1)
 
-### Aufgabe kloster-jahre-1
+### Aufgabe kloster-jahreszahl-1
 
-- Aufgabe: Welche Zeitangabe gehört wozu?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Benedikt schreibt seine Regel – um 540; Gründung der Abtei Cluny – 910; Gründung des Klosters Cîteaux – 1098; Entstehung der Bettelorden – 13. Jahrhundert
-- Erklärung: Die Regel ist die älteste; Cluny, Cîteaux und die Bettelorden folgen im Abstand von jeweils rund 100 bis 200 Jahren.
-- Link: [../?via=tutor#kloster-jahre-1](../?via=tutor#kloster-jahre-1)
+- Aufgabe: „{e.frage} Tippe die Jahreszahl ein.“
+- Antwortformat: eine Zahl eintippen
+- Tipp der App: „Die Regel ist am ältesten, die Bettelorden am jüngsten.“
+- Lösungsweg:
+  - {e.loesung}
+- Typische Fehler und was die App sagt:
+  - F1: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+  - F2: „Knapp daneben – schau dir die Jahreszahl noch einmal genau an.“
+- Link zu Nummer n: `../?kloster-jahreszahl-1=n&via=tutor#kloster-jahreszahl-1`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | e.frage | e.loesung | Lösung | F1 | F2
+1 | In welchem Jahrhundert entstanden die Bettelorden? (Zahl des Jahrhunderts) | Die Bettelorden entstanden im 13. Jahrhundert. | 13 | 12 | 14
+2 | Um welches Jahr schrieb Benedikt von Nursia seine Regel? (runde Zahl) | Benedikt schrieb seine Regel um 540. | 540 | 539 | 541
+3 | In welchem Jahr wurde das Kloster Cîteaux gegründet, der Ursprung der Zisterzienser? | Cîteaux wurde 1098 gegründet. | 1098 | 1097 | 1099
+4 | In welchem Jahr wurde die Abtei Cluny gegründet? | Die Abtei Cluny wurde 910 gegründet. | 910 | 909 | 911
+```
 
 ### Aufgabe kloster-warum-1
 
 - Aufgabe: Warum gilt die Formel „ora et labora“ nicht als Zitat der Benediktsregel?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie stammt von Papst Gregor VII. – Gregor VII. lebte rund 500 Jahre nach Benedikt. Von ihm stammt die Formel nicht.
+  - ✗ Sie stammt von Papst Gregor VII. – Gregor VII. lebte Jahrhunderte nach Benedikt. Von ihm stammt die Formel nicht.
   - ✓ Sie fasst die Regel später zusammen. – Die Regel selbst enthält diese Worte nicht; die Formel ist eine spätere Kurzfassung.
   - ✗ Sie ist die Übersetzung eines Liedes. – Die Formel hat mit einem Lied nichts zu tun.
   - ✗ Sie gehört zur Regel von Cluny. – Cluny folgte der Benediktsregel und hatte keine eigene Formel dieser Art.

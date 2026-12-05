@@ -79,7 +79,9 @@ Die Freiburger Kaufleute erhielten nach der Gründungsurkunde:
 
 - Aufgabe `gruendung-begriffe-1` (unten)
 
-- Aufgabe `gruendung-jahre-1` (unten)
+- Aufgabe `gruendung-jahreszahl-1` (unten)
+
+- Aufgabe `gruendung-jahreszahl-2` (unten)
 
 - Aufgabe `gruendung-warum-1` (unten)
 
@@ -89,11 +91,11 @@ Die Freiburger Kaufleute erhielten nach der Gründungsurkunde:
 
 Als Nächstes geht es darum, warum auch Hörige vom Land in die Städte zogen.
 
-Seite 11 von 14
+Seite 11 von 15
 
 ### Aufgabe gruendung-einstieg-1
 
-- Aufgabe: Ein Herzog lässt Mitte des 12. Jahrhunderts die Brücke eines Bischofs zerstören. Was will er damit erreichen?
+- Aufgabe: Ein Herzog lässt die Brücke eines Bischofs zerstören. Was will er damit erreichen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Er will den Bischof aus seinem Bistum vertreiben. – Um das Bistum ging es nicht; der Bischof blieb in Freising.
@@ -112,13 +114,26 @@ Seite 11 von 14
 - Erklärung: Stadtherr, Zoll, Münzrecht und Stadtrecht beschreiben, wer an einer Stadt verdiente und was dort galt.
 - Link: [../?via=tutor#gruendung-begriffe-1](../?via=tutor#gruendung-begriffe-1)
 
-### Aufgabe gruendung-jahre-1
+### Aufgabe gruendung-jahreszahl-1
 
-- Aufgabe: Welches Jahr gehört zu welcher Gründung?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: München – 1158; Freiburg im Breisgau – 1120
-- Erklärung: Freiburg wurde 1120 gegründet, München ist seit 1158 bezeugt.
-- Link: [../?via=tutor#gruendung-jahre-1](../?via=tutor#gruendung-jahre-1)
+- Aufgabe: In welchem Jahr gründete Konrad von Zähringen den Markt in Freiburg im Breisgau? Tippe die Jahreszahl ein.
+- Antwortformat: eine Zahl eintippen
+- Lösung: 1120
+- Erklärung: Freiburg im Breisgau wurde 1120 gegründet.
+- Typische Fehler und was die App sagt:
+  - 1158: Das ist das Jahr der anderen Stadtgründung.
+  - 1122: Das Jahr gehört zu einem anderen Ereignis.
+- Link: [../?via=tutor#gruendung-jahreszahl-1](../?via=tutor#gruendung-jahreszahl-1)
+
+### Aufgabe gruendung-jahreszahl-2
+
+- Aufgabe: In welchem Jahr bestätigte Kaiser Barbarossa Markt und Münze in München? Tippe die Jahreszahl ein.
+- Antwortformat: eine Zahl eintippen
+- Lösung: 1158
+- Erklärung: München ist seit 1158 bezeugt.
+- Typische Fehler und was die App sagt:
+  - 1120: Das ist das Jahr der anderen Stadtgründung.
+- Link: [../?via=tutor#gruendung-jahreszahl-2](../?via=tutor#gruendung-jahreszahl-2)
 
 ### Aufgabe gruendung-warum-1
 
@@ -135,10 +150,10 @@ Seite 11 von 14
 
 ### Aufgabe gruendung-fall-1
 
-- Aufgabe: Ein Freiburger Kaufmann stirbt um 1125. Was geschieht nach der Gründungsurkunde mit seinem Besitz?
+- Aufgabe: Einige Jahre nach der Gründung stirbt ein Freiburger Kaufmann. Was geschieht nach der Gründungsurkunde mit seinem Besitz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Seine Frau und seine Kinder erben ihn. – Das Erbrecht für die Familie gehörte zu den Zusicherungen von 1120.
+  - ✓ Seine Frau und seine Kinder erben ihn. – Das Erbrecht für die Familie gehörte zu den Zusicherungen der Gründungsurkunde.
   - ✗ Der Stadtherr zieht ihn vollständig ein. – Genau das schloss die Urkunde aus, um Kaufleute anzulocken.
   - ✗ Die Kirche erhält ihn für ihr Gebet. – Davon steht nichts in den Zusicherungen.
   - ✗ Der Vogt verteilt ihn an die Armen. – Der Vogt war Richter, kein Verwalter von Erbschaften.
