@@ -228,8 +228,9 @@ Ereignis, sie tippen das Jahr ein – wie beim Vokabellernen, auf jeder Seite un
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
+      Creator: Ja, online
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
 - [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
