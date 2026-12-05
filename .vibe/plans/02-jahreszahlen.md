@@ -36,6 +36,8 @@ Ereignis, sie tippen das Jahr ein – wie beim Vokabellernen, auf jeder Seite un
 - Umfang A + B, C weg: Antwort der Creatorin.
 - Erblichkeit der Lehen nach dem Schulbuch (12. Jahrhundert) statt 1037: Antwort der Creatorin.
 - Katalog-Eintrag erst nach dieser Ergänzung: Antwort der Creatorin.
+- Seiten mit nur einem oder zwei Jahren (2, 4, 8, 10, 11, 12): feste Tipp-Aufgaben (`number`) statt `generated`, weil
+  die Prüfung verlangt, dass ein Filter mindestens jeden zehnten Zug trifft (1–2 von 25 Ereignissen reichen nicht). (guess)
 - Ungefähre Daten: Es zählt die runde Zahl („um 1450“ → 1450); Jahrhunderte als Zahl („13“); 1231/32 → 1231. (guess)
 
 ## Notes
@@ -184,12 +186,12 @@ Ereignis, sie tippen das Jahr ein – wie beim Vokabellernen, auf jeder Seite un
 - [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
 - [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Datendatei src/data/jahreszahlen.yaml (22 Ereignisse, Felder frage, antwort, seite) und Musterseite Stationen: Zuordnung der Jahre durch die Tipp-Aufgabe ersetzen. Kein Unteragent.
 - [ ] Kapitel 1: Wiederholung, Ständelehre, Lehnswesen (12. Jahrhundert statt 1037) mit Tipp-Aufgabe ihrer Jahre; Grundherrschaft und Königsherrschaft mit Wiederholungs-Aufgabe. Kein Unteragent.
