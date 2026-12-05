@@ -196,7 +196,7 @@ Ereignis, sie tippen das Jahr ein – wie beim Vokabellernen, auf jeder Seite un
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Datendatei src/data/jahreszahlen.yaml (22 Ereignisse, Felder frage, antwort, seite) und Musterseite Stationen: Zuordnung der Jahre durch die Tipp-Aufgabe ersetzen. Kein Unteragent.
-- [ ] Kapitel 1: Wiederholung, Ständelehre, Lehnswesen (12. Jahrhundert statt 1037) mit Tipp-Aufgabe ihrer Jahre; Grundherrschaft und Königsherrschaft mit Wiederholungs-Aufgabe. Kein Unteragent.
+- [x] Kapitel 1: Wiederholung, Ständelehre, Lehnswesen (12. Jahrhundert statt 1037) mit Tipp-Aufgabe ihrer Jahre; Grundherrschaft und Königsherrschaft mit Wiederholungs-Aufgabe. Kein Unteragent.
 - [ ] Kapitel 2: Weltdeutung (Wiederholung), Klöster (Tipp statt Zuordnung), Investiturstreit, Quelle (Ausblick Unam Sanctam 1302) mit Tipp-Aufgaben. Kein Unteragent.
 - [ ] Kapitel 3: Stadtgründung (Tipp statt Zuordnung), Stadtluft (1231), Schichtung und Selbstverwaltung (Wiederholung). Kein Unteragent.
 - [ ] Kapitel 4 Jahreszahlen-Training: neue Seite mit allen 22 Ereignissen; Zähler auf allen Seiten 'Seite n von 15'. Kein Unteragent.

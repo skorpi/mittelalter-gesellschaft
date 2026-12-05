@@ -4,7 +4,7 @@ description: "Die Dreiständelehre: oratores, bellatores, laboratores, ihre Rech
 competencies: [staendegesellschaft]
 scope: |
   Die mittelalterliche Ständelehre teilt die Gesellschaft nach ihren Aufgaben in drei Stände: die Geistlichen beten
-  (oratores), Adel und Ritter kämpfen (bellatores), die Bauern arbeiten (laboratores). Um 1025 beschrieb Bischof
+  (oratores), Adel und Ritter kämpfen (bellatores), die Bauern arbeiten (laboratores). Um 1020 beschrieb Bischof
   Adalbero von Laon diese Dreiteilung in einem Gedicht an den französischen König Robert. Gerechtfertigt wurde sie so:
   Gott selbst habe jedem Stand seinen Platz und seine Aufgabe gegeben; jeder Stand diene den anderen, wie die Glieder
   eines Körpers zusammenwirken; über den Stand entscheidet die Geburt. Die Rangfolge stellte die Geistlichen wegen ihrer
@@ -29,13 +29,13 @@ blocks:
             info: Land verwalteten die Herren des Landes; das bestimmte nicht den Stand der Geistlichen.
           - text: für alle beten und so ihr Seelenheil sichern
             correct: true
-            info: Das Gebet galt als Dienst an der ganzen Gesellschaft. Darum standen die Geistlichen an der Spitze.
+            info: Das Gebet galt als Dienst an der ganzen Gesellschaft.
           - text: Recht sprechen und die Gesetze aufschreiben
             correct: false
-            info: Geistliche konnten oft schreiben, ihr Stand war aber durch das Beten bestimmt.
+            info: Ihr Stand war durch das Beten bestimmt.
           - text: das Land gegen Feinde von außen verteidigen
             correct: false
-            info: Das Verteidigen war die Aufgabe von Adel und Rittern, nicht der Geistlichen.
+            info: Das war die Aufgabe von Adel und Rittern.
         explanation: Der erste Stand betete für alle; davon hing nach damaliger Vorstellung das Seelenheil ab.
   - type: section
     id: erklaerung
@@ -43,7 +43,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Um 1025 beschrieb Bischof **Adalbero von Laon** in einem Gedicht an den französischen König die Gesellschaft
+          Um 1020 beschrieb Bischof **Adalbero von Laon** in einem Gedicht an den französischen König die Gesellschaft
           als ein Haus Gottes mit drei Teilen: Die einen beten, die anderen kämpfen, die dritten arbeiten.
       - type: definition
         term: oratores
@@ -107,13 +107,13 @@ blocks:
         options:
           - text: Die Bauern hatten selbst in einer Wahl zugestimmt.
             correct: false
-            info: Eine Wahl gab es nicht. Der Stand galt als von Gott gegeben, nicht als vereinbart.
+            info: Eine Wahl gab es nicht; der Stand galt als von Gott gegeben.
           - text: Die Bauern besaßen am wenigsten Bildung und Geld.
             correct: false
             info: Viele Bauern waren arm, doch die Lehre begründete ihren Platz nicht mit Geld.
           - text: Die Bauern hatten in der Antike Kriege verloren.
             correct: false
-            info: Dieses Argument kommt in der Ständelehre nicht vor. Sie blickt nicht auf Kriege, sondern auf Aufgaben.
+            info: Dieses Argument kommt in der Ständelehre nicht vor.
           - text: Gott hatte jedem Stand Platz und Aufgabe gegeben.
             correct: true
             info: Wer am Platz der Bauern zweifelte, zweifelte so an Gottes Ordnung.
@@ -130,10 +130,10 @@ blocks:
             info: Die Ständelehre kennt keinen erlaubten Wechsel, auch nicht mit Zustimmung.
           - text: Er darf wechseln, sobald er Pferd und Rüstung bezahlen kann.
             correct: false
-            info: Geld spielt in der Ständelehre keine Rolle. Sie fragt nach Geburt und Aufgabe.
+            info: Geld spielt in der Ständelehre keine Rolle.
           - text: Er darf wechseln, weil alle drei Stände gleich viel wert sind.
             correct: false
-            info: Die Stände dienten einander, waren aber nicht gleich. Die Lehre kannte eine feste Rangfolge.
+            info: Die Stände dienten einander, waren aber nicht gleich.
         explanation: Nach der Ständelehre war der Stand von Geburt an festgelegt.
       - type: single-choice
         id: staende-stadt-1
@@ -141,17 +141,44 @@ blocks:
         options:
           - text: bei den Betenden, weil er der Kirche spendet
             correct: false
-            info: Spenden machte niemanden zum Geistlichen. Zu den Betenden gehörten nur Geistliche.
+            info: Zu den Betenden gehörten nur Geistliche.
           - text: bei den Kämpfenden, weil er Waffen besitzt
             correct: false
-            info: Waffen allein machten niemanden zum Adligen oder Ritter.
+            info: Waffen machten niemanden zum Ritter.
           - text: nirgends, weil das Schema Kaufleute nicht kennt
             correct: true
             info: Das Schema entstand in einer Welt der Dörfer.
           - text: bei den Arbeitenden, weil er für Geld arbeitet
             correct: false
-            info: Die Arbeitenden waren in der Lehre die Bauern. Handel kam dort nicht vor.
+            info: Die Arbeitenden waren in der Lehre die Bauern.
         explanation: Die Stadtbürger waren in der Ständelehre ein Fremdkörper.
+      - type: number
+        id: staende-jahreszahl-1
+        text: "Um welches Jahr beschrieb Adalbero von Laon die drei Stände? Tippe die runde Zahl ein."
+        answer: 1020
+        tolerance: 0
+        mistakes:
+          - answer: 1025
+            message: "Fast: Gefragt ist die runde Zahl aus dem Text, um 1020."
+          - answer: 1075
+            message: "1075 ist der Dictatus Papae, viel später."
+        explanation: "Adalbero von Laon beschrieb die drei Stände um 1020."
+      - type: generated
+        id: staende-wiederholen-1
+        given:
+          e: { pick: 1, from: { data: jahreszahlen } }
+        where: ["e.seite < 2"]
+        task:
+          text: "{{e.frage}} Tippe die Jahreszahl ein."
+        answer: { value: "e.antwort", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.antwort - 1"
+            message: "Knapp daneben: Es war eins später."
+          - value: "e.antwort + 1"
+            message: "Knapp daneben: Es war eins früher."
+        hint: "Die Jahre stehen auf der Seite „Das brauchst du hier“."
+        steps:
+          - "{{e.loesung}}"
   - type: section
     id: weiter
     title: Wie es weitergeht

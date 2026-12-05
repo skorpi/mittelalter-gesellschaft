@@ -156,6 +156,22 @@ blocks:
             correct: true
             info: Beim Tod eines Hörigen forderte der Herr eine besondere Abgabe. Oft war es das beste Stück Vieh.
         explanation: Die Familie bleibt hörig und darf weitermachen, zahlt aber für den Erbfall eine Abgabe.
+      - type: generated
+        id: grundherrschaft-wiederholen-1
+        given:
+          e: { pick: 1, from: { data: jahreszahlen } }
+        where: ["e.seite < 3"]
+        task:
+          text: "{{e.frage}} Tippe die Jahreszahl ein."
+        answer: { value: "e.antwort", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.antwort - 1"
+            message: "Knapp daneben: Es war eins später."
+          - value: "e.antwort + 1"
+            message: "Knapp daneben: Es war eins früher."
+        hint: "Überlege, auf welcher Seite das Ereignis vorkam."
+        steps:
+          - "{{e.loesung}}"
   - type: section
     id: weiter
     title: Wie es weitergeht
