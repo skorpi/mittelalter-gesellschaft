@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Jahreszahlen
+summary: Alle Jahreszahlen der App, gemischt abgefragt – wie Vokabeln.
+pages: [training]
+selfAssessment:
+  pages:
+    - exercises:
+        - /jahreszahlen/training/#training-alle-1
+        - /jahreszahlen/training/#training-alle-1
+        - /jahreszahlen/training/#training-alle-1

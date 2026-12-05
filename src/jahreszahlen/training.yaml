@@ -1,0 +1,99 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Jahreszahlen-Training
+description: "Alle Jahreszahlen der App zum Auswendiglernen: Ereignis lesen, Jahr eintippen, nach Kapiteln oder alle gemischt."
+competencies: [staendegesellschaft, lehnswesen, kloster, investiturstreit, stadtgruendung, stadtluft-macht-frei]
+scope: |
+  Training aller Jahreszahlen der App, ohne neuen Stoff. Kapitel 1: Kaiserkrönung Karls des Großen 800, Kaiserkrönung
+  Ottos I. 962, Buchdruck um 1450, Kolumbus in Amerika 1492, Reformation 1517, Adalbero von Laon um 1020, Erblichkeit
+  der Lehen im 12. Jahrhundert. Kapitel 2: Benediktsregel um 540, Cluny 910, Cîteaux 1098, Bettelorden im
+  13. Jahrhundert, Dictatus Papae 1075, Lossagung in Worms, Absetzung und Kirchenbann, Drohung der Fürsten in Tribur
+  1076, Canossa und Gegenkönig Rudolf 1077, Gegenpapst 1080, Kaiserkrönung Heinrichs IV. 1084, Tod Gregors VII. 1085,
+  Wormser Konkordat 1122, Bulle „Unam Sanctam“ 1302. Kapitel 3: Freiburg 1120, München 1158, Einschränkung von
+  „Stadtluft macht frei“ 1231/32. Bei „um“ zählt die runde Zahl, bei Jahrhunderten die Zahl des Jahrhunderts.
+blocks:
+  - type: section
+    id: einstieg
+    title: Worum es geht
+    blocks:
+      - type: text
+        text: |
+          Hier übst du alle Jahreszahlen der App, wie Vokabeln: Lies das Ereignis, tippe das Jahr ein, prüfe. Mit
+          „Neue Aufgabe“ kommt das nächste Ereignis. Bei „um“ tippst du die runde Zahl, bei Jahrhunderten die Zahl
+          des Jahrhunderts.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: generated
+        id: training-kapitel-1
+        given:
+          e: { pick: 1, from: { data: jahreszahlen } }
+        where: ["e.kapitel == 1"]
+        task:
+          text: "{{e.frage}} Tippe die Jahreszahl ein."
+        answer: { value: "e.antwort", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.antwort - 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+          - value: "e.antwort + 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+        hint: "Kapitel 1: Wiederholung, Ständelehre, Lehnswesen."
+        steps:
+          - "{{e.loesung}}"
+      - type: generated
+        id: training-kapitel-2
+        given:
+          e: { pick: 1, from: { data: jahreszahlen } }
+        where: ["e.kapitel == 2"]
+        task:
+          text: "{{e.frage}} Tippe die Jahreszahl ein."
+        answer: { value: "e.antwort", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.antwort - 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+          - value: "e.antwort + 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+        hint: "Kapitel 2: Klöster und Investiturstreit."
+        steps:
+          - "{{e.loesung}}"
+      - type: generated
+        id: training-kapitel-3
+        given:
+          e: { pick: 1, from: { data: jahreszahlen } }
+        where: ["e.kapitel == 3"]
+        task:
+          text: "{{e.frage}} Tippe die Jahreszahl ein."
+        answer: { value: "e.antwort", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.antwort - 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+          - value: "e.antwort + 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+        hint: "Kapitel 3: zwei Stadtgründungen und ein Gesetz der Fürsten."
+        steps:
+          - "{{e.loesung}}"
+      - type: generated
+        id: training-alle-1
+        given:
+          e: { pick: 1, from: { data: jahreszahlen } }
+        task:
+          text: "{{e.frage}} Tippe die Jahreszahl ein."
+        answer: { value: "e.antwort", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.antwort - 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+          - value: "e.antwort + 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+        hint: "Überlege zuerst, zu welchem Kapitel das Ereignis gehört."
+        steps:
+          - "{{e.loesung}}"
+  - type: section
+    id: weiter
+    title: Geschafft
+    blocks:
+      - type: text
+        text: |
+          Wenn du hier fast alles richtig hast, sitzen die Jahreszahlen. Mit der Selbsteinschätzung auf der Startseite
+          prüfst du noch einmal alles zusammen.
+      - type: text
+        text: Seite 15 von 15

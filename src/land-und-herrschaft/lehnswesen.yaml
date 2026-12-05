@@ -10,7 +10,7 @@ scope: |
   Land, später auch Ämter und Rechte, zur Nutzung. Das Eigentum bleibt beim Herrn. Die Einweisung in das Lehen heißt
   Investitur; sie geschah mit einer symbolischen Übergabe, etwa einer Fahne oder eines Zepters. Ein Lehnsverhältnis
   konnten nur Freie eingehen; es war ein gegenseitiger Vertrag. Es endete mit dem Tod eines der beiden oder wenn einer
-  den Vertrag brach. Erst 1037 erklärte Kaiser Konrad II. die Lehen für erblich. Ein Vasall konnte Teile seines Lehens
+  den Vertrag brach. Erst im 12. Jahrhundert setzten die Vasallen die Erblichkeit der Lehen durch. Ein Vasall konnte Teile seines Lehens
   an Aftervasallen weitergeben. Das Lehnswesen ist ein Verhältnis zwischen Freien; die Grundherrschaft (vorige Seite)
   dagegen eines zwischen Herr und abhängigen Bauern. Mit Lehen bezahlte der König Krieger mit teurer Ausrüstung und
   band die Großen des Reiches an sich.
@@ -63,7 +63,7 @@ blocks:
         text: |
           Der Vertrag begann mit dem **Handgang**: Der Vasall legte seine gefalteten Hände in die Hände des Herrn.
           Dann schwor er einen Treueid. Nur Freie konnten so einen Vertrag schließen. Er endete mit dem Tod eines der
-          beiden; erst 1037 wurden die Lehen erblich. Ein Vasall konnte Teile seines Lehens an **Aftervasallen**
+          beiden; erst im 12. Jahrhundert setzten die Vasallen durch, dass Lehen erblich wurden. Ein Vasall konnte Teile seines Lehens an **Aftervasallen**
           weitergeben.
   - type: section
     id: merke
@@ -121,14 +121,14 @@ blocks:
             info: Das Lehen fiel an den Herrn, der es vergeben hatte, nicht automatisch an den König.
           - text: Sein ältester Sohn erbt es, ohne den Herrn zu fragen.
             correct: false
-            info: Ein Recht auf das Erbe gab es erst ab 1037. Um 1000 entschied der Herr.
+            info: Ein Recht auf das Erbe setzte sich erst viel später durch. Um 1000 entschied der Herr.
           - text: Es fällt an den Herrn zurück, weil der Vertrag mit dem Tod endet.
             correct: true
             info: Das Lehnsverhältnis war persönlich. Mit dem Tod eines der beiden endete es.
           - text: Es wird Eigentum der Familie, weil sie es lange genutzt hat.
             correct: false
             info: Lange Nutzung machte ein Lehen nicht zum Eigentum. Es gehörte dem Herrn.
-        explanation: Vor 1037 endete das Lehnsverhältnis mit dem Tod; das Lehen fiel zurück.
+        explanation: Um 1000 endete das Lehnsverhältnis mit dem Tod; das Lehen fiel zurück.
       - type: single-choice
         id: lehnswesen-unterschied-1
         text: Was unterscheidet das Lehnswesen von der Grundherrschaft?
@@ -146,6 +146,17 @@ blocks:
             correct: false
             info: Auch der Herr war verpflichtet, nämlich zu Schutz und Schirm.
         explanation: "Der Unterschied liegt im Stand der Beteiligten: Freie im Lehnswesen, Abhängige in der Grundherrschaft."
+      - type: number
+        id: lehnswesen-jahreszahl-1
+        text: "In welchem Jahrhundert setzten die Vasallen die Erblichkeit der Lehen durch? Tippe die Zahl des Jahrhunderts ein."
+        answer: 12
+        tolerance: 0
+        mistakes:
+          - answer: 11
+            message: "Da fielen Lehen noch an den Herrn zurück."
+          - answer: 13
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+        explanation: "Die Erblichkeit der Lehen setzte sich im 12. Jahrhundert durch."
   - type: section
     id: weiter
     title: Wie es weitergeht
@@ -153,4 +164,4 @@ blocks:
       - type: text
         text: Als Nächstes geht es um die Frage, wie ein König mit diesen Bindungen ein großes Reich regierte – ganz ohne Hauptstadt.
       - type: text
-        text: Seite 4 von 14
+        text: Seite 4 von 15

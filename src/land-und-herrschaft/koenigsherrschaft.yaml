@@ -131,6 +131,22 @@ blocks:
             correct: false
             info: Ämter für Steuern gab es im Reich des 11. Jahrhunderts nicht.
         explanation: Das Reisen diente der persönlichen Herrschaft und der Versorgung des Hofes.
+      - type: generated
+        id: koenigsherrschaft-wiederholen-1
+        given:
+          e: { pick: 1, from: { data: jahreszahlen } }
+        where: ["e.seite < 5"]
+        task:
+          text: "{{e.frage}} Tippe die Jahreszahl ein."
+        answer: { value: "e.antwort", compare: { number: { format: integer } } }
+        mistakes:
+          - value: "e.antwort - 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+          - value: "e.antwort + 1"
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+        hint: "Überlege, auf welcher Seite das Ereignis vorkam."
+        steps:
+          - "{{e.loesung}}"
   - type: section
     id: weiter
     title: Rückblick und Ausblick
@@ -141,4 +157,4 @@ blocks:
           Königsherrschaft erklären. Im nächsten Kapitel geht es um die Kirche – und um einen Streit darüber, wer
           Bischöfe einsetzen darf.
       - type: text
-        text: Seite 5 von 14
+        text: Seite 5 von 15

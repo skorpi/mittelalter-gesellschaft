@@ -126,6 +126,15 @@ blocks:
             correct: true
             info: Nach einem Jahr und einem Tag konnte der Herr ihn nicht mehr zurückfordern.
         explanation: Die Frist ist abgelaufen, also bleibt der Knecht frei.
+      - type: number
+        id: stadtluft-jahreszahl-1
+        text: "In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? Werden zwei Jahre genannt, tippe das erste ein."
+        answer: 1231
+        tolerance: 0
+        mistakes:
+          - answer: 1232
+            message: "Fast – werden zwei Jahre genannt, zählt das erste."
+        explanation: "Das Gesetz zugunsten der Fürsten stammt von 1231/32."
   - type: section
     id: weiter
     title: Wie es weitergeht
@@ -133,4 +142,4 @@ blocks:
       - type: text
         text: Als Nächstes siehst du, dass in der Stadt trotzdem nicht alle gleich waren.
       - type: text
-        text: Seite 12 von 14
+        text: Seite 12 von 15
