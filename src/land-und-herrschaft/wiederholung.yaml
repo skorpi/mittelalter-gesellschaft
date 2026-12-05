@@ -78,7 +78,7 @@ blocks:
             info: Fließend heißt, dass ein Übergang lange dauert. Hier geht es aber um einen anderen Teil der Welt.
           - text: Eine Epochengrenze ist kulturraumgebunden.
             correct: true
-            info: Für China war der Buchdruck um 1450 nichts Neues. Die Grenze um 1500 gilt nur für Europa.
+            info: Für China war der Buchdruck nichts Neues. Die Grenze um 1500 gilt nur für Europa.
           - text: Eine Epochengrenze ist rückblickend konstruiert.
             correct: false
             info: Das heißt, dass erst Spätere die Grenze ziehen. China ist dafür kein Beispiel.

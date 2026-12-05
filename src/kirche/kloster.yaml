@@ -96,9 +96,9 @@ blocks:
         answer: { value: "e.antwort", compare: { number: { format: integer } } }
         mistakes:
           - value: "e.antwort - 1"
-            message: "Knapp daneben: Es war eins später."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
           - value: "e.antwort + 1"
-            message: "Knapp daneben: Es war eins früher."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
         hint: "Die Regel ist am ältesten, die Bettelorden am jüngsten."
         steps:
           - "{{e.loesung}}"
@@ -108,7 +108,7 @@ blocks:
         options:
           - text: Sie stammt von Papst Gregor VII.
             correct: false
-            info: Gregor VII. lebte rund 500 Jahre nach Benedikt. Von ihm stammt die Formel nicht.
+            info: Gregor VII. lebte Jahrhunderte nach Benedikt. Von ihm stammt die Formel nicht.
           - text: Sie fasst die Regel später zusammen.
             correct: true
             info: Die Regel selbst enthält diese Worte nicht; die Formel ist eine spätere Kurzfassung.

@@ -166,9 +166,9 @@ blocks:
         answer: { value: "e.antwort", compare: { number: { format: integer } } }
         mistakes:
           - value: "e.antwort - 1"
-            message: "Knapp daneben: Es war eins später."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
           - value: "e.antwort + 1"
-            message: "Knapp daneben: Es war eins früher."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
         hint: "Überlege, auf welcher Seite das Ereignis vorkam."
         steps:
           - "{{e.loesung}}"

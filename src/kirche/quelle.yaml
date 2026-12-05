@@ -158,16 +158,16 @@ blocks:
         options:
           - text: in den Streit um die Wahl Rudolfs zum Gegenkönig
             correct: false
-            info: Die Wahl Rudolfs fand erst 1077 statt.
+            info: Die Wahl Rudolfs kam erst nach Canossa.
           - text: in die Kirchenreform und den Beginn des Streits
             correct: true
-            info: 1075 forderten die Reformer die Freiheit der Kirche, und der Streit begann.
+            info: Als die Reformer die Freiheit der Kirche forderten, begann der Streit.
           - text: in die Einigung zwischen Kaiser und Papst
             correct: false
-            info: Die Einigung kam erst 1122.
+            info: Die Einigung kam erst am Ende des Streits.
           - text: in die Gründung der Abtei Cluny durch einen Herzog
             correct: false
-            info: Cluny wurde schon 910 gegründet, lange vor dem Text.
+            info: Cluny war schon lange vor dem Text gegründet.
         explanation: Der Dictatus Papae gehört an den Anfang des Investiturstreits.
       - type: single-choice
         id: quelle-urteil-1
@@ -193,9 +193,9 @@ blocks:
         tolerance: 0
         mistakes:
           - answer: 1122
-            message: "1122 ist das Wormser Konkordat."
+            message: "Das ist ein Jahr aus dem Investiturstreit; die Bulle kam viel später."
           - answer: 1075
-            message: "1075 ist der Dictatus Papae."
+            message: "Das ist ein Jahr vom Anfang des Investiturstreits; die Bulle kam viel später."
         explanation: "Die Bulle „Unam Sanctam“ stammt von 1302."
   - type: section
     id: weiter

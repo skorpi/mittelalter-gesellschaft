@@ -138,9 +138,9 @@ blocks:
         tolerance: 0
         mistakes:
           - answer: 1076
-            message: "1076 kamen Absetzung und Kirchenbann, ein Jahr später."
+            message: "Knapp daneben – das Jahr gehört zu einem späteren Ereignis."
           - answer: 1077
-            message: "1077 ist Canossa, zwei Jahre später."
+            message: "Das Jahr gehört zu einem späteren Ereignis des Streits."
         explanation: "Der Dictatus Papae stammt von 1075."
   - type: section
     id: weiter

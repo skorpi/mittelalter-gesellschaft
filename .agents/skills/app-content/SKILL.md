@@ -112,6 +112,9 @@ Regeln der Creatorin, für jede Aufgabe:
   Positionen zählen.
 - Jahreszahlen werden nie zur Auswahl vorgegeben, sondern eingetippt (M9). Jede Seite hat eine Tipp-Aufgabe: die Jahre
   der Seite (M9a/M9c) oder, ohne eigene Jahre, die Jahre der Seiten davor (M9b).
+- Keine Jahreszahl, die eine Tipp-Aufgabe abfragt, in Aufgabentext, Tipp, Optionen, `info` oder Fehlermeldung irgendeiner
+  Aufgabe – auch nicht als Hinweis („um 1125“, „Mitte des 12. Jahrhunderts“, „ein Jahr später“). Nur die `explanation`
+  und der Lösungsweg derselben Tipp-Aufgabe nennen das Jahr. (Rückmeldung der Creatorin, Plan 02.)
 - Keine Lösung in der Aufgabe: keine Jahreszahl im Text einer zeitlichen Ordnen-Aufgabe; kein Begriff der Lösung in der
   Frage; falsche Optionen gleich lang und gleich gebaut wie die richtige.
 - Merksätze: ein Gedanke pro Satz; lieber zwei Merksätze als einer, der zwei Dinge mischt.

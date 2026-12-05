@@ -80,7 +80,7 @@ blocks:
           - Die Fürsten drohen in Tribur mit der Wahl eines neuen Königs.
           - Heinrich IV. erreicht in Canossa die Lösung vom Bann.
           - Fürsten wählen Rudolf von Rheinfelden zum Gegenkönig.
-        explanation: Lossagung in Worms und Bann folgten 1076 kurz aufeinander, dann die Drohung der Fürsten; 1077 kamen Canossa und kurz danach der Gegenkönig.
+        explanation: Erst die Lossagung in Worms, dann der Bann, dann die Drohung der Fürsten; danach Canossa und kurz darauf der Gegenkönig.
       - type: generated
         id: stationen-jahreszahl-1
         given:
@@ -91,10 +91,10 @@ blocks:
         answer: { value: "e.antwort", compare: { number: { format: integer } } }
         mistakes:
           - value: "e.antwort - 1"
-            message: "Knapp daneben: Das Ereignis war ein Jahr später."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
           - value: "e.antwort + 1"
-            message: "Knapp daneben: Das Ereignis war ein Jahr früher."
-        hint: "Der Streit begann 1075 und endete 1122. Überlege, was davor und danach geschah."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+        hint: "Überlege, welches Ereignis davor und welches danach geschah."
         steps:
           - "{{e.loesung}}"
       - type: generated

@@ -159,9 +159,9 @@ blocks:
         tolerance: 0
         mistakes:
           - answer: 1025
-            message: "Fast: Gefragt ist die runde Zahl aus dem Text, um 1020."
+            message: "Fast – gefragt ist die runde Zahl aus dem Text."
           - answer: 1075
-            message: "1075 ist der Dictatus Papae, viel später."
+            message: "Das ist viel später."
         explanation: "Adalbero von Laon beschrieb die drei Stände um 1020."
       - type: generated
         id: staende-wiederholen-1
@@ -173,9 +173,9 @@ blocks:
         answer: { value: "e.antwort", compare: { number: { format: integer } } }
         mistakes:
           - value: "e.antwort - 1"
-            message: "Knapp daneben: Es war eins später."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
           - value: "e.antwort + 1"
-            message: "Knapp daneben: Es war eins früher."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
         hint: "Die Jahre stehen auf der Seite „Das brauchst du hier“."
         steps:
           - "{{e.loesung}}"

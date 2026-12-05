@@ -121,7 +121,7 @@ blocks:
             info: Das Lehen fiel an den Herrn, der es vergeben hatte, nicht automatisch an den König.
           - text: Sein ältester Sohn erbt es, ohne den Herrn zu fragen.
             correct: false
-            info: Ein Recht auf das Erbe setzte sich erst im 12. Jahrhundert durch. Um 1000 entschied der Herr.
+            info: Ein Recht auf das Erbe setzte sich erst viel später durch. Um 1000 entschied der Herr.
           - text: Es fällt an den Herrn zurück, weil der Vertrag mit dem Tod endet.
             correct: true
             info: Das Lehnsverhältnis war persönlich. Mit dem Tod eines der beiden endete es.
@@ -153,9 +153,9 @@ blocks:
         tolerance: 0
         mistakes:
           - answer: 11
-            message: "Im 11. Jahrhundert fielen Lehen noch an den Herrn zurück."
+            message: "Da fielen Lehen noch an den Herrn zurück."
           - answer: 13
-            message: "Knapp daneben: Es war ein Jahrhundert früher."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
         explanation: "Die Erblichkeit der Lehen setzte sich im 12. Jahrhundert durch."
   - type: section
     id: weiter

@@ -128,12 +128,12 @@ blocks:
         explanation: Die Frist ist abgelaufen, also bleibt der Knecht frei.
       - type: number
         id: stadtluft-jahreszahl-1
-        text: "In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? Das Gesetz wird mit 1231/32 angegeben – tippe das erste Jahr ein."
+        text: "In welchem Jahr schränkte ein Gesetz zugunsten der Fürsten „Stadtluft macht frei“ ein? Werden zwei Jahre genannt, tippe das erste ein."
         answer: 1231
         tolerance: 0
         mistakes:
           - answer: 1232
-            message: "Fast: Gefragt ist das erste der beiden Jahre, 1231."
+            message: "Fast – werden zwei Jahre genannt, zählt das erste."
         explanation: "Das Gesetz zugunsten der Fürsten stammt von 1231/32."
   - type: section
     id: weiter

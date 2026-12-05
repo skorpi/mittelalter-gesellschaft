@@ -34,9 +34,9 @@ blocks:
         answer: { value: "e.antwort", compare: { number: { format: integer } } }
         mistakes:
           - value: "e.antwort - 1"
-            message: "Knapp daneben: Es war eins später."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
           - value: "e.antwort + 1"
-            message: "Knapp daneben: Es war eins früher."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
         hint: "Kapitel 1: Wiederholung, Ständelehre, Lehnswesen."
         steps:
           - "{{e.loesung}}"
@@ -50,10 +50,10 @@ blocks:
         answer: { value: "e.antwort", compare: { number: { format: integer } } }
         mistakes:
           - value: "e.antwort - 1"
-            message: "Knapp daneben: Es war eins später."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
           - value: "e.antwort + 1"
-            message: "Knapp daneben: Es war eins früher."
-        hint: "Kapitel 2: Klöster und Investiturstreit von 1075 bis 1122."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
+        hint: "Kapitel 2: Klöster und Investiturstreit."
         steps:
           - "{{e.loesung}}"
       - type: generated
@@ -66,9 +66,9 @@ blocks:
         answer: { value: "e.antwort", compare: { number: { format: integer } } }
         mistakes:
           - value: "e.antwort - 1"
-            message: "Knapp daneben: Es war eins später."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
           - value: "e.antwort + 1"
-            message: "Knapp daneben: Es war eins früher."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
         hint: "Kapitel 3: zwei Stadtgründungen und ein Gesetz der Fürsten."
         steps:
           - "{{e.loesung}}"
@@ -81,9 +81,9 @@ blocks:
         answer: { value: "e.antwort", compare: { number: { format: integer } } }
         mistakes:
           - value: "e.antwort - 1"
-            message: "Knapp daneben: Es war eins später."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
           - value: "e.antwort + 1"
-            message: "Knapp daneben: Es war eins früher."
+            message: "Knapp daneben – schau dir die Jahreszahl noch einmal genau an."
         hint: "Überlege zuerst, zu welchem Kapitel das Ereignis gehört."
         steps:
           - "{{e.loesung}}"

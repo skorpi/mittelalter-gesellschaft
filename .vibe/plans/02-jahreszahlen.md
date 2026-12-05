@@ -100,6 +100,12 @@ Ereignis, sie tippen das Jahr ein – wie beim Vokabellernen, auf jeder Seite un
   nennt. Die Prüfung meldet dafür den Hinweis `one-competency-per-page` (kein Fehler). (guess)
 - Der Seitenzähler wird „Seite n von 15“ auf allen Seiten.
 
+### Rückmeldung der Creatorin zur Vorschau
+
+- Die Aufgabe zu 1231/32 nannte die Jahreszahl in der Frage. Auf allen Seiten geprüft und geändert: Fragen, Tipps,
+  `info`-Texte und Fehlermeldungen nennen keine abgefragte Jahreszahl mehr und verraten sie auch nicht indirekt
+  („um 1125“, „Mitte des 12. Jahrhunderts“, „ein Jahr später/früher“, „1158 ist München“). Regel im Leitfaden.
+
 ### Umfang
 
 - Drin: die 22 Ereignisse oben (A + B). Draußen: Gruppe C (Avignon, Schisma, Konstanz, 1338, 1452, 1530, 1789, 1368,
