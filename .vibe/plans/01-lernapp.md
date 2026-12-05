@@ -570,7 +570,7 @@ fitness:
 - [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
       Creator: den Katalog machen wir später (zuerst die Ergänzung Jahreszahlen: A und B, C weg, das Buch bei den Lehen)
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
