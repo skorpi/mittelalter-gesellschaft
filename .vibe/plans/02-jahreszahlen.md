@@ -201,10 +201,11 @@ Ereignis, sie tippen das Jahr ein – wie beim Vokabellernen, auf jeder Seite un
 - [x] Kapitel 3: Stadtgründung (Tipp statt Zuordnung), Stadtluft (1231), Schichtung und Selbstverwaltung (Wiederholung). Kein Unteragent.
 - [x] Kapitel 4 Jahreszahlen-Training: neue Seite mit allen 22 Ereignissen; Zähler auf allen Seiten 'Seite n von 15'. Kein Unteragent.
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
-- [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
+- [x] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+      Creator: Ja
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
